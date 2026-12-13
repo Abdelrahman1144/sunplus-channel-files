@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T17:42:31Z",
+ "generated_at": "2026-12-13T19:07:36Z",
  "branch": "main",
- "count": 448,
- "total_bytes": 180909519,
+ "count": 449,
+ "total_bytes": 180910684,
  "files": [
   {
    "name": "((انجليزى اسلامـى بالمفضلات)).rar",
@@ -4483,6 +4483,16 @@
    "upload_date": "2026-12-13",
    "type": "db15",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%A8%D8%A7%D9%88%D8%B1%20%D8%B3%D8%AA%D8%A7%D8%B1%20999%20%D9%88%D8%A3%D9%88%D9%85%D9%8A%D8%AC%D8%A7%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%2014%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "IP audio streams - FOX - 2026-12-13.cfg",
+   "path": "other/IP audio streams - FOX - 2026-12-13.cfg",
+   "family": "other",
+   "bytes": 1165,
+   "sha256": "e3fb82f966a6e8c079536e1c7c2d4f3dabe6d3eaae91ba53cda55a6e0909ccf7",
+   "upload_date": "2026-12-13",
+   "type": "cfg",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/IP%20audio%20streams%20-%20FOX%20-%202026-12-13.cfg"
   }
  ]
 }
