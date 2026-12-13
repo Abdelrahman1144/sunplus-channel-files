@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T18:25:52Z",
+ "generated_at": "2026-12-13T17:42:31Z",
  "branch": "main",
- "count": 422,
- "total_bytes": 177062735,
+ "count": 448,
+ "total_bytes": 180909519,
  "files": [
   {
    "name": "((انجليزى اسلامـى بالمفضلات)).rar",
@@ -4223,6 +4223,266 @@
    "upload_date": "2026-12-12",
    "type": "db15",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%201NET_1TH_LED1_64%20-%20English%20%282026-12-12%29.bin"
+  },
+  {
+   "name": "صن بلص داكي - عربي (2026-12-13).bin",
+   "path": "hub/صن بلص داكي - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 114532,
+   "sha256": "4d19bd208cf27131f7d1b1c4bee372f5aa36156b856acdd3a2f6b34d160e1c46",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%8A%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص داكي - English (2026-12-13).bin",
+   "path": "hub/صن بلص داكي - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 114532,
+   "sha256": "b65fc8c89fe1976c1cd16677150c522fda383ca0825438178b01b1b8cd63bc39",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%8A%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "فانيلا 90% 1506C 1512 HSP V1 - عربي (2026-12-13).bin",
+   "path": "hub/فانيلا 90% 1506C 1512 HSP V1 - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 109124,
+   "sha256": "026ffcac6c49399af495b03e9b5920aec6d84c0e673c8e9b7b28b6b2d7794e87",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%2090%25%201506C%201512%20HSP%20V1%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "فانيلا 90% 1506C 1512 HSP V1 - English (2026-12-13).bin",
+   "path": "hub/فانيلا 90% 1506C 1512 HSP V1 - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 109124,
+   "sha256": "dfd9f8aedfbc638f70cfdd8c80392cc92123d6630625f039e19da3459faa053a",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%2090%25%201506C%201512%20HSP%20V1%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "فانيلا HSP V2 - عربي (2026-12-13).bin",
+   "path": "hub/فانيلا HSP V2 - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 163152,
+   "sha256": "53de1bbc85a4aa8f9d2c77b952a1d15b6a1610fb44b6c439a87d9424ae0a4489",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%20HSP%20V2%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "فانيلا HSP V2 - English (2026-12-13).bin",
+   "path": "hub/فانيلا HSP V2 - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 163152,
+   "sha256": "9d5e308c89fcd7ea60538c9857a80f19a7cee663e7f0808640f8da4d787cffe6",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%20HSP%20V2%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص داكي كومبو 8 ميجا - عربي (2026-12-13).bin",
+   "path": "hub/صن بلص داكي كومبو 8 ميجا - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 204368,
+   "sha256": "38be5413a677e9da67fd0c6858491d170132d155c2c7f1b74e5eba3c90799b4b",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%8A%20%D9%83%D9%88%D9%85%D8%A8%D9%88%208%20%D9%85%D9%8A%D8%AC%D8%A7%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص داكي كومبو 8 ميجا - English (2026-12-13).bin",
+   "path": "hub/صن بلص داكي كومبو 8 ميجا - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 204368,
+   "sha256": "f3104aa80a26b846daca5d343f2e60ff0f1faed733b409927256458ebd0e660e",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%8A%20%D9%83%D9%88%D9%85%D8%A8%D9%88%208%20%D9%85%D9%8A%D8%AC%D8%A7%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص داكي كومبو 4 ميجا - عربي (2026-12-13).bin",
+   "path": "hub/صن بلص داكي كومبو 4 ميجا - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 199524,
+   "sha256": "919ec851d3ab10c08e712c43338765e740463e76a103e014b8cbf237e622d56c",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%8A%20%D9%83%D9%88%D9%85%D8%A8%D9%88%204%20%D9%85%D9%8A%D8%AC%D8%A7%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص داكي كومبو 4 ميجا - English (2026-12-13).bin",
+   "path": "hub/صن بلص داكي كومبو 4 ميجا - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 199524,
+   "sha256": "8f3f4f737941adbbb10d18a4976f3a944d001b93aebae0f9135b994d66976340",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%8A%20%D9%83%D9%88%D9%85%D8%A8%D9%88%204%20%D9%85%D9%8A%D8%AC%D8%A7%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص قلب اللغة - عربي (2026-12-13).bin",
+   "path": "hub/صن بلص قلب اللغة - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 109124,
+   "sha256": "a32fad0f92852e51cf78f99bf8cd594a8c36c39bcc00602af67def52b7076661",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%82%D9%84%D8%A8%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص قلب اللغة - English (2026-12-13).bin",
+   "path": "hub/صن بلص قلب اللغة - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 109124,
+   "sha256": "b50ee91831278f28da2305f1e3e8ffd332f8afc2b5e3a56252cda8977061094f",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%82%D9%84%D8%A8%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص 1NET_1TN_LED_128 و LED_256 والأشباه - عربي (2026-12-13).bin",
+   "path": "hub/صن بلص 1NET_1TN_LED_128 و LED_256 والأشباه - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 129084,
+   "sha256": "eff75a4d58f4a8f08116c4b6b665a3b5597ef2173b7d3c32bd21695faf0c7ae8",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%201NET_1TN_LED_128%20%D9%88%20LED_256%20%D9%88%D8%A7%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص 1NET_1TN_LED_128 و LED_256 والأشباه - English (2026-12-13).bin",
+   "path": "hub/صن بلص 1NET_1TN_LED_128 و LED_256 والأشباه - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 129084,
+   "sha256": "afbfa2c07fde38c60e0df6fcfc08bf9e501fb18cc019c3688699b8a37c62d007",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%201NET_1TN_LED_128%20%D9%88%20LED_256%20%D9%88%D8%A7%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "NHE MINI HD-222 معالج صن بلص 1506HV - عربي (2026-12-13).bin",
+   "path": "hub/NHE MINI HD-222 معالج صن بلص 1506HV - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 315424,
+   "sha256": "d4640b17d044d7a7c1b56e484b260955c50fc0525eeda212a085734f6abdaf06",
+   "upload_date": "2026-12-13",
+   "type": "bin-other",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/NHE%20MINI%20HD-222%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%201506HV%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "NHE MINI HD-222 معالج صن بلص 1506HV - English (2026-12-13).bin",
+   "path": "hub/NHE MINI HD-222 معالج صن بلص 1506HV - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 315424,
+   "sha256": "9910543cffadf7bc6c369bd54dd2f81e4cbd893e8a73d8b51ce9a7eac6f8688c",
+   "upload_date": "2026-12-13",
+   "type": "bin-other",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/NHE%20MINI%20HD-222%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%201506HV%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص مالتي ستريم Multistream DK_V3 معالج 2517D - عربي (2026-12-13).bin",
+   "path": "hub/صن بلص مالتي ستريم Multistream DK_V3 معالج 2517D - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 128848,
+   "sha256": "d799a01bbf931f3a4466d252a571ab986c3222bee9353d20cec36933655a7b08",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%85%D8%A7%D9%84%D8%AA%D9%8A%20%D8%B3%D8%AA%D8%B1%D9%8A%D9%85%20Multistream%20DK_V3%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%202517D%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص مالتي ستريم Multistream DK_V3 معالج 2517D - English (2026-12-13).bin",
+   "path": "hub/صن بلص مالتي ستريم Multistream DK_V3 معالج 2517D - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 128848,
+   "sha256": "a2161e2e7300ce12daa70a93caeffa18754f59b9ebd112a3c5f4b0f1a5958193",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%85%D8%A7%D9%84%D8%AA%D9%8A%20%D8%B3%D8%AA%D8%B1%D9%8A%D9%85%20Multistream%20DK_V3%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%202517D%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص جولد SPHE 1506G المنيو الذهبي - عربي (2026-12-13).bin",
+   "path": "hub/صن بلص جولد SPHE 1506G المنيو الذهبي - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 108836,
+   "sha256": "9a738798b60f184ac2622a0f9517bbd75eed28484c4e169cf4ff91d81f2305cb",
+   "upload_date": "2026-12-13",
+   "type": "bin-other",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AC%D9%88%D9%84%D8%AF%20SPHE%201506G%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص جولد SPHE 1506G المنيو الذهبي - English (2026-12-13).bin",
+   "path": "hub/صن بلص جولد SPHE 1506G المنيو الذهبي - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 108836,
+   "sha256": "22c2223195513d4994324f3bf85dbb65a7ea77b129686046d68ae95a3da720e9",
+   "upload_date": "2026-12-13",
+   "type": "bin-other",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AC%D9%88%D9%84%D8%AF%20SPHE%201506G%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص 1NET_1TH_LED1_64 - عربي (2026-12-13).bin",
+   "path": "hub/صن بلص 1NET_1TH_LED1_64 - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 109344,
+   "sha256": "a5a05bc16d12dfa0d9f28f9040b43c68a4ecd1a1623281836bff76c29003edc7",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%201NET_1TH_LED1_64%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص 1NET_1TH_LED1_64 - English (2026-12-13).bin",
+   "path": "hub/صن بلص 1NET_1TH_LED1_64 - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 109344,
+   "sha256": "bd04d49c4bd0325fe3362487d7394323f9de9478051c6236a0abbf6ed301de23",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%201NET_1TH_LED1_64%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص مالتي ستريم Multistream DK_V2 معالج 2517D - عربي (2026-12-13).bin",
+   "path": "hub/صن بلص مالتي ستريم Multistream DK_V2 معالج 2517D - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 124004,
+   "sha256": "873e398cac0dfd99b5fd69393eb6b0186beb28669451351b382ffbae6ebf955f",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%85%D8%A7%D9%84%D8%AA%D9%8A%20%D8%B3%D8%AA%D8%B1%D9%8A%D9%85%20Multistream%20DK_V2%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%202517D%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "صن بلص مالتي ستريم Multistream DK_V2 معالج 2517D - English (2026-12-13).bin",
+   "path": "hub/صن بلص مالتي ستريم Multistream DK_V2 معالج 2517D - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 124004,
+   "sha256": "0e068b22c09c5acf423d766654e97878757f67e76bf8d1022d8cafdcd1e61207",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%85%D8%A7%D9%84%D8%AA%D9%8A%20%D8%B3%D8%AA%D8%B1%D9%8A%D9%85%20Multistream%20DK_V2%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%202517D%20-%20English%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "باور ستار 999 وأوميجا كلاسيك 14 - عربي (2026-12-13).bin",
+   "path": "hub/باور ستار 999 وأوميجا كلاسيك 14 - عربي (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 108028,
+   "sha256": "cd5fa5e1b3d46caec87428f1f801dc01966427b1b3c97198a284471503a5092e",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%A8%D8%A7%D9%88%D8%B1%20%D8%B3%D8%AA%D8%A7%D8%B1%20999%20%D9%88%D8%A3%D9%88%D9%85%D9%8A%D8%AC%D8%A7%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%2014%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-13%29.bin"
+  },
+  {
+   "name": "باور ستار 999 وأوميجا كلاسيك 14 - English (2026-12-13).bin",
+   "path": "hub/باور ستار 999 وأوميجا كلاسيك 14 - English (2026-12-13).bin",
+   "family": "hub",
+   "bytes": 108028,
+   "sha256": "1ac3669f1962a3d380599aa1c1f43467235d448ee5e4939695067473a8e861a0",
+   "upload_date": "2026-12-13",
+   "type": "db15",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%A8%D8%A7%D9%88%D8%B1%20%D8%B3%D8%AA%D8%A7%D8%B1%20999%20%D9%88%D8%A3%D9%88%D9%85%D9%8A%D8%AC%D8%A7%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%2014%20-%20English%20%282026-12-13%29.bin"
   }
  ]
 }
