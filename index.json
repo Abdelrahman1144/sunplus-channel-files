@@ -4129,5 +4129,13 @@
   "new_count": 743,
   "family": "humax",
   "generated_at": "2026-12-14T18:59:41Z"
+ },
+ "software": {
+  "index_url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/software-index.json",
+  "count": 15,
+  "total_bytes": 96423936,
+  "new_count": 15,
+  "family": "software",
+  "generated_at": "2026-12-14T22:36:05Z"
  }
 }
