@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T18:25:34Z",
+ "generated_at": "2026-12-15T18:25:43Z",
  "branch": "main",
- "count": 250,
- "total_bytes": 147765136,
+ "count": 253,
+ "total_bytes": 148439080,
  "new_count": 0,
  "files": [
   {
@@ -2394,6 +2394,30 @@
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%89%20%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.rar"
   },
   {
+   "name": "نايل إسلامى داكى  .bin",
+   "path": "daqi/نايل إسلامى داكى  .bin",
+   "family": "daqi",
+   "bytes": 97092,
+   "sha256": "62cbe2600e31b89553c439809ab398fe98d0412001e9d6b61e2d3384a3766ede",
+   "upload_date": "2026-12-10",
+   "type": "db15",
+   "new": false,
+   "added": "2026-12-10",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%86%D8%A7%D9%8A%D9%84%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D8%AF%D8%A7%D9%83%D9%89%20%20.bin"
+  },
+  {
+   "name": "متحرك إسلامى داكى  .bin",
+   "path": "daqi/متحرك إسلامى داكى  .bin",
+   "family": "daqi",
+   "bytes": 286908,
+   "sha256": "72659b7ce1291a806e2fff9f885036c2dc82ac4378f6c40c87c1d5dc56135b00",
+   "upload_date": "2026-12-10",
+   "type": "db15",
+   "new": false,
+   "added": "2026-12-10",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D8%AF%D8%A7%D9%83%D9%89%20%20.bin"
+  },
+  {
    "name": "نايل مسيحى داكى .bin",
    "path": "daqi/نايل مسيحى داكى .bin",
    "family": "daqi",
@@ -2404,6 +2428,18 @@
    "new": false,
    "added": "2026-12-10",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%86%D8%A7%D9%8A%D9%84%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D8%AF%D8%A7%D9%83%D9%89%20.bin"
+  },
+  {
+   "name": "متحرك مسيحى داكى  .bin",
+   "path": "daqi/متحرك مسيحى داكى  .bin",
+   "family": "daqi",
+   "bytes": 289944,
+   "sha256": "3bfb15bc51104d965da261f453a97b1d44a0bd5891d791a2268c802d63f9ed57",
+   "upload_date": "2026-12-10",
+   "type": "db15",
+   "new": false,
+   "added": "2026-12-10",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D8%AF%D8%A7%D9%83%D9%89%20%20.bin"
   },
   {
    "name": "صن بلاص داكى نايل إسلامى.rar",
