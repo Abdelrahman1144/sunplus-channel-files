@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T18:02:59Z",
+ "generated_at": "2026-12-24T23:45:00Z",
  "branch": "main",
- "count": 289,
- "total_bytes": 152689317,
+ "count": 249,
+ "total_bytes": 137024166,
  "new_count": 34,
  "files": [
   {
@@ -54,30 +54,6 @@
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%28%28%D8%B9%D8%B1%D8%A8%D9%80%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%29%29.rar"
   },
   {
-   "name": "DK      ENG KARAS.bin",
-   "path": "daqi/DK      ENG KARAS.bin",
-   "family": "daqi",
-   "bytes": 134208,
-   "sha256": "6db6bd4ec8353fb0de8babd675d3526054d5877a9980428d90692fbf1667f1a3",
-   "upload_date": "2026-04-16",
-   "type": "db15",
-   "new": false,
-   "added": "2026-04-16",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/DK%20%20%20%20%20%20ENG%20KARAS.bin"
-  },
-  {
-   "name": "DK      ENG MOSLM.bin",
-   "path": "daqi/DK      ENG MOSLM.bin",
-   "family": "daqi",
-   "bytes": 134208,
-   "sha256": "bcf27dcb1e73111fb3977b53c2251829d1196293aad279fec9e69c746b12a28c",
-   "upload_date": "2026-04-16",
-   "type": "db15",
-   "new": false,
-   "added": "2026-04-16",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/DK%20%20%20%20%20%20ENG%20MOSLM.bin"
-  },
-  {
    "name": "DK   AR   ENG KARAS.bin",
    "path": "daqi/DK   AR   ENG KARAS.bin",
    "family": "daqi",
@@ -100,30 +76,6 @@
    "new": false,
    "added": "2026-04-16",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/DK%20%20%20AR%20%20%20ENG%20MOSLM.bin"
-  },
-  {
-   "name": "DK   AR   KARAS.bin",
-   "path": "daqi/DK   AR   KARAS.bin",
-   "family": "daqi",
-   "bytes": 141652,
-   "sha256": "e91b53a1980464a6ebc780297321bf8b95757bc271eb8a64f331f2ab961a7a17",
-   "upload_date": "2026-04-16",
-   "type": "db15",
-   "new": false,
-   "added": "2026-04-16",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/DK%20%20%20AR%20%20%20KARAS.bin"
-  },
-  {
-   "name": "DK   AR  MOSLM.bin",
-   "path": "daqi/DK   AR  MOSLM.bin",
-   "family": "daqi",
-   "bytes": 141652,
-   "sha256": "7301ce42165fdf78c4bae51881d4e26c2b9dca5818d55f844ec4b7d04b7124a0",
-   "upload_date": "2026-04-16",
-   "type": "db15",
-   "new": false,
-   "added": "2026-04-16",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/DK%20%20%20AR%20%20MOSLM.bin"
   },
   {
    "name": "DK_عربى اسلامى.bin",
@@ -160,42 +112,6 @@
    "new": false,
    "added": "2026-10-18",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/DOC-20260930-WA0001.bin.zip"
-  },
-  {
-   "name": "db (1518805).bin",
-   "path": "daqi/db (1518805).bin",
-   "family": "daqi",
-   "bytes": 113380,
-   "sha256": "da895b93d8f68a6c78ff25bdb06392f0a330cb013bdfc573983d416087b418bd",
-   "upload_date": "2026-10-11",
-   "type": "db15",
-   "new": false,
-   "added": "2026-10-11",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/db%20%281518805%29.bin"
-  },
-  {
-   "name": "db (1519767).bin",
-   "path": "daqi/db (1519767).bin",
-   "family": "daqi",
-   "bytes": 393468,
-   "sha256": "aa28ebf15b643bc7d7e920b9c2161f6d8ef72dffe311f6bdc4ca6c19e48303fd",
-   "upload_date": "2026-10-17",
-   "type": "db15",
-   "new": false,
-   "added": "2026-10-17",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/db%20%281519767%29.bin"
-  },
-  {
-   "name": "db (1521068).bin",
-   "path": "daqi/db (1521068).bin",
-   "family": "daqi",
-   "bytes": 117624,
-   "sha256": "879d096d296024ac4b552971012ff31612c404bc223baf8be0bd30f7d501ab73",
-   "upload_date": "2026-10-27",
-   "type": "db15",
-   "new": false,
-   "added": "2026-10-27",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/db%20%281521068%29.bin"
   },
   {
    "name": "db (1526697).bin",
@@ -450,66 +366,6 @@
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%28SPHE%201506G%29%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%89%20%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89.rar"
   },
   {
-   "name": "1.rar",
-   "path": "other/1.rar",
-   "family": "other",
-   "bytes": 3482162,
-   "sha256": "7ee7549d309ff3f8b5e588a0c638486a3b7c93ccd5986302ba170d1559f46d96",
-   "upload_date": "2026-11-11",
-   "type": "rar",
-   "new": false,
-   "added": "2026-11-11",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/1.rar"
-  },
-  {
-   "name": "2026.bin",
-   "path": "other/2026.bin",
-   "family": "other",
-   "bytes": 111584,
-   "sha256": "87b0f26f4f174e0f99120257920ad96e0f016f32a966b9fa29fd0cc27ff9a3a6",
-   "upload_date": "2026-08-01",
-   "type": "db15",
-   "new": false,
-   "added": "2026-08-01",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/2026.bin"
-  },
-  {
-   "name": "2026.rar",
-   "path": "other/2026.rar",
-   "family": "other",
-   "bytes": 26758,
-   "sha256": "51cd01b4ed59f53f6cd1d2c2bb77a32d04a2fccb8801dd15b577a0b4b2f10783",
-   "upload_date": "2026-08-01",
-   "type": "rar",
-   "new": false,
-   "added": "2026-08-01",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/2026.rar"
-  },
-  {
-   "name": "3b2c1340-0480-4a68-b51f-cb80040412e3.rar",
-   "path": "other/3b2c1340-0480-4a68-b51f-cb80040412e3.rar",
-   "family": "other",
-   "bytes": 135586,
-   "sha256": "c30486881b9e3550cdcab4702dc3b810e8187ffbfbb61cd61b1de67adf7c4179",
-   "upload_date": "2026-10-19",
-   "type": "rar",
-   "new": false,
-   "added": "2026-10-19",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/3b2c1340-0480-4a68-b51f-cb80040412e3.rar"
-  },
-  {
-   "name": "7Stars s1TO ICONE BY PROF.rar",
-   "path": "other/7Stars s1TO ICONE BY PROF.rar",
-   "family": "other",
-   "bytes": 3584017,
-   "sha256": "258764cf3744633a4d227e518dd760d6c31c5444f526f30854bf1c282e71d701",
-   "upload_date": "2026-06-22",
-   "type": "rar",
-   "new": false,
-   "added": "2026-06-22",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/7Stars%20s1TO%20ICONE%20BY%20PROF.rar"
-  },
-  {
    "name": "DANSAT 993 MINI HD.rar",
    "path": "other/DANSAT 993 MINI HD.rar",
    "family": "other",
@@ -520,54 +376,6 @@
    "new": false,
    "added": "2026-11-07",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/DANSAT%20993%20MINI%20HD.rar"
-  },
-  {
-   "name": "DB_07-10-19-21.rar",
-   "path": "other/DB_07-10-19-21.rar",
-   "family": "other",
-   "bytes": 116793,
-   "sha256": "64ec47210d709272647ed5cd5003a72029c71373f9576b227c93f09747182922",
-   "upload_date": "2026-10-21",
-   "type": "rar",
-   "new": false,
-   "added": "2026-10-21",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/DB_07-10-19-21.rar"
-  },
-  {
-   "name": "DB_08-27-13-27.rar",
-   "path": "other/DB_08-27-13-27.rar",
-   "family": "other",
-   "bytes": 68164,
-   "sha256": "5060164ee44e0c8518252ba102d966875738ab92d9592bd03da6dcf45784b940",
-   "upload_date": "2025-08-27",
-   "type": "rar",
-   "new": false,
-   "added": "2025-08-27",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/DB_08-27-13-27.rar"
-  },
-  {
-   "name": "DB_10-09-08-17.zip",
-   "path": "other/DB_10-09-08-17.zip",
-   "family": "other",
-   "bytes": 48904,
-   "sha256": "b159e0e35d53a009bec4df0f1c8225aa1916bdb3bcdc3f1e0614db31b1fb58ef",
-   "upload_date": "2026-10-09",
-   "type": "zip",
-   "new": false,
-   "added": "2026-10-09",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/DB_10-09-08-17.zip"
-  },
-  {
-   "name": "DB_11-03-12-26.rar",
-   "path": "other/DB_11-03-12-26.rar",
-   "family": "other",
-   "bytes": 45193,
-   "sha256": "cb1beb348189f34af8cd221996af1a29b0253681a169c1067b580d0189e64576",
-   "upload_date": "2026-11-04",
-   "type": "rar",
-   "new": false,
-   "added": "2026-11-04",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/DB_11-03-12-26.rar"
   },
   {
    "name": "Fox 555_TO_SUPERMAX_CobraNewPlusHD_BY_Shahrour_1506F4M_V208_20200227.rar",
@@ -640,30 +448,6 @@
    "new": false,
    "added": "2026-03-24",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/LION-SUNPLUS-IMAGE-TOOLS.rar"
-  },
-  {
-   "name": "LM 1.bin",
-   "path": "other/LM 1.bin",
-   "family": "other",
-   "bytes": 151336,
-   "sha256": "18b93fe5bf309ccb8d4060c788f7a3bbc50e68248edba6414f276dfaee6dfaea",
-   "upload_date": "2026-03-09",
-   "type": "db15",
-   "new": false,
-   "added": "2026-03-09",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/LM%201.bin"
-  },
-  {
-   "name": "LM 2.bin",
-   "path": "other/LM 2.bin",
-   "family": "other",
-   "bytes": 156048,
-   "sha256": "4507b1ccc22aa0b868459996d1a9f639bd02d81a0163e365f0eb70d5a05cbf5a",
-   "upload_date": "2026-03-09",
-   "type": "db15",
-   "new": false,
-   "added": "2026-03-09",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/LM%202.bin"
   },
   {
    "name": "MAGIC_M888_ULTRA_PLUS_V299_20220701.rar",
@@ -786,18 +570,6 @@
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/STAR%20NET%20X5_%20%D8%B9%D8%B1%D8%A8%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.bin"
   },
   {
-   "name": "STARNET X2  vanilla.rar",
-   "path": "other/STARNET X2  vanilla.rar",
-   "family": "other",
-   "bytes": 3895992,
-   "sha256": "b1a509be8d912ccce8399ce44672ce16ac5fcd4fd7e0dcefff191467926c8960",
-   "upload_date": "2022-06-20",
-   "type": "rar",
-   "new": false,
-   "added": "2022-06-20",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/STARNET%20X2%20%20vanilla.rar"
-  },
-  {
    "name": "SUPERMAX_CobraNewPlusHD_1506F4M_V208_20200227_TO_Fox 555_BY_Shahrour.rar",
    "path": "other/SUPERMAX_CobraNewPlusHD_1506F4M_V208_20200227_TO_Fox 555_BY_Shahrour.rar",
    "family": "other",
@@ -822,18 +594,6 @@
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/SunPlus%201506%20CH%20Editor%20by%20r3hakaram.rar"
   },
   {
-   "name": "d5c71ac5-ea30-46a6-93c9-40e916d8c2ac.rar",
-   "path": "other/d5c71ac5-ea30-46a6-93c9-40e916d8c2ac.rar",
-   "family": "other",
-   "bytes": 68465,
-   "sha256": "720533f10175673b62551cc5e49d3e553802f36979e02f63e31e9a589802d4ff",
-   "upload_date": "2026-10-19",
-   "type": "rar",
-   "new": false,
-   "added": "2026-10-19",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/d5c71ac5-ea30-46a6-93c9-40e916d8c2ac.rar"
-  },
-  {
    "name": "dansat 993.rar",
    "path": "other/dansat 993.rar",
    "family": "other",
@@ -844,150 +604,6 @@
    "new": false,
    "added": "2026-03-10",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/dansat%20993.rar"
-  },
-  {
-   "name": "db (1).bin",
-   "path": "other/db (1).bin",
-   "family": "other",
-   "bytes": 121700,
-   "sha256": "480a529dfd47e5d9b7ec6a70f627ca8b40506f15f36dae42cc7b3a14875c9f88",
-   "upload_date": "2026-03-10",
-   "type": "db15",
-   "new": false,
-   "added": "2026-03-10",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281%29.bin"
-  },
-  {
-   "name": "db (1479172).bin",
-   "path": "other/db (1479172).bin",
-   "family": "other",
-   "bytes": 63012,
-   "sha256": "2031f0dcabd30ebd800c0ddd72188166048e42f25383153e7bcb016021c8a09c",
-   "upload_date": "2026-02-16",
-   "type": "db15",
-   "new": false,
-   "added": "2026-02-16",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281479172%29.bin"
-  },
-  {
-   "name": "db (1483521).bin",
-   "path": "other/db (1483521).bin",
-   "family": "other",
-   "bytes": 116432,
-   "sha256": "a9432e0d98bfc80027e54594cf8be0f37b8288b55e4189ddf9c7d185c5a9e9e6",
-   "upload_date": "2026-03-10",
-   "type": "db15",
-   "new": false,
-   "added": "2026-03-10",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281483521%29.bin"
-  },
-  {
-   "name": "db (1497817).bin",
-   "path": "other/db (1497817).bin",
-   "family": "other",
-   "bytes": 163832,
-   "sha256": "ffa21b0e8a1ecb1ce78fb201bc4d81de39d5c874c0706801f51feae0fff1aa90",
-   "upload_date": "2026-05-31",
-   "type": "db15",
-   "new": false,
-   "added": "2026-05-31",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281497817%29.bin"
-  },
-  {
-   "name": "db (1519674).bin",
-   "path": "other/db (1519674).bin",
-   "family": "other",
-   "bytes": 149404,
-   "sha256": "8b9f65df01f5472af22a92027af3c05950a37abdf0c30c7d549ebaba050d7dc6",
-   "upload_date": "2026-10-17",
-   "type": "db15",
-   "new": false,
-   "added": "2026-10-17",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281519674%29.bin"
-  },
-  {
-   "name": "db (1520102).bin",
-   "path": "other/db (1520102).bin",
-   "family": "other",
-   "bytes": 151112,
-   "sha256": "5f0262660618ef14573f72a04d550c8c65a251e8c18fd80927a91d4ca277a8cd",
-   "upload_date": "2026-10-20",
-   "type": "db15",
-   "new": false,
-   "added": "2026-10-20",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281520102%29.bin"
-  },
-  {
-   "name": "db (1521443).bin",
-   "path": "other/db (1521443).bin",
-   "family": "other",
-   "bytes": 129532,
-   "sha256": "1d04a889ac0dcefdb7c9c23841981ed0629bfde0edccd74d16ce242e6970961a",
-   "upload_date": "2026-10-29",
-   "type": "db15",
-   "new": false,
-   "added": "2026-10-29",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281521443%29.bin"
-  },
-  {
-   "name": "db (1523035).bin",
-   "path": "other/db (1523035).bin",
-   "family": "other",
-   "bytes": 162840,
-   "sha256": "8c90c362d7bd995664d8e37ed10fa99348550689cce0f70a622df7a54bd33c8d",
-   "upload_date": "2026-11-08",
-   "type": "db15",
-   "new": false,
-   "added": "2026-11-08",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281523035%29.bin"
-  },
-  {
-   "name": "db (1522455).bin",
-   "path": "other/db (1522455).bin",
-   "family": "other",
-   "bytes": 145448,
-   "sha256": "97d84eb6071b00836a91e17d2045d94fd6e8ab1d6ea5469da2fa7c9285d04481",
-   "upload_date": "2026-11-04",
-   "type": "db15",
-   "new": false,
-   "added": "2026-11-04",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281522455%29.bin"
-  },
-  {
-   "name": "db (1524101).bin",
-   "path": "other/db (1524101).bin",
-   "family": "other",
-   "bytes": 164360,
-   "sha256": "34e021a843f2e6854222fbb2bbea14c38b2b73057675cb5d14bb612b6fa5a563",
-   "upload_date": "2026-11-16",
-   "type": "db15",
-   "new": false,
-   "added": "2026-11-16",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281524101%29.bin"
-  },
-  {
-   "name": "db (1524661).bin",
-   "path": "other/db (1524661).bin",
-   "family": "other",
-   "bytes": 145448,
-   "sha256": "ef6c8776c3ab4ef5058ade14285609275baf17a7f11a8239b7210dc8abcad3cd",
-   "upload_date": "2026-11-20",
-   "type": "db15",
-   "new": false,
-   "added": "2026-11-20",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281524661%29.bin"
-  },
-  {
-   "name": "db (1524734).bin",
-   "path": "other/db (1524734).bin",
-   "family": "other",
-   "bytes": 2788,
-   "sha256": "35dd9d3d93d70aaeb52218986d2be579193ddedea38a43b22d284626c3a40675",
-   "upload_date": "2026-11-20",
-   "type": "db15",
-   "new": false,
-   "added": "2026-11-20",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%20%281524734%29.bin"
   },
   {
    "name": "db (1525607).bin",
@@ -1074,30 +690,6 @@
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20.bin"
   },
   {
-   "name": "defaultdb.bin",
-   "path": "other/defaultdb.bin",
-   "family": "other",
-   "bytes": 131048,
-   "sha256": "112334287e6e2e0783399430223a2b93aa21ed0d4919ff725ab73dfbd46ec7fb",
-   "upload_date": "2026-04-29",
-   "type": "db15",
-   "new": false,
-   "added": "2026-04-29",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/defaultdb.bin"
-  },
-  {
-   "name": "defaultdb.rar",
-   "path": "other/defaultdb.rar",
-   "family": "other",
-   "bytes": 25674,
-   "sha256": "d996cf3a8724082ea4ab9d21c5d311886b1533da0a4ff23844b0b40544166401",
-   "upload_date": "2026-04-29",
-   "type": "rar",
-   "new": false,
-   "added": "2026-04-29",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/defaultdb.rar"
-  },
-  {
    "name": "el_feel_ 2026_DbConverter_SP.rar",
    "path": "other/el_feel_ 2026_DbConverter_SP.rar",
    "family": "other",
@@ -1170,18 +762,6 @@
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%2890%25%20V2%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5.bin"
   },
   {
-   "name": "أجنبي إسلامي.rar",
-   "path": "other/أجنبي إسلامي.rar",
-   "family": "other",
-   "bytes": 67494,
-   "sha256": "96054e1d725aa1b127500abba366c4f64f6f4c8672017b139345dd4ccdc3791d",
-   "upload_date": "2026-08-04",
-   "type": "rar",
-   "new": false,
-   "added": "2026-08-04",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A.rar"
-  },
-  {
    "name": "أجنبي مسيحي(90% V1)صن بلص.bin",
    "path": "other/أجنبي مسيحي(90% V1)صن بلص.bin",
    "family": "other",
@@ -1192,18 +772,6 @@
    "new": false,
    "added": "2026-10-12",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%2890%25%20V1%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5.bin"
-  },
-  {
-   "name": "أجنبي مسيحي.rar",
-   "path": "other/أجنبي مسيحي.rar",
-   "family": "other",
-   "bytes": 69140,
-   "sha256": "a4780a862f61404fcde3e9a117bcada3296249d446bfa253321d8bf386efb7f6",
-   "upload_date": "2026-08-04",
-   "type": "rar",
-   "new": false,
-   "added": "2026-08-04",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A.rar"
   },
   {
    "name": "إنجليــــزى متحــــرك (LED1_64 )مسيحــى.bin",
@@ -1276,18 +844,6 @@
    "new": false,
    "added": "2024-09-13",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20kmax%20999%20%20%20%20%20%20%20%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20HW401.00.01.rar"
-  },
-  {
-   "name": "الملفات.rar",
-   "path": "other/الملفات.rar",
-   "family": "other",
-   "bytes": 278021,
-   "sha256": "95b70b6a135dab93af04dda50d1366f7359c63db5873b1da5991cfd14760fc09",
-   "upload_date": "2021-10-29",
-   "type": "rar",
-   "new": false,
-   "added": "2021-10-29",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D9%84%D9%85%D9%84%D9%81%D8%A7%D8%AA.rar"
   },
   {
    "name": "انجليـزى اسلامــــى (1521749).rar",
@@ -1458,30 +1014,6 @@
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%80%D9%80%D9%89.rar"
   },
   {
-   "name": "عربي إسلامي.rar",
-   "path": "other/عربي إسلامي.rar",
-   "family": "other",
-   "bytes": 68843,
-   "sha256": "2272e640b3a154f7d17c44709aabbd1e0c83284b8e39b3b2489a6a4c3b9f0de1",
-   "upload_date": "2026-08-04",
-   "type": "rar",
-   "new": false,
-   "added": "2026-08-04",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A.rar"
-  },
-  {
-   "name": "عربي مسيحي.rar",
-   "path": "other/عربي مسيحي.rar",
-   "family": "other",
-   "bytes": 70089,
-   "sha256": "8158246d5e417146661a5f23454fe1c1ede69523d530038abc8d159f54dfa6d9",
-   "upload_date": "2026-08-04",
-   "type": "rar",
-   "new": false,
-   "added": "2026-08-04",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A.rar"
-  },
-  {
    "name": "ملف قنوات sony star 6000 hd 4g plus.rar",
    "path": "other/ملف قنوات sony star 6000 hd 4g plus.rar",
    "family": "other",
@@ -1492,18 +1024,6 @@
    "new": false,
    "added": "2026-11-02",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D9%85%D9%84%D9%81%20%D9%82%D9%86%D9%88%D8%A7%D8%AA%20sony%20star%206000%20hd%204g%20plus.rar"
-  },
-  {
-   "name": "ملفات الوندوذ.rar",
-   "path": "other/ملفات الوندوذ.rar",
-   "family": "other",
-   "bytes": 371740,
-   "sha256": "084e1e548f566b75ccd6a14bb81e05e3a88850d9534b556dacc14fbe0a70588e",
-   "upload_date": "2025-12-12",
-   "type": "rar",
-   "new": false,
-   "added": "2025-12-12",
-   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D9%85%D9%84%D9%81%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D9%86%D8%AF%D9%88%D8%B0.rar"
   },
   {
    "name": "نايل إسلامى فانلا.bin",
