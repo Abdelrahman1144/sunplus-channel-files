@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T23:45:00Z",
+ "generated_at": "2026-12-24T23:55:00Z",
  "branch": "main",
- "count": 249,
- "total_bytes": 137024166,
- "new_count": 34,
+ "count": 255,
+ "total_bytes": 137304337,
+ "new_count": 6,
  "files": [
   {
    "name": "((انجليزى اسلامـى بالمفضلات)).rar",
@@ -2992,6 +2992,78 @@
    "new": true,
    "added": "2026-12-24",
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D9%83%D9%88%D9%85%D8%A8%D9%88%20%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%202517%20-%20English%20%282026-12-24%29.bin"
+  },
+  {
+   "name": "كيوماكس فرجن v1 وv2 وv2.2 (المينو القديم NXP) — نايل سات — عربي (2026-12-19).sdx",
+   "path": "other/ch-qmax-farag-v1v2-nilesat-ar-20-12-2026.sdx",
+   "family": "other",
+   "bytes": 33867,
+   "sha256": "85d2102bbcbee7d98e2b8a3961bd833f8c19d8099d3653c48f2547c37f27e0d9",
+   "upload_date": "2026-12-19",
+   "type": "sdx",
+   "new": true,
+   "added": "2026-12-24",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/ch-qmax-farag-v1v2-nilesat-ar-20-12-2026.sdx"
+  },
+  {
+   "name": "كيوماكس GX6605 HD — الإصدار الأصلي — نايل سات (2026-12-19).sdx",
+   "path": "other/ch-qmax-gx6605-nilesat-original-20-12-2026.sdx",
+   "family": "other",
+   "bytes": 30776,
+   "sha256": "84e5a847a20b96d433462c890738d081eba6cd20653c2877b1b8ddfa36656648",
+   "upload_date": "2026-12-19",
+   "type": "sdx",
+   "new": true,
+   "added": "2026-12-24",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/ch-qmax-gx6605-nilesat-original-20-12-2026.sdx"
+  },
+  {
+   "name": "كيوماكس GX6605 HD — الإصدار الحديث — نايل سات (2026-12-19).sdx",
+   "path": "other/ch-qmax-gx6605-nilesat-new-20-12-2026.sdx",
+   "family": "other",
+   "bytes": 28861,
+   "sha256": "2da143d8e49fd45229202eb763e8f32e58fe48f4ccde7b9ac63436078dfe6e73",
+   "upload_date": "2026-12-19",
+   "type": "sdx",
+   "new": true,
+   "added": "2026-12-24",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/ch-qmax-gx6605-nilesat-new-20-12-2026.sdx"
+  },
+  {
+   "name": "H3plus/H4plus/H5/H6/H7/H1g3 وستارسات 2000-90000 — نايل سات (2026-12-19).sdx",
+   "path": "other/ch-gx-v1-h3-h7-starsat2000-nilesat-20-12-2026.sdx",
+   "family": "other",
+   "bytes": 50011,
+   "sha256": "bcd8c1cb6f5d2eaccc3c4598ce9ef76901192b81b9f3c7ad472b8a898ad5e1a1",
+   "upload_date": "2026-12-19",
+   "type": "sdx",
+   "new": true,
+   "added": "2026-12-24",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/ch-gx-v1-h3-h7-starsat2000-nilesat-20-12-2026.sdx"
+  },
+  {
+   "name": "كيوماكس وسالك أعلى من 211 — نايل سات — عربي (2026-12-08).sdx",
+   "path": "other/qmax-salik-211-nilesat-ar.sdx",
+   "family": "other",
+   "bytes": 23334,
+   "sha256": "e46921980bdf5223f6dde616198b849aa189268557ad58853e3ccabfc4e14510",
+   "upload_date": "2026-12-08",
+   "type": "sdx",
+   "new": true,
+   "added": "2026-12-24",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/qmax-salik-211-nilesat-ar.sdx"
+  },
+  {
+   "name": "كيوماكس وسالك أعلى من 211 — متحرك — عربي (2026-12-08).sdx",
+   "path": "other/qmax-salik-211-motor-ar.sdx",
+   "family": "other",
+   "bytes": 113322,
+   "sha256": "d38dabc182269165e77c7350ea937b0b11470368fa24a9cf6e933cc49b096876",
+   "upload_date": "2026-12-08",
+   "type": "sdx",
+   "new": true,
+   "added": "2026-12-24",
+   "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/qmax-salik-211-motor-ar.sdx"
   }
  ],
  "humax": {
