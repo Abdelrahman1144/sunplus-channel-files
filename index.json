@@ -5167,17 +5167,6 @@
    "url": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/montage/%D9%84%D9%8A%D8%B2%D8%B1%20LAZER%20VS6001%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20%D9%85%D9%88%D9%86%D8%AA%D8%A7%D8%AC%20-%20English%20%282026-12-29%29.bin"
   }
  ],
- "app_formats": {
-  "bin": "open",
-  "sdx": "open",
-  "db": "download-only",
-  "dbn": "download-only",
-  "udf": "download-only",
-  "xml": "download-only",
-  "nsvc": "download-only",
-  "zip": "download-only",
-  "rar": "download-only"
- },
  "humax": {
   "index_url": "https://github.com/Abdelrahman1144/sunplus-channel-files/releases/download/humax-v1/humax-index.json",
   "count": 743,
@@ -5193,5 +5182,31 @@
   "new_count": 15,
   "family": "software",
   "generated_at": "2026-12-14T22:36:05Z"
- }
+ },
+ "app_opens": [
+  "tll",
+  "samsung_zip",
+  "servicelist",
+  "db15",
+  "multistream",
+  "chmax",
+  "e2",
+  "sdx",
+  "xml",
+  "montage",
+  "twin",
+  "amdb",
+  "nsvc",
+  "flashdump"
+ ],
+ "download_only": [
+  "udf",
+  "hnf",
+  "dbn",
+  "db",
+  "tcl",
+  "zip",
+  "rar"
+ ],
+ "format_note": "app_opens is the parser list confirmed by the app; anything not listed, or uncertain, is download-only."
 }
