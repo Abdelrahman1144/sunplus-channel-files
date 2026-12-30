@@ -1,0 +1,824 @@
+[SATELLITE_NAME_LIST]
+##-------------------------+
+# Index  Satellite_Name    |
+#-------------------------+
+1          "Astra"
+2          "Hotbird"
+3          "Nilesat"
+4          "Eutelsat W2"
+5          "Eutelsat W3"
+6          "Sirius 2"
+7          "Intelsat707CB"
+8          "Intelsat707Ku"
+9          "Telecom 2B/2D"
+10         "NSS 703 CB"
+11         "NSS 703 Ku"
+12         "NSS 803 CB"
+13         "NSS 803 Ku"
+14         "Intelsat605CB"
+15         "Intelsat605Ku"
+16         "Hispasat"
+17         "Telstar12"
+18         "Kopernikus3"
+19         "Arabsat2/3ACB"
+20         "Arabsat2/3AKu"
+21         "Eutelsat W4"
+22         "Astra2A,2B,2D"
+23         "NSS 806"
+24         "Turksat 1B"
+25         "Turksat 1C"
+26         "Amos"
+27         "Thor2,3"
+28         "PAS7,10 CB"
+29         "PAS7,10 Ku"
+30         "Asiasat2 CB"
+31         "Asiasat2 Ku"
+32         "Asiasat3S"
+33         "Insat 2E"
+34         "Thaicom2,3 CB"
+35         "Thaicom2,3 Ku"
+36         "Eurobird"
+37         "Eutelsat W1"
+38         "Arabsat2B CB"
+39         "Arabsat2B Ku"
+40         "USER3"
+[SATELLITE]
+#----------------------------------------------------------------------+
+#  Index    Name          Blank  LNB_LO   LNB_LO Position Posotioner   |
+#                                HIGH     LOW                          |
+#----------------------------------------------------------------------+
+1     "Astra"           Y    10600    9750    1     0
+2     "Hotbird"         Y    10600    9750    2     0
+3     "Nilesat"         N    10600    9750    3     0
+4     "Eutelsat W2"     Y    10600    9750    4     0
+5     "Eutelsat W3"     Y    5150     0000    5     40
+6     "Sirius 2"        Y    10600    9750    6     0
+7     "Intelsat707CB"   Y    5150     0000    7     0
+8     "Intelsat707Ku"   Y    10600    9750    8     0
+9     "Telecom 2B/2D"   Y    10600    9750    9     0
+10    "NSS 703 CB"      Y    5150     0000    10    0
+11    "NSS 703 Ku"      Y    10600    9750    11    0
+12    "NSS 803 CB"      Y    5150     0000    12    0
+13    "NSS 803 Ku"      Y    10600    9750    13    0
+14    "Intelsat605CB"   Y    5150     0000    14    0
+15    "Intelsat605Ku"   Y    10600    9750    15    0
+16    "Hispasat"        Y    10600    9750    16    0
+17    "Telstar12"       Y    10600    9750    17    0
+18    "Kopernikus3"     Y    10600    9750    18    0
+19    "Arabsat2/3ACB"   Y    5150     0000    19    0
+20    "Arabsat2/3AKu"   Y    10600    9750    20    0
+21    "Eutelsat W4"     Y    10600    9750    21    0
+22    "Astra2A,2B,2D"   Y    10600    9750    22    0
+23    "NSS 806"         Y    5150     0000    23    0
+24    "Turksat 1B"      Y    10600    9750    24    0
+25    "Turksat 1C"      Y    10600    9750    25    0
+26    "Amos"            Y    10600    9750    26    0
+27    "Thor2,3"         Y    10600    9750    27    0
+28    "PAS7,10 CB"      Y    5150     0000    28    0
+29    "PAS7,10 Ku"      Y    10600    9750    29    0
+30    "Asiasat2 CB"     Y    5150     0000    30    0
+31    "Asiasat2 Ku"     Y    10600    9750    31    0
+32    "Asiasat3S"       Y    5150     0000    32    0
+33    "Insat 2E"        Y    5150     0000    33    0
+34    "Thaicom2,3 CB"   Y    5150     0000    34    0
+35    "Thaicom2,3 Ku"   Y    10600    9750    35    0
+36    "Eurobird"        Y    10600    9750    36    0
+37    "Eutelsat W1"     Y    10600    9750    37    0
+38    "Arabsat2B CB"    Y    5150     0000    38    0
+39    "Arabsat2B Ku"    Y    10600    9750    39    0
+40    "USER3"           Y    10600    9750    40    0
+[DIGITAL TP]
+#---------------------------------------------------------+
+# D_TP   SAT   Frequency  Symbol    Polari-    Comment    |
+# Index  Index   (MHz)    R. (KHz)   zation               |
+#---------------------------------------------------------+
+1     3      12053      27500   V     "Nilesat"                      65535    65535
+2     3      12149      27500   H     "Nilesat"                      65535    65535
+3     3      11862      27500   V     "Nilesat"                      65535    65535
+4     3      10873      27500   V     "Nilesat"                      65535    65535
+5     3      11766      27500   H     "Nilesat"                      65535    65535
+6     3      11137      27500   V     "Nilesat"                      65535    65535
+7     3      12226      27500   H     "Nilesat"                      65535    65535
+8     3      11900      27500   V     "Nilesat"                      65535    65535
+9     3      10815      27500   H     "Nilesat"                      65535    65535
+10    3      12563      27500   V     "Nilesat"                      65535    65535
+11    3      11747      27500   V     "Nilesat"                      65535    65535
+12    3      11471      27500   V     "Nilesat"                      65535    65535
+13    3      11277      27500   V     "Nilesat"                      65535    65535
+14    3      11785      27500   V     "Nilesat"                      65535    65535
+15    3      11430      27500   V     "Nilesat"                      65535    65535
+16    3      10971      27500   V     "Nilesat"                      65535    65535
+17    3      11179      27500   V     "Nilesat"                      65535    65535
+18    3      12303      27500   H     "Nilesat"                      65535    65535
+19    3      12207      27500   V     "Nilesat"                      65535    65535
+20    3      12015      27500   V     "Nilesat"                      65535    65535
+21    3      11823      27500   V     "Nilesat"                      65535    65535
+22    3      12093      27500   V     "Nilesat"                      65535    65535
+23    3      11842      27500   H     "Nilesat"                      65535    65535
+24    3      11096      27500   H     "Nilesat"                      65535    65535
+25    3      11678      27500   V     "Nilesat"                      65535    65535
+26    3      12034      27500   H     "Nilesat"                      65535    65535
+27    3      11977      27500   V     "Nilesat"                      65535    65535
+28    3      12687      27500   H     "Nilesat"                      65535    65535
+29    3      10971      27500   H     "Nilesat"                      65535    65535
+30    3      11938      30000   V     "Nilesat"                      65535    65535
+31    3      11680      27500   H     "Nilesat"                      65535    65535
+32    3      11637      27500   V     "Nilesat"                      65535    65535
+33    3      12604      27500   V     "Nilesat"                      65535    65535
+34    3      11013      27500   V     "Nilesat"                      65535    65535
+35    3      11641      27500   H     "Nilesat"                      65535    65535
+36    3      11603      27500   H     "Nilesat"                      65535    65535
+37    3      11353      27500   V     "Nilesat"                      65535    65535
+38    3      11554      27500   V     "Nilesat"                      65535    65535
+39    3      12563      27500   H     "Nilesat"                      65535    65535
+40    3      10727      27500   H     "Nilesat"                      65535    65535
+41    3      10892      27500   H     "Nilesat"                      65535    65535
+42    3      11392      27500   V     "Nilesat"                      65535    65535
+43    3      11315      27500   V     "Nilesat"                      65535    65535
+44    3      11958      27500   H     "Nilesat"                      65535    65535
+45    3      12646      27500   H     "Nilesat"                      65535    65535
+46    3      12729      27500   V     "Nilesat"                      65535    65535
+47    3      12130      27500   V     "Nilesat"                      65535    65535
+48    3      11219      27500   H     "Nilesat"                      65535    65535
+49    3      12729      27500   H     "Nilesat"                      65535    65535
+50    3      12284      27500   V     "Nilesat"                      65535    65535
+51    3      12380      30000   H     "Nilesat"                      65535    65535
+52    3      12169      30000   V     "Nilesat"                      65535    65535
+53    3      11565      27500   H     "Nilesat"                      65535    65535
+54    3      11411      30000   H     "Nilesat"                      65535    65535
+55    3      12687      27500   V     "Nilesat"                      65535    65535
+56    3      11258      27500   H     "Nilesat"                      65535    65535
+57    3      11449      27500   H     "Nilesat"                      65535    65535
+58    3      12418      30000   H     "Nilesat"                      65535    65535
+59    3      11137      27500   H     "Nilesat"                      65535    65535
+60    3      12322      30000   V     "Nilesat"                      65535    65535
+61    3      10834      27500   V     "Nilesat"                      65535    65535
+62    3      11054      27500   V     "Nilesat"                      65535    65535
+63    3      11373      27500   H     "Nilesat"                      65535    65535
+[DIGITAL CHANNEL]
+#-----------------------------------------------------------------+
+# SVC   D_TP  SAT   SVC     SVC       SVC         Active  Blank   |
+# Index Index Index ID(hex) Type      Name        Audio           |
+#-----------------------------------------------------------------+
+1     1         3       8AA        TV          "Al-Majd3"           1       N       0       2310       2311       2310       
+2     2         3       15E1       TV          "Saudi CH For Quran" 1       N       0       2308       2309       2308       
+3     2         3       15E2       TV          "Saudi CH For"       1       N       0       2301       2311       2301       
+4     3         3       D1         TV          "Misr Quran Kareem"  1       N       0       2025       2026       2025       
+5     1         3       8A4        TV          "Al Nas"             1       N       0       2112       2113       2112       
+6     4         3       1F41       TV          "AL RAHMA"           1       N       0       1601       2601       1601       
+7     5         3       203        TV          "Azhari"             1       N       0       3006       1305       3006       
+8     6         3       1C89       TV          "BIN OTHAIMEEN"      1       N       0       7313       7314       7313       
+9     1         3       8A5        TV          "AL NADA TV"         1       N       0       2315       2316       2315       
+10    7         3       83D        TV          "AL Resala"          1       N       0       2131       2132       2131       
+11    8         3       647        TV          "Al Fath Sonnah TV"  1       N       0       1601       1602       1601       
+12    9         3       10         TV          "Al Basira"          1       N       0       790       1046       790       
+13    6         3       1C8E       TV          "Alerth-Alnbawi"     1       N       0       7327       4230       7327       
+14    8         3       642        TV          "ALFATH TV"          1       N       0       1003       1004       1003       
+15    10        3       EC         TV          "ALS3YDA MADEEH"     1       N       0       1236       2236       1236       
+16    10        3       EB         TV          "Madah"              1       N       0       1235       2235       1235       
+17    11        3       6D         TV          "MDEEH"              1       N       0       1009       1209       1009       
+18    12        3       B          TV          "MBC 3"              1       N       0       1101       1102       1101       
+19    13        3       C          TV          "CN ARABIA"          1       N       0       4081       4082       4081       
+20    14        3       710        TV          "SPACETOON ARABIC"   1       N       0       1003       1004       1003       
+21    15        3       4B6        TV          "Wanasat Baby"       1       N       0       2061       2062       2061       
+22    15        3       4B1        TV          "Karameesh TV"       1       N       0       2011       2012       2011       
+23    16        3       195        TV          "Al Jazeera Documen" 1       N       0       520       730       520       
+24    17        3       1CF2       TV          "EDUC 1"             1       N       0       7429       7430       7429       
+25    18        3       900        TV          "Madrastna 1"        1       N       0       2310       2311       2310       
+26    17        3       1CF1       TV          "Madrastna 2"        1       N       0       7425       7426       7425       
+27    19        3       C90        TV          "Madrastna 3"        1       N       0       1050       1051       1050       
+28    17        3       1CF4       TV          "Learning passport"  1       N       0       7435       7436       7435       
+29    17        3       1CF5       TV          "Learning passport"  1       N       0       7438       7439       7438       
+30    8         3       643        TV          "Misr Al Zera3eya"   1       N       0       1305       1306       1305       
+31    5         3       1F5        TV          "AL oula"            1       N       0       1001       1201       1001       
+32    1         3       89E        TV          "Althanya"           1       N       0       2118       2119       2118       
+33    17        3       1CE9       TV          "ALKAHERA"           1       N       0       7401       7402       7401       
+34    17        3       1CEA       TV          "ALKANAL"            1       N       0       7404       7405       7404       
+35    17        3       1CEB       TV          "ALASKANDRIA"        1       N       0       7407       7408       7407       
+36    17        3       1CEC       TV          "ALDELTA"            1       N       0       7410       7411       7410       
+37    17        3       1CED       TV          "ALSA3EED"           1       N       0       7413       7414       7413       
+38    17        3       1CEE       TV          "TEBA"               1       N       0       7416       7417       7416       
+39    9         3       32         TV          "Alsay3da"           1       N       0       848       1104       848       
+40    4         3       1F57       TV          "Almasrawya TV"      1       N       0       1623       2623       1623       
+41    17        3       1CEF       TV          "AL Masryia SD"      1       N       0       7419       7420       7419       
+42    5         3       1EA        TV          "Al Kahera Wal Nas"  1       N       0       3088       3089       3088       
+43    20        3       515        TV          "Al Kahera Wal Nas"  1       N       0       2250       2251       2250       
+44    21        3       457        TV          "ELMEHWAR"           1       N       0       1004       1013       1004       
+45    3         3       CE         TV          "ON E"               1       N       0       2016       2017       2016       
+46    3         3       D0         TV          "ON Drama"           1       N       0       2022       2023       2022       
+47    22        3       1326       TV          "dmc"                1       N       0       4904       4905       4904       
+48    22        3       1329       TV          "dmc drama"          1       N       0       4913       4914       4913       
+49    3         3       CD         TV          "CBC Drama"          1       N       0       2013       2014       2013       
+50    14        3       709        TV          "Al-Nahar One"       1       N       0       1801       1901       1801       
+51    11        3       6E         TV          "Al-Nahar Life"      1       N       0       1010       1011       1010       
+52    14        3       70A        TV          "Al-Nahar Drama"     1       N       0       1802       1902       1802       
+53    19        3       C84        TV          "ALhayat"            1       N       0       1007       1008       1007       
+54    14        3       70F        TV          "Alhayat Muslsalat"  1       N       0       1807       1907       1807       
+55    1         3       899        TV          "AL Shams"           1       N       0       2101       2111       2101       
+56    20        3       520        TV          "Al Shams Drama"     1       N       0       1307       2013       1307       
+57    23        3       259        TV          "TeN TV"             1       N       0       1230       1232       1230       
+58    14        3       712        TV          "HYA"                1       N       0       2300       2301       2300       
+59    4         3       1F4C       TV          "EL MAHROUSA TV"     1       N       0       1612       2612       1612       
+60    24        3       12         TV          "Misr ElBald"        1       N       0       792       1048       792       
+61    21        3       458        TV          "AlHadath Alyoum"    1       N       0       1020       1023       1020       
+62    23        3       25D        TV          "Nile Life"          1       N       0       3041       3043       3041       
+63    5         3       1FA        TV          "Nile Culture"       1       N       0       1006       1206       1006       
+64    1         3       89D        TV          "Nile TV"            1       N       0       2116       2117       2116       
+65    20        3       51A        TV          "MBC MASR"           1       N       0       2290       2291       2290       
+66    21        3       452        TV          "MBC Masr 2"         1       N       0       1015       1016       1015       
+67    12        3       8          TV          "MBC Bollywood"      1       N       0       801       802       801       
+68    13        3       7          TV          "ZEE ALWAN Egypt"    1       N       0       4171       4172       4171       
+69    13        3       6          TV          "ZEE ALWAN."         1       N       0       2821       2822       2821       
+70    21        3       453        TV          "Mix Bel Araby"      1       N       0       1009       1003       1009       
+71    23        3       276        TV          "Mix One"            1       N       0       3001       3002       3001       
+72    1         3       89F        TV          "Panorama Drama"     1       N       0       2012       2013       2012       
+73    1         3       8A0        TV          "Panorama Drama 2"   1       N       0       2016       2017       2016       
+74    23        3       25E        TV          "Nile Drama"         1       N       0       3051       3053       3051       
+75    9         3       C          TV          "Alatwla Drama"      1       N       0       786       1042       786       
+76    9         3       22         TV          "Alhwanem Drama"     1       N       0       820       1076       820       
+77    9         3       38         TV          "Beit ElDrama"       1       N       0       854       1110       854       
+78    9         3       2E         TV          "EL WAHA DRAMA"      1       N       0       838       1094       838       
+79    4         3       1F44       TV          "Elkholasa mosalsal" 1       N       0       1604       2604       1604       
+80    9         3       A          TV          "New Drama"          1       N       0       784       1040       784       
+81    9         3       E          TV          "New Drama 2"        1       N       0       788       1044       788       
+82    9         3       5          TV          "Top Drama"          1       N       0       773       1029       773       
+83    21        3       454        TV          "AL SABAH"           1       N       0       1010       1011       1010       
+84    10        3       EF         TV          "ALFA DRAMA"         1       N       0       1239       2239       1239       
+85    10        3       E8         TV          "ALFA HEKAYAT"       1       N       0       1232       2232       1232       
+86    10        3       E0         TV          "Al Ostoura"         1       N       0       1224       2224       1224       
+87    10        3       CE         TV          "Al3ylh TV"          1       N       0       1206       2206       1206       
+88    9         3       F          TV          "Alatawla Hekayat"   1       N       0       789       1045       789       
+89    10        3       D3         TV          "Alhara"             1       N       0       1211       2211       1211       
+90    25        3       19C8       TV          "Alking Drama TV"    1       N       0       6602       6603       6602       
+91    10        3       DA         TV          "Altahoona"          1       N       0       1218       2218       1218       
+92    10        3       DE         TV          "Altamselia"         1       N       0       1222       2222       1222       
+93    25        3       19AA       TV          "Beirut Drama"       1       N       0       6572       6573       6572       
+94    10        3       F7         TV          "Cleopatra TV"       1       N       0       1247       2247       1247       
+95    10        3       F9         TV          "DAHAB MOSALSALAT"   1       N       0       1249       2249       1249       
+96    10        3       E5         TV          "Dahab drama tv"     1       N       0       1229       2229       1229       
+97    25        3       1BA8       TV          "Dolly Alyoom"       1       N       0       7082       7083       7082       
+98    25        3       1B8A       TV          "Dolly Drama"        1       N       0       7052       7053       7052       
+99    25        3       1B94       TV          "Dolly Mosalsalat"   1       N       0       7062       7063       7062       
+100   25        3       1FA4       TV          "Dolly turkey"       1       N       0       8102       8103       8102       
+101   10        3       E1         TV          "Drama Alyoom"       1       N       0       1225       2000       1225       
+102   10        3       EA         TV          "Drama Be Alaraby"   1       N       0       1234       2234       1234       
+103   25        3       19A0       TV          "El Omda Al yom"     1       N       0       6562       6563       6562       
+104   25        3       1FD6       TV          "El Omda Drama"      1       N       0       8152       8153       8152       
+105   25        3       19FA       TV          "El3rosa Drama"      1       N       0       6652       6653       6652       
+106   25        3       1FC2       TV          "El3rosa Moslslat"   1       N       0       8132       8133       8132       
+107   10        3       D0         TV          "Elkhoulasa Drama"   1       N       0       1208       2208       1208       
+108   25        3       1F86       TV          "Elzaeem Drama"      1       N       0       8072       8073       8072       
+109   25        3       195A       TV          "Fox Be Elaraby TV"  1       N       0       6492       6493       6492       
+110   10        3       F1         TV          "Hikayh TV"          1       N       0       1241       2241       1241       
+111   10        3       DB         TV          "Hogan TV"           1       N       0       1219       2219       1219       
+112   10        3       CF         TV          "Home TV"            1       N       0       1207       2207       1207       
+113   25        3       1B58       TV          "Light Drama"        1       N       0       7002       7003       7002       
+114   25        3       1A04       TV          "Melody Drama"       1       N       0       6662       6663       6662       
+115   25        3       1FE0       TV          "One Drama"          1       N       0       8162       8163       8162       
+116   25        3       198C       TV          "Beirut Alyoom"      1       N       0       6542       6543       6542       
+117   10        3       D1         TV          "Layali Zaman"       1       N       0       1209       2209       1209       
+118   4         3       1F55       TV          "Nawader TV"         1       N       0       1621       2621       1621       
+119   8         3       652        TV          "Wanas TV"           1       N       0       1311       1312       1311       
+120   25        3       1BB2       TV          "El3rosa Elyoum"     1       N       0       7092       7093       7092       
+121   26        3       2BC        TV          "Beity TV"           1       N       0       566       567       566       
+122   7         3       839        TV          "Rotana Drama"       1       N       0       2116       2117       2116       
+123   10        3       DD         TV          "Al Dawaar"          1       N       0       1221       2221       1221       
+124   23        3       267        TV          "Maspero Zaman"      1       N       0       3003       3004       3003       
+125   7         3       83A        TV          "Rotana Cinema EGY"  1       N       0       2119       2120       2119       
+126   7         3       838        TV          "Rotana Classic"     1       N       0       2113       2114       2113       
+127   7         3       83B        TV          "Rotana Cinema KSA"  1       N       0       2125       2126       2125       
+128   26        3       2BD        TV          "Cima"               1       N       0       512       650       128       
+129   25        3       1B62       TV          "Melody Aflam"       1       N       0       7012       7013       7012       
+130   1         3       8A1        TV          "Panorama Film"      1       N       0       2018       2019       2018       
+131   9         3       2          TV          "Alatawla Cinema"    1       N       0       770       1026       770       
+132   9         3       9          TV          "El Khoulasa Cinema" 1       N       0       777       1033       777       
+133   10        3       F0         TV          "ALFA CINEMA"        1       N       0       1240       2240       1240       
+134   25        3       1FAE       TV          "Alking Aflam"       1       N       0       8112       8113       8112       
+135   25        3       1982       TV          "Beirut Aflam"       1       N       0       6532       6533       6532       
+136   25        3       1996       TV          "Beirut Cinema"      1       N       0       6552       6553       6552       
+137   10        3       E6         TV          "El Khoulasa Classi" 1       N       0       1230       2230       1230       
+138   25        3       1FCC       TV          "El Omda Aflam"      1       N       0       8142       8143       8142       
+139   25        3       19F0       TV          "El3rosa Aflam"      1       N       0       6642       6643       6642       
+140   25        3       19BE       TV          "El3rosa Cinema"     1       N       0       6592       6593       6592       
+141   25        3       1F9A       TV          "Elzaeem Cinema"     1       N       0       8092       8093       8092       
+142   10        3       E7         TV          "Time Zaman TV"      1       N       0       1231       2231       1231       
+143   9         3       7          TV          "TOP Zaman"          1       N       0       775       1031       775       
+144   25        3       1978       TV          "West Elbalad Zaman" 1       N       0       6522       6523       6522       
+145   25        3       1F68       TV          "Dolly cinema"       1       N       0       8042       8043       8042       
+146   23        3       266        TV          "Nile Cinema"        1       N       0       1022       1222       1022       
+147   14        3       711        TV          "Mix"                1       N       0       1809       1909       1809       
+148   14        3       70C        TV          "CBC Sofra"          1       N       0       1804       1904       1804       
+149   1         3       8A2        TV          "Panorama Food"      1       N       0       2106       2107       2106       
+150   3         3       CC         TV          "CBC Sofra"          1       N       0       2010       2011       2010       
+151   20        3       521        TV          "ON SPORT"           1       N       0       1302       1303       1302       
+152   20        3       522        TV          "ON SPORT MAX"       1       N       0       1309       1310       1309       
+153   20        3       523        TV          "ON SPORT PLUS"      1       N       0       1311       1312       1311       
+154   11        3       71         TV          "Al Ahly SD"         1       N       0       1029       1030       1029       
+155   22        3       1328       TV          "Zamalek Sports"     1       N       0       4910       4911       4910       
+156   23        3       25F        TV          "Nile Sport"         1       N       0       3061       3063       3061       
+157   10        3       F5         TV          "Hala mosr3a"        1       N       0       1245       2245       1245       
+158   2         3       15E3       TV          "KSA SPORTS 1"       1       N       0       2312       2313       2312       
+159   2         3       15E4       TV          "KSA SPORTS 2"       1       N       0       2314       2315       2314       
+160   2         3       15E5       TV          "KSA SPORTS 3"       1       N       0       2316       2317       2316       
+161   11        3       66         TV          "Al Qahera News SD"  1       N       0       1002       1202       1002       
+162   14        3       70E        TV          "Extra News"         1       N       0       1806       1906       1806       
+163   16        3       192        TV          "Al Jazeera Now"     1       N       0       513       660       513       
+164   16        3       193        TV          "Al Jazeera Live"    1       N       0       514       670       514       
+165   16        3       191        TV          "Al Jazeera"         1       N       0       512       650       512       
+166   12        3       2          TV          "Al Hadath"          1       N       0       201       202       201       
+167   27        3       7D5        TV          "Sky News Arabia"    1       N       0       205       305       205       
+168   2         3       A2C        TV          "Al Ekhbaria"        1       N       0       515       912       515       
+169   16        3       194        TV          "Al Jazeera English" 1       N       0       517       700       517       
+170   11        3       6B         TV          "Al Arabiya"         1       N       0       1007       1207       1007       
+171   19        3       C83        TV          "BBC Arabic"         1       N       0       1002       1005       1002       
+172   11        3       6C         TV          "Al-Arabiya Alhadat" 1       N       0       1008       1208       1008       
+173   28        3       596        TV          "El Sharq TV"        1       N       0       1431       1432       1431       
+174   28        3       5AA        TV          "Mekameleen TV"      1       N       0       1451       1452       1451       
+175   28        3       604        TV          "WATAN TV"           1       N       0       1541       1542       1541       
+176   29        3       1446       TV          "AL ARABY TV"        1       N       0       5192       5193       5192       
+177   30        3       B07        TV          "AlAraby2"           1       N       0       2877       2878       2877       
+178   5         3       20A        TV          "BBC News TV"        1       N       0       1022       1222       1022       
+179   22        3       132A       TV          "Extra Live SD"      1       N       0       4916       4917       4916       
+180   19        3       C86        TV          "France 24"          1       N       0       1025       1026       1025       
+181   28        3       668        TV          "AlQanat9"           1       N       0       1641       1642       1641       
+182   24        3       A          TV          "North Africa"       1       N       0       784       1040       784       
+183   26        3       33C        TV          "RT ARABIC SD"       1       N       0       44       43       44       
+184   23        3       25B        TV          "Nile News"          1       N       0       1002       1202       1002       
+185   31        3       7          TV          "TV7 ELMAARIFA"      1       N       0       701       702       701       
+186   31        3       8          TV          "TV8 EDHAKIRA"       1       N       0       801       802       801       
+187   4         3       1F61       TV          "ELMOLED"            1       N       0       1633       2633       1633       
+188   8         3       645        TV          "Mazzika"            1       N       0       1119       1120       1119       
+189   8         3       650        TV          "Nogoum FM TV"       1       N       0       1307       1308       1307       
+190   19        3       C8C        TV          "A TV"               1       N       0       1035       1036       1035       
+191   7         3       836        TV          "Rotana Clip"        1       N       0       2104       2105       2104       
+192   7         3       835        TV          "Rotana Music"       1       N       0       2101       2102       2101       
+193   22        3       1332       TV          "ALASSEMA"           1       N       0       4940       4941       4940       
+194   32        3       20         TV          "Al_Karama_News"     1       N       0       543       960       543       
+195   13        3       E          TV          "KBS WORLD"          1       N       0       4141       4142       4141       
+196   33        3       FAD        TV          "MANU CHAT"          1       N       0       1040       1024       1040       
+197   26        3       325        TV          "a konoz Alhayat"    1       N       0       565       465       565       
+198   26        3       11         TV          "Alburhan Roukia TV" 1       N       0       544       5672       544       
+199   29        3       1586       TV          "Massaya TV"         1       N       0       5512       5513       5512       
+200   34        3       2          TV          "Sharjah SD"         1       N       0       310       311       310       
+201   35        3       139        TV          "AL ESHRAQ TV"       1       N       0       631       632       631       
+202   4         3       1F48       TV          "AL SALAM TV"        1       N       0       1608       2608       1608       
+203   36        3       DF         TV          "AL SIRAT TV"        1       N       0       631       632       631       
+204   1         3       8A9        TV          "AL-Anbar"           1       N       0       2000       2001       2000       
+205   33        3       FC3        TV          "ALIRAQI DRAMA PLUS" 1       N       0       1197       1046       1197       
+206   24        3       11         TV          "AnwarTV2"           1       N       0       791       1047       791       
+207   37        3       3F5        TV          "BANGAWAZ TV"        1       N       0       1302       1303       1302       
+208   38        3       8AC        TV          "Hala Baghdad TV"    1       N       0       2222       2223       2222       
+209   24        3       23         TV          "Iraq Future"        1       N       0       47       48       47       
+210   39        3       1C26       TV          "Iraqia Kurd"        1       N       0       7211       7212       7211       
+211   10        3       FD         TV          "Music El Iraq"      1       N       0       1253       2253       1253       
+212   39        3       1C25       TV          "Iraqia Turkuman"    1       N       0       7209       7210       7209       
+213   4         3       1F46       TV          "TRT KURDI"          1       N       0       1606       2606       1606       
+214   40        3       128E       TV          "UTV Iraq"           1       N       0       4752       4753       4752       
+215   41        3       C          TV          "NTV IRAQ"           1       N       0       530       1298       530       
+216   26        3       2E2        TV          "Iraq now"           1       N       0       548       5682       548       
+217   9         3       13         TV          "1 IRAQ Drama"       1       N       0       793       1049       793       
+218   18        3       8FF        TV          "Libya Al Hedaya TV" 1       N       0       2307       2308       2307       
+219   20        3       518        TV          "Libya Alrasmia"     1       N       0       1013       1014       1013       
+220   18        3       901        TV          "Libya Radio Quran"  1       N       0       2313       2314       2313       
+221   7         3       83C        TV          "LBC SAT"            1       N       0       2128       2129       2128       
+222   42        3       1B5B       TV          "AL MAYADEEN TV"     1       N       0       1403       2403       1403       
+223   33        3       FC4        TV          "AL SHIFAA TV"       1       N       0       1198       1047       1198       
+224   15        3       4B5        TV          "AL-MUSTAKILA"       1       N       0       2051       2052       2051       
+225   19        3       C8A        TV          "Al Aoula inter"     1       N       0       1030       1031       1030       
+226   43        3       8          TV          "CHADA TV"           1       N       0       6018       6028       6018       
+227   15        3       4B8        TV          "M24 MAROC"          1       N       0       2081       2082       2081       
+228   35        3       196        TV          "Truth TV"           1       N       0       4061       4062       4061       
+229   20        3       51C        TV          "2M Maroc"           1       N       0       1007       1107       1007       
+230   2         3       A29        TV          "Saudi TV"           1       N       0       512       612       512       
+231   2         3       A2D        TV          "Saudia Alaan TV"    1       N       0       516       914       516       
+232   2         3       A2A        TV          "Thikrayatt"         1       N       0       513       712       513       
+233   2         3       A2B        TV          "SBC"                1       N       0       514       812       514       
+234   42        3       1B71       TV          "TRT Arabi"          1       N       0       1425       2425       1425       
+235   44        3       29A        TV          "Jordan Amen"        1       N       0       516       517       516       
+236   30        3       B0A        TV          "Al Thania"          1       N       0       2886       2892       2886       
+237   18        3       904        TV          "Syria News SD"      1       N       0       2323       2324       2323       
+238   30        3       B0B        TV          "Syria TV 01"        1       N       0       2888       2889       2888       
+239   13        3       9          TV          "LTV"                1       N       0       4061       4062       4061       
+240   26        3       33F        TV          "Alsouriya tv"       1       N       0       7210       7215       7210       
+241   9         3       6          TV          "Al Quds Al Yawm"    1       N       0       774       1030       774       
+242   45        3       D2A        TV          "Awdeh"              1       N       0       3372       3373       3372       
+243   45        3       D16        TV          "Palestine"          1       N       0       3352       3353       3352       
+244   21        3       44F        TV          "Palestine"          1       N       0       3092       3093       3092       
+245   45        3       D02        TV          "Palestine Live"     1       N       0       3332       3333       3332       
+246   45        3       BAE        TV          "Palestine News"     1       N       0       2992       2993       2992       
+247   45        3       BA4        TV          "MUSAWA"             1       N       0       2982       2983       2982       
+248   29        3       1630       TV          "Falastini.tv"       1       N       0       5682       5683       5682       
+249   11        3       67         TV          "Sudan TV"           1       N       0       1003       1203       1003       
+250   46        3       1B5B       TV          "TAYBA TV"           1       N       0       7008       7009       7008       
+251   24        3       6          TV          "ALHAWYAH TV"        1       N       0       774       1030       774       
+252   24        3       15         TV          "ALLAHDAH TV"        1       N       0       801       1057       801       
+253   24        3       20         TV          "ALMASIRAH TV"       1       N       0       818       1074       818       
+254   24        3       4          TV          "Al Sahat"           1       N       0       772       1028       772       
+255   24        3       10         TV          "Almasirah Mubashar" 1       N       0       790       1046       790       
+256   8         3       648        TV          "AlSaeedah"          1       N       0       1122       1123       1122       
+257   20        3       51B        TV          "HADRAMAUT TV"       1       N       0       1300       1301       1300       
+258   28        3       5B4        TV          "Yemen Education"    1       N       0       1461       1462       1461       
+259   11        3       6F         TV          "Yemen Today"        1       N       0       1111       1311       1111       
+260   42        3       1B58       TV          "YEMEN SHABAB"       1       N       0       1400       2400       1400       
+261   9         3       3          TV          "Reef Alyemen"       1       N       0       771       1027       771       
+262   36        3       261        TV          "SUHAIL TV"          1       N       0       2609       3609       2609       
+263   15        3       4BA        TV          "Aden Almustakilla"  1       N       0       2101       2102       2101       
+264   47        3       4B5        TV          "OMAN TV General SD" 1       N       0       1250       1251       1250       
+265   35        3       130        TV          "AL THAQALAYN TV"    1       N       0       541       542       541       
+266   38        3       92E        TV          "Al-Ahvaz"           1       N       0       2352       2353       2352       
+267   35        3       193        TV          "Almaaref TV HD"     1       N       0       4031       4032       4031       
+268   40        3       127A       TV          "Asil TV"            1       N       0       4732       4733       4732       
+269   33        3       FAA        TV          "IMAM HUSSEIN TV 2"  1       N       0       1010       1021       1010       
+270   24        3       5          TV          "Mahdi has appeared" 1       N       0       773       1029       773       
+271   36        3       25C        TV          "ERIPM"              1       N       0       2604       3604       2604       
+272   28        3       5A0        TV          "NHK World-Japan"    1       N       0       1441       1442       1441       
+273   9         3       4          TV          "AGHAPY TV"          1       N       0       260       516       260       
+274   45        3       F0A        TV          "AL KERAZA TV"       1       N       0       3852       3853       3852       
+275   40        3       1720       TV          "AL MALAKOOT SATTHE" 1       N       0       5922       5923       5922       
+276   24        3       F          TV          "Al Horreya"         1       N       0       789       1045       789       
+277   9         3       1B         TV          "Al Karma Family"    1       N       0       807       1063       807       
+278   9         3       29         TV          "Alkalema"           1       N       0       833       1089       833       
+279   24        3       2          TV          "Alkarma ME 1"       1       N       0       770       1026       770       
+280   10        3       FA         TV          "Alkarma New Genera" 1       N       0       1250       2250       1250       
+281   9         3       16         TV          "Almagd TV"          1       N       0       54       53       54       
+282   33        3       1717       TV          "CSAT"               1       N       0       5011       1520       5011       
+283   28        3       672        TV          "CTV EGYPT"          1       N       0       1651       1652       1651       
+284   36        3       25E        TV          "Sawt Alitra"        1       N       0       2606       3606       2606       
+285   36        3       264        TV          "KTO"                1       N       0       2612       3612       2612       
+286   24        3       17         TV          "Logos TV"           1       N       0       803       1059       803       
+287   24        3       1          TV          "Loveworld Arabic"   1       N       0       769       1025       769       
+288   36        3       265        TV          "MESat"              1       N       0       2613       3613       2613       
+289   24        3       2D         TV          "Nour Koddass"       1       N       0       837       1093       837       
+290   9         3       36         TV          "Noursat"            1       N       0       852       1108       852       
+291   24        3       3          TV          "SALVATION TV MENA"  1       N       0       771       1027       771       
+292   36        3       CC         TV          "SMTV"               1       N       0       441       442       441       
+293   9         3       24         TV          "TCTT"               1       N       0       310       566       310       
+294   24        3       2C         TV          "Tele Lumiere"       1       N       0       836       1092       836       
+295   9         3       31         TV          "The Grace TV"       1       N       0       841       1097       841       
+296   42        3       1B5E       TV          "Al Hayat"           1       N       0       1406       2406       1406       
+297   42        3       1B5A       TV          "Alkarma Disciplesh" 1       N       0       1402       2402       1402       
+298   42        3       1B61       TV          "SBN Global"         1       N       0       1409       2409       1409       
+299   24        3       1A         TV          "Koogi"              1       N       0       806       1062       806       
+300   10        3       FE         TV          "GTV"                1       N       0       1254       2254       1254       
+301   22        3       1331       TV          "AlHayat 3"          1       N       0       4937       4938       4937       
+302   22        3       1330       TV          "AlHayat Sport"      1       N       0       4934       4935       4934       
+303   22        3       132F       TV          "AlHayat 2"          1       N       0       4931       4932       4931       
+304   22        3       132E       TV          "Alhayat We Alnas"   1       N       0       4928       4929       4928       
+305   5         3       1F9        TV          "Nile Family"        1       N       0       1005       1205       1005       
+306   12        3       16         TV          "Shopping 3"         1       N       0       2201       2202       2201       
+307   22        3       132D       TV          "ALhayah ALaan"      1       N       0       4925       4926       4925       
+308   28        3       67C        TV          "RUDAW"              1       N       0       1661       1662       1661       
+309   8         3       641        TV          "TV5"                1       N       0       1000       1200       1000       
+310   42        3       1B62       TV          "MTA3"               1       N       0       1410       2410       1410       
+311   42        3       1B64       TV          "Aliman TV"          1       N       0       1412       2412       1412       
+312   35        3       192        TV          "Imam Reza TV HD"    1       N       0       4021       4022       4021       
+313   36        3       262        TV          "TAHA"               1       N       0       2610       3610       2610       
+314   35        3       132        TV          "HodHod TV"          1       N       0       561       562       561       
+315   23        3       25C        TV          "Nile Comedy"        1       N       0       1003       3032       1003       
+316   48        3       6A         TV          "MBC 2"              1       N       0       106       206       106       
+317   48        3       6B         TV          "MBC IRAQ"           1       N       0       107       207       107       
+318   22        3       132C       TV          "dmc masraheyat"     1       N       0       4922       4923       4922       
+319   14        3       70D        TV          "CBC Drama"          1       N       0       1805       1905       1805       
+320   48        3       6C         TV          "MBC MASR 2"         1       N       0       108       208       108       
+321   48        3       6D         TV          "TEST"               1       N       0       109       209       109       
+322   5         3       1E9        TV          "Test"               1       N       0       3003       3004       3003       
+323   5         3       1EB        TV          "Test"               1       N       0       1003       2002       1003       
+324   5         3       1F7        TV          "Test"               1       N       0       3008       3009       3008       
+325   5         3       1FC        TV          "Test"               1       N       0       3083       3084       3083       
+326   23        3       258        TV          "Test"               1       N       0       1240       1242       1240       
+327   23        3       26A        TV          "Test"               1       N       0       3005       3006       3005       
+328   7         3       83F        TV          "Test"               1       N       0       2137       2138       2137       
+329   18        3       902        TV          "Test"               1       N       0       2316       2317       2316       
+330   18        3       903        TV          "Test"               1       N       0       2319       2320       2319       
+331   49        3       1D50       TV          "Test"               1       N       0       7504       7527       7504       
+332   49        3       1D51       TV          "Test"               1       N       0       7505       7529       7505       
+333   49        3       1D52       TV          "Test HD 2"          1       N       0       7506       7531       7506       
+334   49        3       1D53       TV          "Test HD 3"          1       N       0       7507       7533       7507       
+335   49        3       1D54       TV          "Test"               1       N       0       7508       7537       7508       
+336   49        3       1D55       TV          "Test"               1       N       0       7509       7539       7509       
+337   16        3       196        TV          "TEST"               1       N       0       521       740       521       
+338   6         3       1C8B       TV          "Test"               1       N       0       7318       7319       7318       
+339   6         3       1C99       TV          "Test"               1       N       0       7359       7360       7359       
+340   6         3       1C9A       TV          "Test"               1       N       0       7362       7363       7362       
+341   17        3       1CF3       TV          "Test"               1       N       0       7432       7433       7432       
+342   17        3       1CF6       TV          "Test"               1       N       0       7441       7442       7441       
+343   17        3       1CF7       TV          "Test"               1       N       0       7444       7445       7444       
+344   12        3       7          TV          "TEST"               1       N       0       701       702       701       
+345   12        3       17         TV          "Test"               1       N       0       2301       2302       2301       
+346   11        3       65         TV          "Test"               1       N       0       1001       1201       1001       
+347   11        3       70         TV          "Test"               1       N       0       1026       1028       1026       
+348   11        3       78         TV          "Test"               1       N       0       1016       1017       1016       
+349   14        3       713        TV          "Test"               1       N       0       1811       1911       1811       
+350   14        3       714        TV          "Test"               1       N       0       1812       1912       1812       
+351   14        3       715        TV          "Test"               1       N       0       1813       1913       1813       
+352   14        3       717        TV          "Test"               1       N       0       1815       1915       1815       
+353   14        3       718        TV          "Test"               1       N       0       1816       1916       1816       
+354   21        3       44E        TV          "Test"               1       N       0       1018       1019       1018       
+355   21        3       456        TV          "Test"               1       N       0       1122       1123       1122       
+356   3         3       CF         TV          "Test"               1       N       0       2019       2020       2019       
+357   8         3       649        TV          "Test"               1       N       0       1005       1007       1005       
+358   30        3       AF1        TV          "Test"               1       N       0       2801       2001       2801       
+359   30        3       AF4        TV          "Test"               1       N       0       4041       4042       4041       
+360   30        3       AF5        TV          "Test"               1       N       0       4043       4044       4043       
+361   30        3       AF6        TV          "Test"               1       N       0       4045       4046       4045       
+362   30        3       AFB        TV          "Test"               1       N       0       4151       4152       4151       
+363   30        3       AFC        TV          "Test"               1       N       0       2821       2822       2821       
+364   30        3       AFD        TV          "Test"               1       N       0       4131       48       4131       
+365   30        3       B0C        TV          "Test"               1       N       0       2890       2891       2890       
+366   27        3       7D4        TV          "Test"               1       N       0       204       304       204       
+367   20        3       51F        TV          "Test"               1       N       0       1305       2010       1305       
+368   1         3       89A        TV          "Test"               1       N       0       2102       2122       2102       
+369   1         3       8A3        TV          "Test"               1       N       0       2108       2109       2108       
+370   1         3       8A6        TV          "Test"               1       N       0       2318       2319       2318       
+371   19        3       C85        TV          "Test"               1       N       0       257       256       257       
+372   19        3       C87        TV          "Test"               1       N       0       1009       1010       1009       
+373   19        3       C89        TV          "Test"               1       N       0       1022       1023       1022       
+374   19        3       C8B        TV          "Test"               1       N       0       1003       1004       1003       
+375   19        3       C8F        TV          "Test"               1       N       0       1047       1048       1047       
+376   46        3       1B5C       TV          "Test"               1       N       0       7011       7012       7011       
+377   46        3       1B5D       TV          "Test"               1       N       0       7014       7015       7014       
+378   46        3       1B5E       TV          "Test"               1       N       0       7017       7018       7017       
+379   46        3       1B61       TV          "Test"               1       N       0       7026       7027       7026       
+380   46        3       1B62       TV          "Test"               1       N       0       7029       7030       7029       
+381   46        3       1B63       TV          "Test"               1       N       0       7032       7033       7032       
+382   46        3       1B64       TV          "Â’—«ËÍ ”« "         1       N       0       7035       7036       7035       
+383   46        3       1B65       TV          "masrawysat.com"     1       N       0       7038       7039       7038       
+384   46        3       1B66       TV          "30/12/2026"         1       N       0       7041       7042       7041       
+385   44        3       357        RADIO       "Aghwar Shamaliah"   1       N       0       8191       853       853       
+386   42        3       1B6C       RADIO       "AL BACHAEER RADIO"  1       N       0       8191       2420       8191       
+387   50        3       A45        RADIO       "Bangali"            1       N       0       8191       1056       1056       
+388   47        3       4C3        RADIO       "Classic Radio"      1       N       0       8191       1249       1249       
+389   50        3       A41        RADIO       "Ekhbaria"           1       N       0       8191       1052       1052       
+390   47        3       4C1        RADIO       "English Radio"      1       N       0       8191       1247       1247       
+391   6         3       1CA2       RADIO       "ERI Radio 1"        1       N       0       8191       7390       7390       
+392   50        3       A3F        RADIO       "Eurpean Radio"      1       N       0       8191       1071       1071       
+393   50        3       A43        RADIO       "French"             1       N       0       8191       1054       1054       
+394   47        3       4BF        RADIO       "General Radio"      1       N       0       8191       1245       1245       
+395   41        3       36         RADIO       "Hawa Dijlah"        1       N       0       8191       5402       5402       
+396   50        3       A3C        RADIO       "Holly Quran"        1       N       0       8191       1061       1061       
+397   47        3       4C2        RADIO       "Holy Quran Radio"   1       N       0       8191       1248       1248       
+398   50        3       A46        RADIO       "Hona AlAzim"        1       N       0       8191       1057       1057       
+399   50        3       A3E        RADIO       "Jedda Radio"        1       N       0       8191       1081       1081       
+400   26        3       316        RADIO       "Jordan Radio"       1       N       0       8191       762       762       
+401   44        3       35B        RADIO       "Jordan Radio"       1       N       0       8191       871       871       
+402   51        3       1633       RADIO       "Khalijat"           1       N       0       8191       323       323       
+403   50        3       A47        RADIO       "khozama"            1       N       0       8191       1058       1058       
+404   51        3       1634       RADIO       "Monawat"            1       N       0       8191       324       324       
+405   52        3       11AA       RADIO       "MOR Global Radio"   1       N       0       8191       322       322       
+406   50        3       A42        RADIO       "Mowajhat"           1       N       0       8191       1053       1053       
+407   50        3       A40        RADIO       "Nedaa El Islam"     1       N       0       8191       1051       1051       
+408   32        3       2F         RADIO       "Noor FM 105.3"      1       N       0       8191       1110       1110       
+409   50        3       A44        RADIO       "Pishto"             1       N       0       8191       1055       1055       
+410   26        3       33E        RADIO       "Quraan Kareem"      1       N       0       8191       830       765       
+411   44        3       34C        RADIO       "Quran Kareem"       1       N       0       8191       415       415       
+412   44        3       34E        RADIO       "Quran Kareem"       1       N       0       8191       662       662       
+413   44        3       351        RADIO       "Quran Kareem Aqaba" 1       N       0       8191       663       8191       
+414   44        3       359        RADIO       "Quran Kareem irbid" 1       N       0       8191       870       870       
+415   44        3       34F        RADIO       "Quran Kareem"       1       N       0       8191       416       416       
+416   44        3       323        RADIO       "Quran Kareem"       1       N       0       8191       256       256       
+417   26        3       7          RADIO       "Quran Kareem"       1       N       0       8191       1234       1234       
+418   44        3       352        RADIO       "Quran Kareem maan"  1       N       0       8191       664       664       
+419   44        3       35A        RADIO       "Quran Kareem"       1       N       0       8191       691       691       
+420   31        3       D          RADIO       "RADI0_CHAINE 3"     1       N       0       8191       671       671       
+421   44        3       34D        RADIO       "Radio AL Wasat"     1       N       0       8191       2425       2425       
+422   44        3       34A        RADIO       "Radio Fann Jordan"  1       N       0       8191       260       260       
+423   37        3       407        RADIO       "RADIO SAMA"         1       N       0       8191       3103       3103       
+424   53        3       17DE       RADIO       "Radio WAL"          1       N       0       8191       6112       6112       
+425   44        3       34B        RADIO       "Radio Yaqeen"       1       N       0       8191       261       8191       
+426   50        3       A3D        RADIO       "Riyad Radio"        1       N       0       8191       1091       1091       
+427   44        3       349        RADIO       "Rotana Radio"       1       N       0       8191       259       259       
+428   44        3       348        RADIO       "Rotana Tarab"       1       N       0       8191       258       258       
+429   38        3       9F6        RADIO       "Rowaduna FM"        1       N       0       8191       2552       2552       
+430   44        3       32C        RADIO       "Sawt Al-alam"       1       N       0       8191       302       302       
+431   47        3       4C4        RADIO       "Sawtoman 1 Radio"   1       N       0       8191       1253       1253       
+432   47        3       4C5        RADIO       "Sawtoman 2 Radio"   1       N       0       8191       1252       1252       
+433   47        3       4C0        RADIO       "Shabab Radio"       1       N       0       8191       1246       1246       
+434   44        3       358        RADIO       "Tafilah Radio"      1       N       0       8191       860       860       
+435   51        3       1632       RADIO       "Tarabiyat"          1       N       0       8191       322       322       
+436   37        3       405        RADIO       "TWR Arabic ≈–«Ÿ…"   1       N       0       8191       2903       2903       
+437   29        3       1626       RADIO       "Watan Palestine"    1       N       0       8191       5672       5672       
+438   54        3       B          RADIO       "Abu Dhabi FM"       1       N       0       8191       1101       1101       
+439   54        3       13         RADIO       "ADM R1"             1       N       0       8191       1901       1901       
+440   54        3       14         RADIO       "ADM R2"             1       N       0       8191       2001       2001       
+441   54        3       15         RADIO       "ADM R3"             1       N       0       8191       2101       2101       
+442   54        3       16         RADIO       "ADM R4"             1       N       0       8191       2201       2201       
+443   41        3       34         RADIO       "AL AHAD VOICE"      1       N       0       8191       5202       5202       
+444   35        3       14A        RADIO       "AL AMAL"            1       N       0       8191       802       802       
+445   12        3       10         RADIO       "Al Arabiya FM"      1       N       0       8191       1601       706       
+446   6         3       1CA8       RADIO       "Al Basra"           1       N       0       8191       7397       7397       
+447   55        3       244        RADIO       "Al Khartoum Radio"  1       N       0       8191       582       583       
+448   30        3       B16        RADIO       "Al QURAN-SYR"       1       N       0       8191       2897       2897       
+449   43        3       14         RADIO       "AL RASHEED RADIO"   1       N       0       8191       202       202       
+450   5         3       234        RADIO       "AL-Aghani"          1       N       0       8191       1507       8191       
+451   5         3       227        RADIO       "AL-bernameg AL-aam" 1       N       0       8191       412       8191       
+452   5         3       233        RADIO       "AL-Bernameg AL-mou" 1       N       0       8191       1407       8191       
+453   5         3       22C        RADIO       "AL-bernameg AL-oro" 1       N       0       8191       1503       8191       
+454   40        3       175C       RADIO       "Al-Husanya Radio"   1       N       0       8191       5982       5982       
+455   5         3       232        RADIO       "AL-Kahera Al-Kobra" 1       N       0       8191       1506       8191       
+456   5         3       235        RADIO       "AL-Menia"           1       N       0       8191       1408       8191       
+457   5         3       228        RADIO       "AL-Quran AL_Karem"  1       N       0       8191       1501       8191       
+458   5         3       22F        RADIO       "AL-shabab W Al-rey" 1       N       0       8191       1405       8191       
+459   5         3       22B        RADIO       "AL-Sharg AL-awsat"  1       N       0       8191       1403       8191       
+460   36        3       E8         RADIO       "ALHOUDA"            1       N       0       8191       633       8191       
+461   25        3       1F40       RADIO       "ALJAWADAIN"         1       N       0       8191       8002       8002       
+462   55        3       26C        RADIO       "Alkawther"          1       N       0       8191       622       622       
+463   56        3       195        RADIO       "Alrabaa SD Radio"   1       N       0       8191       652       8191       
+464   55        3       212        RADIO       "AlSudania 2 Radio"  1       N       0       8191       532       532       
+465   23        3       290        RADIO       "ALWadi ALGaded"     1       N       0       8191       1233       1233       
+466   57        3       77         RADIO       "Arta FM"            1       N       0       8191       1192       1192       
+467   57        3       66         RADIO       "ARTA Radio"         1       N       0       8191       1022       1022       
+468   23        3       28D        RADIO       "Aswan"              1       N       0       8191       3101       8191       
+469   45        3       138E       RADIO       "Athan Tulkarem"     1       N       0       8191       5006       5106       
+470   23        3       28C        RADIO       "Bakous Alexandaria" 1       N       0       8191       3091       8191       
+471   56        3       1CC        RADIO       "Basma Radio"        1       N       0       8191       1202       1202       
+472   23        3       26D        RADIO       "BBC (A)"            1       N       0       8191       2016       2016       
+473   23        3       26E        RADIO       "BBC (E)"            1       N       0       8191       2017       2017       
+474   23        3       28E        RADIO       "BBC Horn of Africa" 1       N       0       8191       3111       3111       
+475   55        3       1FE        RADIO       "Beladi FM"          1       N       0       8191       512       512       
+476   2         3       A44        RADIO       "Bengali"            1       N       0       8191       418       418       
+477   54        3       12         RADIO       "Calssic"            1       N       0       8191       1801       1801       
+478   23        3       2A3        RADIO       "Canal Radio"        1       N       0       8191       2020       8191       
+479   31        3       B          RADIO       "CHAINE 1"           1       N       0       8191       685       685       
+480   31        3       C          RADIO       "CHAINE 2"           1       N       0       8191       661       661       
+481   30        3       B17        RADIO       "Damascus-Radio"     1       N       0       8191       2898       2898       
+482   55        3       30C        RADIO       "Dongola Radio"      1       N       0       8191       783       783       
+483   23        3       26C        RADIO       "DRN Radio"          1       N       0       8191       2014       2014       
+484   58        3       D          RADIO       "Dubai Radio"        1       N       0       8191       603       603       
+485   59        3       A99        RADIO       "DW-A2"              1       N       0       8191       7132       7132       
+486   59        3       A9A        RADIO       "DW05"               1       N       0       8191       7142       7142       
+487   5         3       231        RADIO       "Eductional channel" 1       N       0       8191       1406       8191       
+488   2         3       A42        RADIO       "Ekhbaria"           1       N       0       8191       416       416       
+489   5         3       243        RADIO       "ELRADIO 9090"       1       N       0       8191       1009       8191       
+490   54        3       C          RADIO       "Emarat FM"          1       N       0       8191       1201       1201       
+491   22        3       1339       RADIO       "Energy FM"          1       N       0       8191       4961       4961       
+492   6         3       1CA3       RADIO       "ERI Radio 2"        1       N       0       8191       7392       7392       
+493   6         3       1CA4       RADIO       "ERI Radio 3"        1       N       0       8191       7393       7393       
+494   6         3       1CA5       RADIO       "ERI Radio 4"        1       N       0       8191       7394       7394       
+495   2         3       A3F        RADIO       "European Radio"     1       N       0       8191       913       913       
+496   2         3       A45        RADIO       "French"             1       N       0       8191       419       419       
+497   60        3       19DD       RADIO       "Fujairah FM"        1       N       0       8191       1521       1521       
+498   32        3       31         RADIO       "Furgan Radio"       1       N       0       8191       1130       1130       
+499   61        3       1B         RADIO       "Hola Qatar"         1       N       0       8191       6602       6601       
+500   2         3       A3C        RADIO       "Holy Quran Radio"   1       N       0       8191       613       613       
+501   2         3       A48        RADIO       "Houna alazm"        1       N       0       8191       422       422       
+502   31        3       12         RADIO       "Ifrikya FM"         1       N       0       8191       681       681       
+503   39        3       1C3B       RADIO       "Iraqi interior"     1       N       0       8191       7227       7227       
+504   54        3       11         RADIO       "Kadak"              1       N       0       8191       1701       1701       
+505   32        3       35         RADIO       "Kan_Bet"            1       N       0       8191       1170       1170       
+506   32        3       36         RADIO       "Kan_Gimel"          1       N       0       8191       1180       1180       
+507   32        3       39         RADIO       "Kan_Hamusica"       1       N       0       8191       1210       1210       
+508   32        3       37         RADIO       "Kan_Makan"          1       N       0       8191       1190       1190       
+509   32        3       3A         RADIO       "Kan_Moreshet"       1       N       0       8191       1220       1220       
+510   32        3       38         RADIO       "Kan_Reka"           1       N       0       8191       1200       1200       
+511   32        3       34         RADIO       "Kan_Tarbut"         1       N       0       8191       1160       1160       
+512   32        3       3B         RADIO       "Kan88"              1       N       0       8191       1230       1230       
+513   2         3       A49        RADIO       "Khozama"            1       N       0       8191       423       423       
+514   62        3       14         RADIO       "Kuwait Al-Thikr"    1       N       0       8191       44       44       
+515   62        3       13         RADIO       "Kuwait Dana"        1       N       0       8191       47       47       
+516   62        3       12         RADIO       "Kuwait Dar Al-Etha" 1       N       0       8191       59       59       
+517   62        3       E          RADIO       "Kuwait Easy"        1       N       0       8191       69       69       
+518   62        3       F          RADIO       "Kuwait FM"          1       N       0       8191       67       67       
+519   62        3       D          RADIO       "Kuwait Holy Quran"  1       N       0       8191       65       65       
+520   62        3       B          RADIO       "Kuwait Main Progra" 1       N       0       8191       63       63       
+521   62        3       11         RADIO       "Kuwait Old Arabic"  1       N       0       8191       71       71       
+522   62        3       C          RADIO       "Kuwait Second"      1       N       0       8191       61       61       
+523   62        3       10         RADIO       "Kuwait Super"       1       N       0       8191       57       57       
+524   6         3       1CA7       RADIO       "LIBYA IFTA RADIO"   1       N       0       8191       7396       8191       
+525   12        3       12         RADIO       "Loud FM"            1       N       0       8191       1801       706       
+526   5         3       23D        RADIO       "Maspero FM &"       1       N       0       8191       1002       8191       
+527   5         3       238        RADIO       "Matrouh"            1       N       0       8191       1303       8191       
+528   12        3       E          RADIO       "MBC FM"             1       N       0       8191       1401       706       
+529   57        3       78         RADIO       "MCD Radio"          1       N       0       8191       1202       1202       
+530   63        3       15F        RADIO       "MEDI1RADIO AFRIQUE" 1       N       0       8191       8072       8072       
+531   1         3       8B8        RADIO       "Mega FM"            1       N       0       8191       2006       2006       
+532   23        3       291        RADIO       "Mowagahat-1"        1       N       0       8191       3141       8191       
+533   23        3       292        RADIO       "Mowagahat-2"        1       N       0       8191       3151       8191       
+534   23        3       28F        RADIO       "Mowagahat-8"        1       N       0       8191       3121       8191       
+535   2         3       A43        RADIO       "Mowajahat"          1       N       0       8191       417       417       
+536   45        3       138D       RADIO       "Nablus Radio"       1       N       0       8191       5005       5105       
+537   1         3       8B9        RADIO       "Nagham FM"          1       N       0       8191       2030       2030       
+538   2         3       A41        RADIO       "Nedaa El Islam"     1       N       0       8191       413       413       
+539   8         3       668        RADIO       "Nile FM"            1       N       0       8191       3017       3017       
+540   8         3       669        RADIO       "Nogoum FM"          1       N       0       8191       1013       1013       
+541   58        3       15         RADIO       "Noor Dubai Radio"   1       N       0       8191       621       621       
+542   5         3       23A        RADIO       "North Sinai"        1       N       0       8191       1304       8191       
+543   45        3       138C       RADIO       "Pal Quraan 2"       1       N       0       8191       5004       5104       
+544   45        3       138B       RADIO       "Palestine Quraan"   1       N       0       8191       5003       5103       
+545   21        3       46A        RADIO       "Palestine Radio"    1       N       0       8191       5001       5001       
+546   12        3       F          RADIO       "Panorama FM"        1       N       0       8191       1501       706       
+547   2         3       A46        RADIO       "Pishto"             1       N       0       8191       420       420       
+548   37        3       40B        RADIO       "praisefm Global"    1       N       0       8191       3503       3503       
+549   34        3       B          RADIO       "Pulse95 SHJ"        1       N       0       8191       126       126       
+550   61        3       17         RADIO       "Qatar Oryx Radio"   1       N       0       8191       6202       6201       
+551   61        3       18         RADIO       "Qatar QBS Radio"    1       N       0       8191       6302       6301       
+552   61        3       16         RADIO       "Qatar R Quran"      1       N       0       8191       6102       6101       
+553   61        3       1A         RADIO       "Qatar R Quran 2"    1       N       0       8191       6502       6501       
+554   61        3       15         RADIO       "Qatar Radio"        1       N       0       8191       6002       6001       
+555   61        3       19         RADIO       "Qatar Urdu"         1       N       0       8191       6402       6401       
+556   54        3       D          RADIO       "Quran Kareem"       1       N       0       8191       1301       1301       
+557   8         3       66B        RADIO       "Radio 03 World"     1       N       0       8191       1015       1015       
+558   54        3       F          RADIO       "Radio 1"            1       N       0       8191       1501       1501       
+559   54        3       10         RADIO       "Radio 2"            1       N       0       8191       1601       1601       
+560   28        3       65E        RADIO       "Radio 21 September" 1       N       0       8191       1631       1631       
+561   37        3       406        RADIO       "Radio 21 September" 1       N       0       8191       3003       3003       
+562   39        3       1C2B       RADIO       "Radio AI-Forqan"    1       N       0       8191       7220       7220       
+563   39        3       1C2A       RADIO       "Radio AL-Iraqia"    1       N       0       8191       7219       7219       
+564   6         3       1CA9       RADIO       "Radio alomma"       1       N       0       8191       7398       7398       
+565   39        3       1C2C       RADIO       "Radio Baghdad"      1       N       0       8191       7221       7221       
+566   31        3       14         RADIO       "RADIO CORAN"        1       N       0       8191       2001       2001       
+567   31        3       10         RADIO       "RADIO CULTURE"      1       N       0       8191       1601       1601       
+568   31        3       E          RADIO       "RADIO DECROCHAGE"   1       N       0       8191       651       651       
+569   1         3       8B6        RADIO       "Radio Hits"         1       N       0       8191       2110       2110       
+570   31        3       11         RADIO       "RADIO INTERNATIONA" 1       N       0       8191       683       683       
+571   31        3       13         RADIO       "RADIO JEUNESSE"     1       N       0       8191       1901       1901       
+572   15        3       4B3        RADIO       "RADIO MARIAM"       1       N       0       8191       2032       2031       
+573   23        3       28A        RADIO       "Radio Masr"         1       N       0       8191       3092       8191       
+574   33        3       FC6        RADIO       "Radio Miraya"       1       N       0       8191       1200       1200       
+575   37        3       404        RADIO       "Radio Salam"        1       N       0       8191       2803       2803       
+576   37        3       403        RADIO       "Radio Samar Sudan"  1       N       0       8191       2703       2703       
+577   24        3       31         RADIO       "Radio Sawt El Shaa" 1       N       0       8191       1097       514       
+578   8         3       66A        RADIO       "Radio Talavat"      1       N       0       8191       1014       1014       
+579   30        3       B15        RADIO       "REVOLUTION-SYR"     1       N       0       8191       2896       2896       
+580   12        3       11         RADIO       "Riyadh FM Split"    1       N       0       8191       1701       706       
+581   28        3       690        RADIO       "ROJAVA FM"          1       N       0       8191       1682       1682       
+582   7         3       848        RADIO       "Rotana FM KSA"      1       N       0       8191       2160       2160       
+583   32        3       32         RADIO       "Sahiroon Radio"     1       N       0       8191       1140       1140       
+584   2         3       A3D        RADIO       "Saudi Radio 1"      1       N       0       8191       713       713       
+585   2         3       A3E        RADIO       "Saudi Radio 2"      1       N       0       8191       813       813       
+586   1         3       8BA        RADIO       "Sha3by FM"          1       N       0       8191       2040       2040       
+587   34        3       A          RADIO       "Sharjah Quran"      1       N       0       8191       125       125       
+588   34        3       9          RADIO       "Sharjah Radio"      1       N       0       8191       120       120       
+589   16        3       19B        RADIO       "Sout Al Rayyan"     1       N       0       8191       770       213       
+590   5         3       229        RADIO       "Sout AL-arab"       1       N       0       8191       3070       8191       
+591   16        3       19C        RADIO       "Sout Al-Islam Doha" 1       N       0       8191       780       525       
+592   61        3       A          RADIO       "Sout Alkhaleej 2"   1       N       0       8191       7102       7101       
+593   61        3       B          RADIO       "Sout Alkhaleej 3"   1       N       0       8191       7202       7201       
+594   61        3       C          RADIO       "Sout Alkhaleej 4"   1       N       0       8191       7302       7301       
+595   61        3       D          RADIO       "Sout Alkhaleej"     1       N       0       8191       7402       7401       
+596   5         3       23B        RADIO       "South Sinai"        1       N       0       8191       1308       8191       
+597   54        3       E          RADIO       "Star FM"            1       N       0       8191       1401       1401       
+598   43        3       13         RADIO       "SUMER FM"           1       N       0       8191       192       192       
+599   6         3       1CA6       RADIO       "TANASUH RADIO"      1       N       0       8191       7395       7395       
+600   36        3       DD         RADIO       "TCHAD Radio"        1       N       0       8191       612       611       
+601   63        3       15E        RADIO       "TURKMENELI Radio"   1       N       0       8191       8042       8191       
+602   11        3       83         RADIO       "Umdorman Radio"     1       N       0       8191       2022       2022       
+603   41        3       35         RADIO       "Vatican Radio"      1       N       0       8191       5302       8191       
+604   45        3       1389       RADIO       "Voice of Palestine" 1       N       0       8191       5001       5101       
+605   5         3       236        RADIO       "Wadi Al-Neil &"     1       N       0       8191       1508       8191       
+606   34        3       C          RADIO       "WATAR SHJ"          1       N       0       8191       150       150       
+607   55        3       262        RADIO       "White Nile State"   1       N       0       8191       612       612       
+608   24        3       32         RADIO       "Yemen Radio"        1       N       0       8191       1104       513       
+609   31        3       18         RADIO       "ZAMEN FM"           1       N       0       8191       688       688       
+610   60        3       19DC       RADIO       "Zayed Quran"        1       N       0       8191       1511       1511       
+611   5         3       22A        RADIO       "Test"               1       N       0       8191       3080       3080       
+612   5         3       22D        RADIO       "Test"               1       N       0       8191       1404       1404       
+613   5         3       22E        RADIO       "Test"               1       N       0       8191       1504       1504       
+614   5         3       230        RADIO       "Test"               1       N       0       8191       1505       1505       
+615   5         3       237        RADIO       "Test"               1       N       0       8191       1301       1301       
+616   5         3       239        RADIO       "Test"               1       N       0       8191       1302       1302       
+617   23        3       268        RADIO       "Test"               1       N       0       8191       2004       2004       
+618   23        3       26F        RADIO       "Test"               1       N       0       8191       2005       2005       
+619   23        3       270        RADIO       "Test"               1       N       0       8191       2006       2006       
+620   23        3       271        RADIO       "Test"               1       N       0       8191       2012       2012       
+621   23        3       272        RADIO       "Test"               1       N       0       8191       2008       2008       
+622   23        3       273        RADIO       "Test"               1       N       0       8191       2007       2007       
+623   23        3       28B        RADIO       "Test"               1       N       0       8191       2016       2016       
+624   23        3       2A4        RADIO       "Test"               1       N       0       8191       1223       1223       
+625   17        3       1D2E       RADIO       "Test"               1       N       0       8191       7446       7446       
+626   17        3       1D2F       RADIO       "Test"               1       N       0       8191       7447       7447       
+627   17        3       1D30       RADIO       "Test"               1       N       0       8191       7449       7449       
+628   17        3       1D31       RADIO       "Test"               1       N       0       8191       7450       7450       
+629   11        3       82         RADIO       "Test"               1       N       0       8191       2023       2023       
+630   11        3       84         RADIO       "Test"               1       N       0       8191       2020       2020       
+631   11        3       85         RADIO       "Test"               1       N       0       8191       2025       2025       
+632   14        3       719        RADIO       "Test"               1       N       0       8191       1917       1917       
+633   14        3       71A        RADIO       "Test"               1       N       0       8191       1918       1918       
+634   21        3       45F        RADIO       "Test"               1       N       0       8191       1125       1125       
+635   21        3       460        RADIO       "Test"               1       N       0       8191       1126       1126       
+636   21        3       461        RADIO       "Test"               1       N       0       8191       3095       3095       
+637   21        3       462        RADIO       "Test"               1       N       0       8191       1024       1024       
+638   21        3       463        RADIO       "Test"               1       N       0       8191       1025       1025       
+639   21        3       464        RADIO       "Test"               1       N       0       8191       1026       1026       
+640   21        3       465        RADIO       "Test"               1       N       0       8191       1027       1027       
+641   21        3       466        RADIO       "Test"               1       N       0       8191       1028       1028       
+642   21        3       467        RADIO       "Test"               1       N       0       8191       1029       1029       
+643   21        3       468        RADIO       "Test"               1       N       0       8191       1030       1030       
+644   21        3       469        RADIO       "Test"               1       N       0       8191       1031       1031       
+645   8         3       66C        RADIO       "Test"               1       N       0       8191       1016       1016       
+646   30        3       B18        RADIO       "Test"               1       N       0       8191       2899       2899       
+647   19        3       C9F        RADIO       "Test"               1       N       0       8191       1041       1041       
+648   19        3       CA0        RADIO       "Test"               1       N       0       8191       1042       1042       
+649   19        3       CA1        RADIO       "Test"               1       N       0       8191       1046       1046       
+650   46        3       1B67       RADIO       "Test"               1       N       0       8191       7045       7045       
+651   46        3       1B68       RADIO       "Test"               1       N       0       8191       7046       7046       
+652   46        3       1B69       RADIO       "Test"               1       N       0       8191       7048       7048       
+653   46        3       1B6A       RADIO       "Test"               1       N       0       8191       7050       7050       
+654   46        3       1B6B       RADIO       "Test"               1       N       0       8191       7051       7051       
+655   46        3       1B6C       RADIO       "Test"               1       N       0       8191       7052       7052       
+[DIGITAL PID CHANNEL]
+#----------------------------------------------------------------------------+
+# SVC   D_TP  SAT   SVC       SVC           Video Audio  PCR  Active  Blank  |
+# Index Index Index Type      Name          PID   PID    PID  Audio          |
+#----------------------------------------------------------------------------+
+[ANALOG TP]
+[END]

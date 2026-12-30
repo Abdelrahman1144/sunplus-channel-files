@@ -1,0 +1,1831 @@
+##########################################################################################################################
+#                                                                                                                        #
+# Factory data of the digital satellite receiver.                                                                        #
+# DOS text file.                                                                                                         #
+#                                                                                                                        #
+##########################################################################################################################
+
+DMTP
+
+###################################################################################################################
+# ant_tag ant_num universal_lnb   lnb_low  lnb_high  antenna_type          DiSEqC   22KHz    0/12V     14/18V     #
+# (a)      xx         u/n          xxxxx      xxxxx     f/d/a            n/a/b/c/d  n/0/22   n/0/12    n/0/18     #
+# a        1       universal(or u) 9750       10600  Fixed/DiSEqC/Actuator                                        #
+###################################################################################################################
+a          1       universal        9750      10600       f                  a          n          n          n         
+a          2       universal        9750      10600       f                  n          n          n          n         
+a          3       universal        9750      10600       f                  n          n          n          n         
+a          4       universal        9750      10600       f                  n          n          n          n         
+a          5       universal        9750      10600       f                  n          n          n          n         
+a          6       universal        9750      10600       f                  n          n          n          n         
+a          7       universal        9750      10600       f                  n          n          n          n         
+a          8       universal        9750      10600       f                  n          n          n          n         
+a          9       universal        9750      10600       f                  n          n          n          n         
+a         10       universal        9750      10600       f                  n          n          n          n         
+a         11       universal        9750      10600       f                  n          n          n          n         
+a         12       universal        9750      10600       f                  n          n          n          n         
+a         13       universal        9750      10600       f                  n          n          n          n         
+a         14       universal        9750      10600       f                  n          n          n          n         
+a         15       universal        9750      10600       f                  n          n          n          n         
+a         16       universal        9750      10600       f                  n          n          n          n         
+
+###############################################################################################################
+# [satellite information]                                                                                     #
+# tag     sat_name        lnb_low   lnb_high  lnb_type  angle     east_west   diseqc 1.2                      #
+# (s)     "ccccccccc"     xxxxx     xxxxx     u/n       xxx.x     e/w         y/n                           #
+# s       "ASTRA DEF"     9750      10600     universal 19.2      east         y                            #
+#                                                                                                             #
+# tag     frequency       symbol    polar     22K       14/18V    0/12V     FEC                               #
+# (t)     xxxxx           xxxxx     h/v       0/22      14/18     0/12      x/x                               #
+# t       12663           22000     hor       0         14        0         3/4                               #
+###############################################################################################################
+  s       "NILESAT"       9750      10600     normal    7.0       west      n         0         
+      t   12053           27500     ver       0         14        0         auto
+      t   12149           27500     hor       0         14        0         auto
+      t   11862           27500     ver       0         14        0         auto
+      t   10873           27500     ver       0         14        0         auto
+      t   11766           27500     hor       0         14        0         auto
+      t   11137           27500     ver       0         14        0         auto
+      t   12226           27500     hor       0         14        0         auto
+      t   11900           27500     ver       0         14        0         auto
+      t   10815           27500     hor       0         14        0         auto
+      t   12563           27500     ver       0         14        0         auto
+      t   11747           27500     ver       0         14        0         auto
+      t   11471           27500     ver       0         14        0         auto
+      t   11277           27500     ver       0         14        0         auto
+      t   11785           27500     ver       0         14        0         auto
+      t   11430           27500     ver       0         14        0         auto
+      t   10971           27500     ver       0         14        0         auto
+      t   11179           27500     ver       0         14        0         auto
+      t   12303           27500     hor       0         14        0         auto
+      t   12207           27500     ver       0         14        0         auto
+      t   12015           27500     ver       0         14        0         auto
+      t   11823           27500     ver       0         14        0         auto
+      t   12093           27500     ver       0         14        0         auto
+      t   11842           27500     hor       0         14        0         auto
+      t   11096           27500     hor       0         14        0         auto
+      t   11678           27500     ver       0         14        0         auto
+      t   12034           27500     hor       0         14        0         auto
+      t   11977           27500     ver       0         14        0         auto
+      t   12687           27500     hor       0         14        0         auto
+      t   10971           27500     hor       0         14        0         auto
+      t   11938           30000     ver       0         14        0         auto
+      t   11680           27500     hor       0         14        0         auto
+      t   11637           27500     ver       0         14        0         auto
+      t   12604           27500     ver       0         14        0         auto
+      t   11013           27500     ver       0         14        0         auto
+      t   11641           27500     hor       0         14        0         auto
+      t   11603           27500     hor       0         14        0         auto
+      t   11353           27500     ver       0         14        0         auto
+      t   11554           27500     ver       0         14        0         auto
+      t   12563           27500     hor       0         14        0         auto
+      t   10727           27500     hor       0         14        0         auto
+      t   10892           27500     hor       0         14        0         auto
+      t   11392           27500     ver       0         14        0         auto
+      t   11315           27500     ver       0         14        0         auto
+      t   11958           27500     hor       0         14        0         auto
+      t   12646           27500     hor       0         14        0         auto
+      t   12729           27500     ver       0         14        0         auto
+      t   12130           27500     ver       0         14        0         auto
+      t   11219           27500     hor       0         14        0         auto
+      t   12729           27500     hor       0         14        0         auto
+      t   12284           27500     ver       0         14        0         auto
+      t   12380           30000     hor       0         14        0         auto
+      t   12169           30000     ver       0         14        0         auto
+      t   11565           27500     hor       0         14        0         auto
+      t   11411           30000     hor       0         14        0         auto
+      t   12687           27500     ver       0         14        0         auto
+      t   11258           27500     hor       0         14        0         auto
+      t   11449           27500     hor       0         14        0         auto
+      t   12418           30000     hor       0         14        0         auto
+      t   11137           27500     hor       0         14        0         auto
+      t   12322           30000     ver       0         14        0         auto
+      t   10834           27500     ver       0         14        0         auto
+      t   11054           27500     ver       0         14        0         auto
+      t   11373           27500     hor       0         14        0         auto
+  s       "Arab2A/3A"     9750      10600     normal    26.0      east      n         0         
+      t   11623           27500     ver       0         14        0         auto
+      t   10956           4340      hor       0         14        0         auto
+      t   10971           17774     hor       0         14        0         auto
+      t   10999           3500      hor       0         14        0         auto
+      t   11005           2200      hor       0         14        0         auto
+      t   11013           2200      hor       0         14        0         auto
+      t   11023           11000     hor       0         14        0         auto
+      t   11100           3000      hor       0         14        0         auto
+      t   11108           3000      hor       0         14        0         auto
+      t   11550           3000      hor       0         14        0         auto
+      t   11556           3000      hor       0         14        0         auto
+      t   11560           3000      hor       0         14        0         auto
+      t   11568           3400      hor       0         14        0         auto
+      t   11575           9000      hor       0         14        0         auto
+      t   11584           27500     ver       0         14        0         auto
+      t   11590           6000      hor       0         14        0         auto
+      t   11608           6000      hor       0         14        0         auto
+      t   11613           3000      hor       0         14        0         auto
+      t   11619           3000      hor       0         14        0         auto
+      t   11662           27500     ver       0         14        0         auto
+      t   11680           3300      hor       0         14        0         auto
+      t   11685           3300      hor       0         14        0         auto
+      t   11692           3300      hor       0         14        0         auto
+      t   11735           3460      hor       0         14        0         auto
+      t   11747           27500     ver       0         14        0         auto
+      t   11785           27500     ver       0         14        0         auto
+      t   11843           27500     hor       0         14        0         auto
+      t   11862           27500     ver       0         14        0         auto
+      t   11919           27500     hor       0         14        0         auto
+      t   11938           27500     ver       0         14        0         auto
+      t   11958           27500     hor       0         14        0         auto
+      t   11996           27500     hor       0         14        0         auto
+      t   12010           18500     ver       0         14        0         auto
+      t   12072           27500     hor       0         14        0         auto
+  s       "Hotbird"       9750      10600     normal    13.0      east      n         0         
+      t   10718           27500     ver       0         14        0         auto
+      t   10721           29900     hor       0         14        0         auto
+      t   10756           27500     ver       0         14        0         auto
+      t   10775           28000     hor       0         14        0         auto
+      t   10794           27500     ver       0         14        0         auto
+      t   10834           27500     ver       0         14        0         auto
+      t   10871           27500     ver       0         14        0         auto
+      t   10890           27500     hor       0         14        0         auto
+      t   10911           27500     ver       0         14        0         auto
+      t   10929           27500     hor       0         14        0         auto
+      t   10948           27500     ver       0         14        0         auto
+      t   10956           4340      hor       0         14        0         auto
+      t   10991           27500     ver       0         14        0         auto
+      t   11032           27500     ver       0         14        0         auto
+      t   11053           27500     hor       0         14        0         auto
+      t   11060           6510      ver       0         14        0         auto
+      t   11096           27500     hor       0         14        0         auto
+      t   11131           5632      ver       0         14        0         auto
+      t   11136           27500     hor       0         14        0         auto
+      t   11143           5500      ver       0         14        0         auto
+      t   11177           27500     hor       0         14        0         auto
+      t   11198           27500     ver       0         14        0         auto
+      t   11238           27500     ver       0         14        0         auto
+      t   11262           27500     hor       0         14        0         auto
+      t   11283           27500     ver       0         14        0         auto
+      t   11304           27500     hor       0         14        0         auto
+      t   11381           4400      ver       0         14        0         auto
+      t   11387           27500     hor       0         14        0         auto
+      t   11408           27500     ver       0         14        0         auto
+      t   11413           6200      hor       0         14        0         auto
+      t   11457           6111      hor       0         14        0         auto
+      t   11464           4400      ver       0         14        0         auto
+      t   11513           27500     hor       0         14        0         auto
+      t   11583           27500     ver       0         14        0         auto
+      t   11603           27500     hor       0         14        0         auto
+      t   11622           27500     ver       0         14        0         auto
+      t   11641           27500     hor       0         14        0         auto
+      t   11660           27500     ver       0         14        0         auto
+      t   11681           27500     hor       0         14        0         auto
+      t   11746           27500     hor       0         14        0         auto
+      t   11765           27500     ver       0         14        0         auto
+      t   11783           27500     hor       0         14        0         auto
+      t   11803           27500     ver       0         14        0         auto
+      t   11822           27500     hor       0         14        0         auto
+      t   11843           27500     ver       0         14        0         auto
+      t   11862           27500     hor       0         14        0         auto
+      t   11880           27500     ver       0         14        0         auto
+      t   11900           27500     hor       0         14        0         auto
+      t   11918           27500     ver       0         14        0         auto
+      t   11937           27500     hor       0         14        0         auto
+      t   11956           27500     ver       0         14        0         auto
+      t   11977           27500     hor       0         14        0         auto
+      t   11996           27500     ver       0         14        0         auto
+      t   12014           27500     hor       0         14        0         auto
+      t   12034           27500     ver       0         14        0         auto
+      t   12054           27500     hor       0         14        0         auto
+      t   12073           27500     ver       0         14        0         auto
+      t   12090           27500     hor       0         14        0         auto
+      t   12110           27500     ver       0         14        0         auto
+      t   12148           27500     ver       0         14        0         auto
+      t   12167           27500     hor       0         14        0         auto
+      t   12187           27500     ver       0         14        0         auto
+      t   12205           27500     hor       0         14        0         auto
+      t   12225           27500     ver       0         14        0         auto
+      t   12244           27500     hor       0         14        0         auto
+      t   12263           27500     ver       0         14        0         auto
+      t   12282           27500     hor       0         14        0         auto
+      t   12302           27500     ver       0         14        0         auto
+      t   12321           27500     hor       0         14        0         auto
+      t   12341           27500     ver       0         14        0         auto
+      t   12359           27500     hor       0         14        0         auto
+      t   12378           27500     ver       0         14        0         auto
+      t   12398           27500     hor       0         14        0         auto
+      t   12418           27500     ver       0         14        0         auto
+      t   12436           27500     hor       0         14        0         auto
+      t   12458           27500     ver       0         14        0         auto
+      t   12474           27500     hor       0         14        0         auto
+      t   12519           27500     ver       0         14        0         auto
+      t   12538           27500     hor       0         14        0         auto
+      t   12557           27500     ver       0         14        0         auto
+      t   12577           27500     hor       0         14        0         auto
+      t   12595           27500     ver       0         14        0         auto
+      t   12616           27500     hor       0         14        0         auto
+      t   12635           27500     ver       0         14        0         auto
+      t   12653           27500     hor       0         14        0         auto
+      t   12671           27500     ver       0         14        0         auto
+      t   12686           27500     hor       0         14        0         auto
+      t   12692           27500     hor       0         14        0         auto
+      t   12713           27500     ver       0         14        0         auto
+      t   12731           27500     hor       0         14        0         auto
+      t   11315           27500     ver       0         14        0         auto
+      t   11392           27500     ver       0         14        0         auto
+      t   11469           27500     ver       0         14        0         auto
+      t   11487           27500     hor       0         14        0         auto
+      t   11507           27500     ver       0         14        0         auto
+      t   11726           27500     ver       0         14        0         auto
+      t   10814           27500     hor       0         14        0         auto
+      t   11074           27500     ver       0         14        0         auto
+      t   11115           27500     ver       0         14        0         auto
+      t   11564           27500     hor       0         14        0         auto
+      t   11157           27500     ver       0         14        0         auto
+      t   11540           22000     ver       0         14        0         auto
+      t   12500           27500     ver       0         14        0         auto
+      t   10971           27500     hor       0         14        0         auto
+      t   11411           27500     hor       0         14        0         auto
+      t   12730           29900     hor       0         14        0         auto
+      t   11976           29900     hor       0         14        0         auto
+      t   12712           29900     ver       0         14        0         auto
+      t   11218           29900     hor       0         14        0         auto
+  s       "Thaicom23"     9750      10600     normal    78.5      east      n         0         
+      t   3413            6311      ver       0         14        0         auto
+      t   3418            3333      ver       0         14        0         auto
+      t   3422            3333      ver       0         14        0         auto
+      t   3424            3366      hor       0         14        0         auto
+      t   3426            3000      ver       0         14        0         auto
+      t   3432            5786      ver       0         14        0         auto
+      t   3490            3333      ver       0         14        0         auto
+      t   3494            2894      ver       0         14        0         auto
+      t   3507            2401      ver       0         14        0         auto
+      t   3520            28059     hor       0         14        0         auto
+      t   3520            3333      hor       0         14        0         auto
+      t   3545            26667     ver       0         14        0         auto
+      t   3551            13333     hor       0         14        0         auto
+      t   3569            12500     hor       0         14        0         auto
+      t   3585            26667     ver       0         14        0         auto
+      t   3600            26667     hor       0         14        0         auto
+      t   3610            3333      ver       0         14        0         auto
+      t   3614            3333      ver       0         14        0         auto
+      t   3626            15552     ver       0         14        0         auto
+      t   3640            28066     hor       0         14        0         auto
+      t   3671            13333     hor       0         14        0         auto
+      t   3683            3333      hor       0         14        0         auto
+      t   3686            3333      hor       0         14        0         auto
+      t   3695            5000      hor       0         14        0         auto
+      t   3800            6111      hor       0         14        0         auto
+      t   3865            4688      hor       0         14        0         auto
+      t   3871            2734      hor       0         14        0         auto
+      t   3900            2770      hor       0         14        0         auto
+      t   4087            4685      ver       0         14        0         auto
+      t   4107            6664      ver       0         14        0         auto
+      t   4152            12118     ver       0         14        0         auto
+      t   12355           26600     hor       0         14        0         auto
+      t   12438           25776     hor       0         14        0         auto
+      t   12480           25768     hor       0         14        0         auto
+      t   12521           25766     hor       0         14        0         auto
+      t   12562           25776     hor       0         14        0         auto
+      t   12604           25776     hor       0         14        0         auto
+      t   12666           27500     ver       0         14        0         auto
+  s       "Asiasat3S"     9750      10600     normal    105.5     east      n         0         
+      t   3670            13333     ver       0         14        0         auto
+      t   3700            27500     ver       0         14        0         auto
+      t   3706            6000      hor       0         14        0         auto
+      t   3743            3300      ver       0         14        0         auto
+      t   3755            4418      ver       0         14        0         auto
+      t   3760            26000     hor       0         14        0         auto
+      t   3780            28100     ver       0         14        0         auto
+      t   3806            4420      ver       0         14        0         auto
+      t   3813            4420      ver       0         14        0         auto
+      t   3820            4420      ver       0         14        0         auto
+      t   3827            4420      ver       0         14        0         auto
+      t   3834            4420      ver       0         14        0         auto
+      t   3840            26850     hor       0         14        0         auto
+      t   3860            27500     ver       0         14        0         auto
+      t   3886            4480      ver       0         14        0         auto
+      t   3895            6820      ver       0         14        0         auto
+      t   3904            4420      ver       0         14        0         auto
+      t   3914            4420      ver       0         14        0         auto
+      t   3920            26850     hor       0         14        0         auto
+      t   3960            27500     hor       0         14        0         auto
+      t   3980            28100     ver       0         14        0         auto
+      t   4000            26850     hor       0         14        0         auto
+      t   4020            27250     ver       0         14        0         auto
+      t   4035            4420      hor       0         14        0         auto
+      t   4051            4420      hor       0         14        0         auto
+      t   4067            4420      hor       0         14        0         auto
+      t   4082            4420      hor       0         14        0         auto
+      t   4090            13333     ver       0         14        0         auto
+      t   4094            5555      hor       0         14        0         auto
+      t   4110            11230     hor       0         14        0         auto
+      t   4111            3333      ver       0         14        0         auto
+      t   4115            3331      ver       0         14        0         auto
+      t   4129            13240     hor       0         14        0         auto
+      t   4140            27500     ver       0         14        0         auto
+      t   4166            4420      ver       0         14        0         auto
+      t   4180            4420      ver       0         14        0         auto
+      t   4187            4420      ver       0         14        0         auto
+      t   4194            4420      ver       0         14        0         auto
+      t   12282           4936      hor       0         14        0         auto
+      t   12369           25330     ver       0         14        0         auto
+      t   12402           4000      hor       0         14        0         auto
+      t   12502           5500      hor       0         14        0         auto
+      t   12513           4340      hor       0         14        0         auto
+      t   12640           6930      ver       0         14        0         auto
+      t   12650           6930      ver       0         14        0         auto
+      t   12660           6930      ver       0         14        0         auto
+      t   12682           6930      ver       0         14        0         auto
+      t   12720           13240     ver       0         14        0         auto
+  s       "Insat2E3B"     9750      10600     normal    83.0      east      n         0         
+      t   3430            6000      ver       0         14        0         auto
+      t   3451            6000      ver       0         14        0         auto
+      t   3485            27000     ver       0         14        0         auto
+      t   3525            24800     ver       0         14        0         auto
+      t   3550            3253      ver       0         14        0         auto
+      t   3573            4340      ver       0         14        0         auto
+      t   3580            3254      ver       0         14        0         auto
+      t   3615            3254      ver       0         14        0         auto
+      t   3642            19531     ver       0         14        0         auto
+      t   3699            3185      ver       0         14        0         auto
+      t   3830            5000      ver       0         14        0         auto
+      t   3911            6250      ver       0         14        0         auto
+      t   3920            6250      ver       0         14        0         auto
+      t   3931            8601      ver       0         14        0         auto
+      t   3981            5000      ver       0         14        0         auto
+      t   4005            27000     ver       0         14        0         auto
+      t   4071            5000      ver       0         14        0         auto
+      t   4596            2222      hor       0         14        0         auto
+      t   4608            2222      hor       0         14        0         auto
+      t   4624            2222      hor       0         14        0         auto
+      t   4677            2000      hor       0         14        0         auto
+      t   11575           2222      hor       0         14        0         auto
+  s       "Panam7/10"     9750      10600     normal    68.5      east      n         0         
+      t   3514            4444      ver       0         14        0         auto
+      t   3716            20600     ver       0         14        0         auto
+      t   3730            26470     hor       0         14        0         auto
+      t   3743            20600     ver       0         14        0         auto
+      t   3773            2940      ver       0         14        0         auto
+      t   3778            2940      ver       0         14        0         auto
+      t   3797            3003      ver       0         14        0         auto
+      t   3808            12857     ver       0         14        0         auto
+      t   3831            3006      ver       0         14        0         auto
+      t   3836            20600     ver       0         14        0         auto
+      t   3837            19850     hor       0         14        0         auto
+      t   3863            20600     ver       0         14        0         auto
+      t   3863            19850     hor       0         14        0         auto
+      t   3897            6111      hor       0         14        0         auto
+      t   3898            8678      ver       0         14        0         auto
+      t   3899            6897      ver       0         14        0         auto
+      t   3913            6510      ver       0         14        0         auto
+      t   3920            2950      ver       0         14        0         auto
+      t   3924            3003      ver       0         14        0         auto
+      t   3932            19835     hor       0         14        0         auto
+      t   3974            19500     hor       0         14        0         auto
+      t   3974            19850     ver       0         14        0         auto
+      t   4011            3571      hor       0         14        0         auto
+      t   4033            19565     ver       0         14        0         auto
+      t   4034            20500     hor       0         14        0         auto
+      t   4064            19850     hor       0         14        0         auto
+      t   4090            13240     hor       0         14        0         auto
+      t   4099            3255      ver       0         14        0         auto
+      t   4105            5632      hor       0         14        0         auto
+      t   4114            3300      hor       0         14        0         auto
+      t   4125            7438      ver       0         14        0         auto
+      t   4154            20500     hor       0         14        0         auto
+      t   10970           27500     hor       0         14        0         auto
+      t   11010           27500     hor       0         14        0         auto
+      t   11010           27500     ver       0         14        0         auto
+      t   11050           27500     ver       0         14        0         auto
+      t   11090           27500     ver       0         14        0         auto
+      t   11130           21850     ver       0         14        0         auto
+      t   11170           26660     ver       0         14        0         auto
+      t   11460           5039      ver       0         14        0         auto
+      t   11472           10000     hor       0         14        0         auto
+      t   11502           5632      ver       0         14        0         auto
+      t   11512           5632      ver       0         14        0         auto
+      t   11530           5632      ver       0         14        0         auto
+      t   11584           6620      hor       0         14        0         auto
+      t   11554           27500     ver       0         14        0         auto
+      t   11567           5000      ver       0         14        0         auto
+      t   11594           27500     ver       0         14        0         auto
+      t   11627           15000     ver       0         14        0         auto
+      t   11640           5468      ver       0         14        0         auto
+      t   11674           26653     ver       0         14        0         auto
+      t   12575           3378      ver       0         14        0         auto
+      t   12629           2492      hor       0         14        0         auto
+      t   12627           5632      ver       0         14        0         auto
+      t   12635           5632      ver       0         14        0         auto
+      t   12638           5632      hor       0         14        0         auto
+      t   12645           6110      hor       0         14        0         auto
+      t   12645           5632      ver       0         14        0         auto
+      t   12652           3500      hor       0         14        0         auto
+      t   12657           3500      hor       0         14        0         auto
+      t   12716           17805     hor       0         14        0         auto
+      t   12722           26656     ver       0         14        0         auto
+  s       "Telstar12"     9750      10600     normal    15.0      west      n         0         
+      t   11017           3333      ver       0         14        0         auto
+      t   11036           5698      ver       0         14        0         auto
+      t   11123           18386     hor       0         14        0         auto
+      t   11150           18386     hor       0         14        0         auto
+      t   11466           21700     ver       0         14        0         auto
+      t   11495           17464     ver       0         14        0         auto
+      t   11503           6620      hor       0         14        0         auto
+      t   11518           3742      hor       0         14        0         auto
+      t   11521           3742      hor       0         14        0         auto
+      t   11521           1500      hor       0         14        0         auto
+      t   11522           6111      ver       0         14        0         auto
+      t   11526           1500      hor       0         14        0         auto
+      t   11530           6111      hor       0         14        0         auto
+      t   11534           2230      ver       0         14        0         auto
+      t   11570           3425      hor       0         14        0         auto
+      t   11579           4421      ver       0         14        0         auto
+      t   11587           8463      ver       0         14        0         auto
+      t   11598           5770      ver       0         14        0         auto
+      t   11621           1250      hor       0         14        0         auto
+      t   11625           3696      hor       0         14        0         auto
+      t   11625           6000      ver       0         14        0         auto
+      t   11642           5632      ver       0         14        0         auto
+      t   11648           6618      hor       0         14        0         auto
+      t   11655           5632      ver       0         14        0         auto
+      t   11666           5632      hor       0         14        0         auto
+      t   11674           15000     ver       0         14        0         auto
+      t   11677           2221      hor       0         14        0         auto
+      t   11688           5632      ver       0         14        0         auto
+      t   11690           6620      hor       0         14        0         auto
+      t   11732           29900     hor       0         14        0         auto
+      t   11732           29990     hor       0         14        0         auto
+      t   11799           9400      hor       0         14        0         auto
+      t   11818           5632      hor       0         14        0         auto
+      t   11960           2895      hor       0         14        0         auto
+      t   11974           3400      ver       0         14        0         auto
+      t   12021           3256      hor       0         14        0         auto
+      t   12054           18386     ver       0         14        0         auto
+      t   12081           3935      hor       0         14        0         auto
+      t   12093           22500     ver       0         14        0         auto
+      t   12174           3255      hor       0         14        0         auto
+      t   12185           4214      hor       0         14        0         auto
+      t   12522           26470     ver       0         14        0         auto
+      t   12555           6907      ver       0         14        0         auto
+      t   12589           4503      ver       0         14        0         auto
+      t   12608           19276     hor       0         14        0         auto
+      t   12639           2000      hor       0         14        0         auto
+      t   12641           5632      ver       0         14        0         auto
+      t   12644           3255      hor       0         14        0         auto
+      t   12710           29950     ver       0         14        0         auto
+      t   12738           5632      ver       0         14        0         auto
+      t   12741           6666      hor       0         14        0         auto
+  s       "Agila 2"       9750      10600     normal    146.0     east      n         0         
+      t   3645            1171      hor       0         14        0         auto
+      t   3660            15000     hor       0         14        0         auto
+      t   3671            1851      ver       0         14        0         auto
+      t   3730            2998      hor       0         14        0         auto
+      t   3735            3358      hor       0         14        0         auto
+      t   3808            3000      ver       0         14        0         auto
+      t   3824            3000      hor       0         14        0         auto
+      t   3835            2612      hor       0         14        0         auto
+      t   3853            3200      hor       0         14        0         auto
+      t   3870            3356      hor       0         14        0         auto
+      t   3885            3000      hor       0         14        0         auto
+      t   3986            2000      hor       0         14        0         auto
+      t   3993            2964      hor       0         14        0         auto
+      t   4092            9760      hor       0         14        0         auto
+      t   4190            3250      ver       0         14        0         auto
+      t   12272           6512      ver       0         14        0         auto
+      t   12301           25600     hor       0         14        0         auto
+      t   12338           8800      ver       0         14        0         auto
+      t   12541           25600     hor       0         14        0         auto
+      t   12581           25600     hor       0         14        0         auto
+      t   12661           25600     hor       0         14        0         auto
+  s       "Superbird"     9750      10600     normal    144.0     east      n         0         
+      t   12305           5275      ver       0         14        0         auto
+      t   12313           5275      ver       0         14        0         auto
+      t   12355           4150      ver       0         14        0         auto
+      t   12442           5277      ver       0         14        0         auto
+      t   12507           21096     ver       0         14        0         auto
+      t   12523           21096     hor       0         14        0         auto
+      t   12583           21096     hor       0         14        0         auto
+      t   12643           21096     hor       0         14        0         auto
+      t   12683           3400      ver       0         14        0         auto
+      t   12688           2900      ver       0         14        0         auto
+      t   12693           3400      ver       0         14        0         auto
+      t   12698           4152      ver       0         14        0         auto
+  s       "Apstar 1"      9750      10600     normal    138.0     east      n         0         
+      t   3786            5000      hor       0         14        0         auto
+      t   3867            4288      hor       0         14        0         auto
+      t   3890            2221      hor       0         14        0         auto
+      t   3903            2998      hor       0         14        0         auto
+      t   3960            3355      hor       0         14        0         auto
+      t   4050            2910      ver       0         14        0         auto
+  s       "Apstar 1A"     9750      10600     normal    134.0     east      n         0         
+      t   3731            6930      ver       0         14        0         auto
+      t   3737            2803      hor       0         14        0         auto
+      t   3745            6930      ver       0         14        0         auto
+      t   3758            8400      hor       0         14        0         auto
+      t   3769            6930      ver       0         14        0         auto
+      t   3779            6930      ver       0         14        0         auto
+      t   3836            3290      ver       0         14        0         auto
+      t   3840            27500     hor       0         14        0         auto
+      t   3867            6200      hor       0         14        0         auto
+      t   3907            6980      hor       0         14        0         auto
+      t   3920            6930      hor       0         14        0         auto
+      t   4034            4420      hor       0         14        0         auto
+      t   4050            7820      ver       0         14        0         auto
+      t   4060            7140      ver       0         14        0         auto
+      t   4120            27500     hor       0         14        0         auto
+      t   4160            27500     hor       0         14        0         auto
+      t   4180            27500     ver       0         14        0         auto
+  s       "JCSat 3"       9750      10600     normal    128.0     east      n         0         
+      t   3962            30005     ver       0         14        0         auto
+      t   3996            22000     ver       0         14        0         auto
+      t   12268           21096     ver       0         14        0         auto
+      t   12348           21096     ver       0         14        0         auto
+      t   12368           21096     hor       0         14        0         auto
+      t   12408           21096     hor       0         14        0         auto
+      t   12428           21096     ver       0         14        0         auto
+      t   12508           21096     ver       0         14        0         auto
+      t   12523           21096     hor       0         14        0         auto
+      t   12538           21096     ver       0         14        0         auto
+      t   12553           21096     hor       0         14        0         auto
+      t   12568           21096     ver       0         14        0         auto
+      t   12583           21096     hor       0         14        0         auto
+      t   12598           21096     ver       0         14        0         auto
+      t   12613           21096     hor       0         14        0         auto
+      t   12628           21096     ver       0         14        0         auto
+      t   12643           21096     hor       0         14        0         auto
+      t   12658           21096     ver       0         14        0         auto
+      t   12673           21096     hor       0         14        0         auto
+      t   12688           21096     ver       0         14        0         auto
+      t   12703           21096     hor       0         14        0         auto
+      t   12718           21096     ver       0         14        0         auto
+  s       "Thaicom1A"     9750      10600     normal    120.0     east      n         0         
+      t   3758            3033      ver       0         14        0         auto
+      t   3948            5998      ver       0         14        0         auto
+      t   12602           29000     hor       0         14        0         auto
+  s       "Korea 3"       9750      10600     normal    116.0     east      n         0         
+      t   11747           21300     hor       0         14        0         auto
+      t   11785           21300     ver       0         14        0         auto
+      t   11823           21300     hor       0         14        0         auto
+      t   11862           21300     hor       0         14        0         auto
+      t   11900           21300     hor       0         14        0         auto
+      t   11938           21300     hor       0         14        0         auto
+      t   12270           26046     ver       0         14        0         auto
+      t   12370           26046     hor       0         14        0         auto
+      t   12370           24079     hor       0         14        0         auto
+      t   12370           24070     hor       0         14        0         auto
+      t   12410           27490     hor       0         14        0         auto
+      t   12450           27490     hor       0         14        0         auto
+      t   12490           27490     hor       0         14        0         auto
+      t   12530           27490     hor       0         14        0         auto
+      t   12550           26000     ver       0         14        0         auto
+      t   12570           27500     hor       0         14        0         auto
+      t   12608           24750     hor       0         14        0         auto
+      t   12638           26718     ver       0         14        0         auto
+      t   12648           24750     hor       0         14        0         auto
+  s       "Palapa C2"     9750      10600     normal    113.0     east      n         0         
+      t   3473            7997      hor       0         14        0         auto
+      t   3707            5925      hor       0         14        0         auto
+      t   3727            3000      hor       0         14        0         auto
+      t   3728            6618      ver       0         14        0         auto
+      t   3733            6000      hor       0         14        0         auto
+      t   3926            4208      hor       0         14        0         auto
+      t   3977            2539      hor       0         14        0         auto
+      t   4053            6510      ver       0         14        0         auto
+      t   4073            6500      ver       0         14        0         auto
+      t   4081            28125     hor       0         14        0         auto
+      t   4185            6700      ver       0         14        0         auto
+      t   10970           7000      ver       0         14        0         auto
+      t   11132           26667     ver       0         14        0         auto
+  s       "Sino 1"        9750      10600     normal    110.5     east      n         0         
+      t   3706            2168      ver       0         14        0         auto
+      t   3735            5740      ver       0         14        0         auto
+      t   3984            3620      ver       0         14        0         auto
+      t   4016            2170      ver       0         14        0         auto
+      t   4067            5990      ver       0         14        0         auto
+      t   4106            6200      ver       0         14        0         auto
+      t   4124            3000      ver       0         14        0         auto
+      t   12320           41518     ver       0         14        0         auto
+      t   12326           5000      hor       0         14        0         auto
+      t   12336           5700      hor       0         14        0         auto
+      t   12356           4203      hor       0         14        0         auto
+      t   12370           10000     hor       0         14        0         auto
+      t   12380           41518     ver       0         14        0         auto
+      t   12440           41518     ver       0         14        0         auto
+      t   12460           2893      hor       0         14        0         auto
+      t   12500           41518     ver       0         14        0         auto
+      t   12560           41518     ver       0         14        0         auto
+      t   12622           32550     ver       0         14        0         auto
+      t   12647           3473      hor       0         14        0         auto
+      t   12661           3617      hor       0         14        0         auto
+      t   12672           3320      hor       0         14        0         auto
+  s       "Express6A"     9750      10600     normal    80.0      east      n         0         
+      t   3642            3620      ver       0         14        0         auto
+      t   3791            3255      ver       0         14        0         auto
+      t   3975            3000      ver       0         14        0         auto
+      t   4125            27500     ver       0         14        0         auto
+      t   4175            20250     ver       0         14        0         auto
+      t   11461           4340      ver       0         14        0         auto
+      t   11469           5924      ver       0         14        0         auto
+      t   11479           4400      ver       0         14        0         auto
+      t   11492           4444      ver       0         14        0         auto
+      t   11513           5923      ver       0         14        0         auto
+      t   11520           3075      ver       0         14        0         auto
+      t   11534           4340      ver       0         14        0         auto
+      t   11575           26470     ver       0         14        0         auto
+      t   11608           5064      ver       0         14        0         auto
+      t   11682           3109      ver       0         14        0         auto
+  s       "Asia 2"        9750      10600     normal    100.5     east      n         0         
+      t   3660            27500     ver       0         14        0         auto
+      t   3707            4420      hor       0         14        0         auto
+      t   3713            4420      hor       0         14        0         auto
+      t   3720            4420      hor       0         14        0         auto
+      t   3727            4420      hor       0         14        0         auto
+      t   3734            4420      hor       0         14        0         auto
+      t   3764            4300      ver       0         14        0         auto
+      t   3796            2625      ver       0         14        0         auto
+      t   3799            5632      hor       0         14        0         auto
+      t   3806            4420      ver       0         14        0         auto
+      t   3813            4420      ver       0         14        0         auto
+      t   3820            4420      ver       0         14        0         auto
+      t   3827            4420      ver       0         14        0         auto
+      t   3830            8400      hor       0         14        0         auto
+      t   3834            4420      ver       0         14        0         auto
+      t   3840            4420      hor       0         14        0         auto
+      t   3845            4800      ver       0         14        0         auto
+      t   3847            4420      hor       0         14        0         auto
+      t   3855            4420      hor       0         14        0         auto
+      t   3856            6813      ver       0         14        0         auto
+      t   3864            4420      ver       0         14        0         auto
+      t   3880            20400     hor       0         14        0         auto
+      t   3905            4000      hor       0         14        0         auto
+      t   3946            4420      hor       0         14        0         auto
+      t   3984            6670      ver       0         14        0         auto
+      t   4000            28125     hor       0         14        0         auto
+      t   4019            27500     ver       0         14        0         auto
+      t   4093            6670      ver       0         14        0         auto
+      t   4148            11850     ver       0         14        0         auto
+      t   12221           6000      ver       0         14        0         auto
+      t   12245           4100      ver       0         14        0         auto
+      t   12329           6930      hor       0         14        0         auto
+      t   12339           6930      hor       0         14        0         auto
+      t   12349           6930      hor       0         14        0         auto
+      t   12360           5990      hor       0         14        0         auto
+      t   12368           6928      hor       0         14        0         auto
+      t   12375           5400      ver       0         14        0         auto
+      t   12425           5064      hor       0         14        0         auto
+      t   12452           13240     hor       0         14        0         auto
+      t   12488           12812     hor       0         14        0         auto
+  s       "Measat 1"      9750      10600     normal    91.5      east      n         0         
+      t   4147            7030      hor       0         14        0         auto
+      t   4158            9766      hor       0         14        0         auto
+      t   4175            7030      hor       0         14        0         auto
+      t   10982           30000     ver       0         14        0         auto
+      t   11044           30000     ver       0         14        0         auto
+      t   11106           30000     ver       0         14        0         auto
+      t   11168           30000     ver       0         14        0         auto
+  s       "Yamal 102"     9750      10600     normal    90.0      east      n         0         
+      t   3520            4285      hor       0         14        0         auto
+      t   3528            3571      hor       0         14        0         auto
+      t   3532            4275      ver       0         14        0         auto
+      t   3538            4285      hor       0         14        0         auto
+      t   3548            12500     hor       0         14        0         auto
+      t   3564            2500      ver       0         14        0         auto
+      t   3575            4355      hor       0         14        0         auto
+      t   3582            4275      hor       0         14        0         auto
+      t   3588            4285      hor       0         14        0         auto
+      t   3595            4275      ver       0         14        0         auto
+      t   3601            4285      hor       0         14        0         auto
+      t   3606            4275      hor       0         14        0         auto
+      t   3611            4285      ver       0         14        0         auto
+      t   3645            28000     hor       0         14        0         auto
+      t   3701            4285      hor       0         14        0         auto
+      t   3709            2860      hor       0         14        0         auto
+      t   3719            5070      ver       0         14        0         auto
+      t   3725            3200      hor       0         14        0         auto
+      t   3729            4283      hor       0         14        0         auto
+      t   3796            5400      hor       0         14        0         auto
+  s       "ST 1"          9750      10600     normal    88.0      east      n         0         
+      t   3546            20000     ver       0         14        0         auto
+      t   3582            12860     hor       0         14        0         auto
+      t   3632            26666     ver       0         14        0         auto
+      t   3657            2400      hor       0         14        0         auto
+      t   12642           24000     hor       0         14        0         auto
+      t   12647           5926      ver       0         14        0         auto
+      t   12655           2230      ver       0         14        0         auto
+      t   12669           12140     ver       0         14        0         auto
+      t   12704           20000     hor       0         14        0         auto
+  s       "Apstar2R"      9750      10600     normal    76.5      east      n         0         
+      t   3473            4000      ver       0         14        0         auto
+      t   3631            3654      hor       0         14        0         auto
+      t   3652            6500      hor       0         14        0         auto
+      t   3680            27096     hor       0         14        0         auto
+      t   3720            29265     hor       0         14        0         auto
+      t   3770            14260     hor       0         14        0         auto
+      t   3826            2848      hor       0         14        0         auto
+      t   3845            6500      hor       0         14        0         auto
+      t   3880            28125     hor       0         14        0         auto
+      t   3920            28340     hor       0         14        0         auto
+      t   3933            9304      ver       0         14        0         auto
+      t   3960            29300     hor       0         14        0         auto
+      t   4037            2300      hor       0         14        0         auto
+      t   4169            4400      hor       0         14        0         auto
+      t   4050            3700      hor       0         14        0         auto
+      t   4121            3910      hor       0         14        0         auto
+      t   12261           3700      hor       0         14        0         auto
+      t   12268           3700      hor       0         14        0         auto
+      t   12270           3700      hor       0         14        0         auto
+      t   12280           22425     ver       0         14        0         auto
+      t   12282           4285      hor       0         14        0         auto
+      t   12308           22425     ver       0         14        0         auto
+      t   12374           5660      ver       0         14        0         auto
+      t   12409           6600      hor       0         14        0         auto
+      t   12409           30000     ver       0         14        0         auto
+      t   12441           4284      hor       0         14        0         auto
+      t   12465           22425     ver       0         14        0         auto
+      t   12469           5789      hor       0         14        0         auto
+      t   12508           35000     ver       0         14        0         auto
+      t   12530           30000     ver       0         14        0         auto
+      t   12553           22425     hor       0         14        0         auto
+      t   12584           22425     ver       0         14        0         auto
+      t   12615           22425     ver       0         14        0         auto
+      t   12650           30000     ver       0         14        0         auto
+      t   12678           4289      ver       0         14        0         auto
+      t   12686           4289      ver       0         14        0         auto
+      t   12706           22425     ver       0         14        0         auto
+      t   12736           21500     ver       0         14        0         auto
+  s       "LMI 1"         9750      10600     normal    75.0      east      n         0         
+      t   12605           1239      ver       0         14        0         auto
+      t   12608           20000     hor       0         14        0         auto
+      t   12618           6624      ver       0         14        0         auto
+  s       "Intel704"      9750      10600     normal    66.0      east      n         0         
+      t   3807            4991      hor       0         14        0         auto
+      t   4055            27500     ver       0         14        0         auto
+  s       "Intel804"      9750      10600     normal    64.0      east      n         0         
+      t   3634            5730      ver       0         14        0         auto
+      t   3644            9164      ver       0         14        0         auto
+      t   3651            5730      ver       0         14        0         auto
+      t   3653            5632      ver       0         14        0         auto
+      t   3669            11720     ver       0         14        0         auto
+      t   3721            4882      ver       0         14        0         auto
+      t   3755            6620      ver       0         14        0         auto
+      t   3760            2790      hor       0         14        0         auto
+      t   3874            6108      hor       0         14        0         auto
+      t   3898            3200      hor       0         14        0         auto
+      t   3938            3332      hor       0         14        0         auto
+      t   3963            6620      ver       0         14        0         auto
+      t   4080            3680      hor       0         14        0         auto
+      t   4160            6110      ver       0         14        0         auto
+      t   4163            6110      hor       0         14        0         auto
+      t   4175            6110      ver       0         14        0         auto
+      t   4183            6110      ver       0         14        0         auto
+      t   4188            13330     hor       0         14        0         auto
+      t   11524           3906      hor       0         14        0         auto
+      t   11529           3906      hor       0         14        0         auto
+  s       "Intel602"      9750      10600     normal    62.0      east      n         0         
+      t   3715            6110      hor       0         14        0         auto
+      t   3967            9326      hor       0         14        0         auto
+      t   3986            20000     hor       0         14        0         auto
+      t   4173            5632      ver       0         14        0         auto
+      t   4181            31530     hor       0         14        0         auto
+      t   4193            5632      hor       0         14        0         auto
+      t   11058           6110      ver       0         14        0         auto
+      t   11074           3877      hor       0         14        0         auto
+      t   11137           27500     ver       0         14        0         auto
+  s       "NSS 703"       9750      10600     normal    57.0      east      n         0         
+      t   3709            5632      hor       0         14        0         auto
+      t   3718            5632      hor       0         14        0         auto
+      t   3917            6000      hor       0         14        0         auto
+      t   3980            28000     ver       0         14        0         auto
+      t   4055            25994     ver       0         14        0         auto
+      t   4095            23000     ver       0         14        0         auto
+      t   4139            5632      ver       0         14        0         auto
+      t   4161            5632      ver       0         14        0         auto
+      t   4169            5632      ver       0         14        0         auto
+      t   4179            5632      ver       0         14        0         auto
+      t   4187            5632      ver       0         14        0         auto
+      t   4196            2816      ver       0         14        0         auto
+      t   10995           4120      hor       0         14        0         auto
+      t   11142           5040      ver       0         14        0         auto
+      t   11185           14000     ver       0         14        0         auto
+  s       "Most 1"        9750      10600     normal    56.0      east      n         0         
+      t   12226           20000     hor       0         14        0         auto
+      t   12303           27500     hor       0         14        0         auto
+  s       "Eurasia1"      9750      10600     normal    42.0      east      n         0         
+      t   11734           3291      hor       0         14        0         auto
+      t   11738           11717     hor       0         14        0         auto
+      t   11800           2400      hor       0         14        0         auto
+      t   11820           3000      hor       0         14        0         auto
+      t   11830           6666      ver       0         14        0         auto
+      t   11846           3750      ver       0         14        0         auto
+      t   11852           4444      hor       0         14        0         auto
+      t   11858           2400      ver       0         14        0         auto
+      t   11867           4510      ver       0         14        0         auto
+      t   11874           3400      ver       0         14        0         auto
+      t   11877           2598      ver       0         14        0         auto
+      t   11882           3400      ver       0         14        0         auto
+      t   11892           12800     hor       0         14        0         auto
+      t   11927           6666      hor       0         14        0         auto
+      t   12002           4800      hor       0         14        0         auto
+      t   12006           2400      hor       0         14        0         auto
+      t   12008           2200      hor       0         14        0         auto
+      t   12133           11719     ver       0         14        0         auto
+      t   12516           3254      ver       0         14        0         auto
+      t   12518           3254      hor       0         14        0         auto
+      t   12524           2928      ver       0         14        0         auto
+      t   12532           2928      ver       0         14        0         auto
+      t   12534           4600      hor       0         14        0         auto
+      t   12536           2928      ver       0         14        0         auto
+      t   12537           5632      hor       0         14        0         auto
+      t   12540           2964      ver       0         14        0         auto
+      t   12590           3003      ver       0         14        0         auto
+      t   12595           2500      ver       0         14        0         auto
+      t   12601           4000      ver       0         14        0         auto
+      t   12605           3700      ver       0         14        0         auto
+      t   12610           3254      ver       0         14        0         auto
+      t   12613           3003      ver       0         14        0         auto
+      t   12619           6161      ver       0         14        0         auto
+      t   12629           2000      hor       0         14        0         auto
+      t   12632           3054      hor       0         14        0         auto
+      t   12633           4800      ver       0         14        0         auto
+      t   12636           2600      hor       0         14        0         auto
+      t   12638           2200      ver       0         14        0         auto
+      t   12641           3500      ver       0         14        0         auto
+      t   12645           2930      ver       0         14        0         auto
+      t   12650           2930      ver       0         14        0         auto
+      t   12652           22500     hor       0         14        0         auto
+      t   12655           2930      ver       0         14        0         auto
+      t   12660           2930      ver       0         14        0         auto
+      t   12678           6111      ver       0         14        0         auto
+      t   12684           2400      hor       0         14        0         auto
+      t   12688           2750      hor       0         14        0         auto
+      t   12693           2285      hor       0         14        0         auto
+      t   12698           2400      hor       0         14        0         auto
+      t   12702           2285      hor       0         14        0         auto
+      t   12706           2400      hor       0         14        0         auto
+      t   12715           2965      ver       0         14        0         auto
+      t   12719           2950      ver       0         14        0         auto
+      t   12721           2940      ver       0         14        0         auto
+      t   12727           2940      ver       0         14        0         auto
+      t   12733           2940      ver       0         14        0         auto
+      t   12739           2940      ver       0         14        0         auto
+      t   12740           3054      ver       0         14        0         auto
+      t   12743           3054      ver       0         14        0         auto
+      t   12747           3054      ver       0         14        0         auto
+  s       "Sesat"         9750      10600     normal    36.0      east      n         0         
+      t   10964           3254      ver       0         14        0         auto
+      t   10982           3500      ver       0         14        0         auto
+      t   11041           3410      ver       0         14        0         auto
+      t   11046           2892      ver       0         14        0         auto
+      t   11052           5632      hor       0         14        0         auto
+      t   11061           5632      hor       0         14        0         auto
+      t   11070           6111      hor       0         14        0         auto
+      t   11079           6111      hor       0         14        0         auto
+      t   11088           6111      hor       0         14        0         auto
+      t   11096           6111      hor       0         14        0         auto
+      t   11105           6111      hor       0         14        0         auto
+      t   11154           6666      ver       0         14        0         auto
+      t   11162           6666      ver       0         14        0         auto
+      t   11171           6110      ver       0         14        0         auto
+      t   11180           5632      ver       0         14        0         auto
+      t   11190           5632      ver       0         14        0         auto
+      t   11490           5768      hor       0         14        0         auto
+      t   11495           2940      hor       0         14        0         auto
+      t   11503           4340      hor       0         14        0         auto
+      t   11630           6006      ver       0         14        0         auto
+      t   11658           3333      ver       0         14        0         auto
+      t   12073           27500     ver       0         14        0         auto
+      t   12207           27500     hor       0         14        0         auto
+      t   12214           4340      hor       0         14        0         auto
+      t   12233           12000     hor       0         14        0         auto
+      t   12245           27500     ver       0         14        0         auto
+      t   12284           26480     hor       0         14        0         auto
+      t   12303           5062      hor       0         14        0         auto
+      t   12322           27500     ver       0         14        0         auto
+      t   12322           26480     hor       0         14        0         auto
+      t   12360           26480     hor       0         14        0         auto
+      t   12380           27500     hor       0         14        0         auto
+      t   12399           26480     hor       0         14        0         auto
+      t   12399           27500     ver       0         14        0         auto
+      t   12437           23438     hor       0         14        0         auto
+      t   12437           26040     hor       0         14        0         auto
+      t   12456           27500     hor       0         14        0         auto
+      t   12476           26040     hor       0         14        0         auto
+      t   12476           27500     ver       0         14        0         auto
+      t   12511           4340      hor       0         14        0         auto
+      t   12517           2442      hor       0         14        0         auto
+      t   12521           4340      hor       0         14        0         auto
+      t   12530           3100      ver       0         14        0         auto
+      t   12536           2221      ver       0         14        0         auto
+      t   12561           3254      ver       0         14        0         auto
+      t   12594           5632      ver       0         14        0         auto
+      t   12632           5628      ver       0         14        0         auto
+      t   12650           15000     ver       0         14        0         auto
+      t   12686           4340      ver       0         14        0         auto
+      t   12692           3028      ver       0         14        0         auto
+      t   12698           4340      hor       0         14        0         auto
+      t   12700           5750      ver       0         14        0         auto
+      t   12707           4340      ver       0         14        0         auto
+  s       "Turk 1B"       9750      10600     normal    31.2      east      n         0         
+      t   11054           7000      ver       0         14        0         auto
+      t   11088           5632      ver       0         14        0         auto
+      t   11100           5632      ver       0         14        0         auto
+      t   11110           5632      ver       0         14        0         auto
+      t   11134           2600      hor       0         14        0         auto
+      t   11137           2222      hor       0         14        0         auto
+      t   11162           2173      ver       0         14        0         auto
+      t   11166           5632      ver       0         14        0         auto
+      t   11172           2173      ver       0         14        0         auto
+      t   11193           5498      ver       0         14        0         auto
+      t   11559           5000      ver       0         14        0         auto
+  s       "Astra 2A"      9750      10600     normal    28.2      east      n         0         
+      t   10744           22000     hor       0         14        0         auto
+      t   10773           22000     hor       0         14        0         auto
+      t   10787           22000     ver       0         14        0         auto
+      t   10803           22000     hor       0         14        0         auto
+      t   10818           22000     ver       0         14        0         auto
+      t   10832           22000     hor       0         14        0         auto
+      t   10847           22000     ver       0         14        0         auto
+      t   10862           22000     hor       0         14        0         auto
+      t   10876           22000     ver       0         14        0         auto
+      t   10891           22000     hor       0         14        0         auto
+      t   10906           22000     ver       0         14        0         auto
+      t   10921           22000     hor       0         14        0         auto
+      t   10936           22000     ver       0         14        0         auto
+      t   11739           27500     ver       0         14        0         auto
+      t   11758           27500     hor       0         14        0         auto
+      t   11778           27500     ver       0         14        0         auto
+      t   11817           27500     ver       0         14        0         auto
+      t   11836           27500     hor       0         14        0         auto
+      t   11856           27500     ver       0         14        0         auto
+      t   11876           27500     hor       0         14        0         auto
+      t   11895           27500     ver       0         14        0         auto
+      t   11914           27500     hor       0         14        0         auto
+      t   11934           27500     ver       0         14        0         auto
+      t   11954           27500     hor       0         14        0         auto
+      t   11973           27500     ver       0         14        0         auto
+      t   11992           27500     hor       0         14        0         auto
+      t   12012           27500     ver       0         14        0         auto
+      t   12032           27500     hor       0         14        0         auto
+      t   12051           27500     ver       0         14        0         auto
+      t   12070           27500     hor       0         14        0         auto
+      t   12090           27500     ver       0         14        0         auto
+      t   12109           27500     hor       0         14        0         auto
+      t   12129           27500     ver       0         14        0         auto
+      t   12148           27500     hor       0         14        0         auto
+      t   12168           27500     ver       0         14        0         auto
+      t   12188           27500     hor       0         14        0         auto
+      t   12207           27500     ver       0         14        0         auto
+      t   12226           27500     hor       0         14        0         auto
+      t   12246           27500     ver       0         14        0         auto
+      t   12266           27500     hor       0         14        0         auto
+      t   12284           27500     ver       0         14        0         auto
+      t   12304           27500     hor       0         14        0         auto
+      t   12324           27500     ver       0         14        0         auto
+      t   12344           27500     hor       0         14        0         auto
+      t   12363           27500     ver       0         14        0         auto
+      t   12382           27500     hor       0         14        0         auto
+      t   12422           27500     hor       0         14        0         auto
+      t   12441           27500     ver       0         14        0         auto
+      t   12460           27500     hor       0         14        0         auto
+      t   12480           27500     ver       0         14        0         auto
+  s       "Astra 3A"      9750      10600     normal    23.5      east      n         0         
+      t   11545           13017     ver       0         14        0         auto
+      t   11563           2777      ver       0         14        0         auto
+      t   11571           2170      ver       0         14        0         auto
+      t   11592           27500     ver       0         14        0         auto
+      t   11634           27500     hor       0         14        0         auto
+      t   11672           27500     hor       0         14        0         auto
+      t   11673           27500     ver       0         14        0         auto
+      t   12514           6111      ver       0         14        0         auto
+      t   12522           6111      ver       0         14        0         auto
+      t   12522           4200      ver       0         14        0         auto
+      t   12525           27500     hor       0         14        0         auto
+      t   12528           4200      ver       0         14        0         auto
+      t   12531           5632      ver       0         14        0         auto
+      t   12535           4200      ver       0         14        0         auto
+      t   12539           4200      ver       0         14        0         auto
+      t   12540           4650      ver       0         14        0         auto
+      t   12565           27500     ver       0         14        0         auto
+      t   12605           27500     ver       0         14        0         auto
+      t   12605           27500     hor       0         14        0         auto
+      t   12645           27500     ver       0         14        0         auto
+      t   12702           2896      ver       0         14        0         auto
+  s       "Eutel2 F3"     9750      10600     normal    21.5      east      n         0         
+      t   10960           5632      hor       0         14        0         auto
+      t   10997           5632      hor       0         14        0         auto
+      t   11041           5632      hor       0         14        0         auto
+      t   11049           5632      hor       0         14        0         auto
+      t   11055           28055     ver       0         14        0         auto
+      t   11057           5632      hor       0         14        0         auto
+      t   11065           5632      hor       0         14        0         auto
+      t   11072           5632      hor       0         14        0         auto
+      t   11081           5632      hor       0         14        0         auto
+      t   11089           5632      hor       0         14        0         auto
+      t   11097           5632      hor       0         14        0         auto
+      t   11556           5632      hor       0         14        0         auto
+      t   11560           5632      ver       0         14        0         auto
+      t   11564           5632      hor       0         14        0         auto
+      t   11568           5632      ver       0         14        0         auto
+      t   11576           5632      ver       0         14        0         auto
+      t   11585           5632      ver       0         14        0         auto
+      t   11588           5632      hor       0         14        0         auto
+      t   11598           5632      hor       0         14        0         auto
+      t   11621           2816      hor       0         14        0         auto
+      t   11623           5632      hor       0         14        0         auto
+      t   11631           5632      hor       0         14        0         auto
+      t   11639           5632      hor       0         14        0         auto
+      t   11647           5632      hor       0         14        0         auto
+      t   11647           10847     hor       0         14        0         auto
+      t   11654           5632      hor       0         14        0         auto
+      t   11662           5632      hor       0         14        0         auto
+      t   11670           5632      hor       0         14        0         auto
+      t   11678           5632      hor       0         14        0         auto
+      t   11686           5632      hor       0         14        0         auto
+      t   11694           5632      hor       0         14        0         auto
+      t   12507           4224      hor       0         14        0         auto
+      t   12507           4224      hor       0         14        0         auto
+      t   12516           5632      hor       0         14        0         auto
+      t   12526           4224      hor       0         14        0         auto
+      t   12526           5632      hor       0         14        0         auto
+      t   12531           4224      hor       0         14        0         auto
+      t   12536           4224      hor       0         14        0         auto
+      t   12536           5632      hor       0         14        0         auto
+      t   12549           5632      hor       0         14        0         auto
+      t   12558           5632      hor       0         14        0         auto
+      t   12576           5632      hor       0         14        0         auto
+      t   12583           29275     ver       0         14        0         auto
+      t   12694           4094      ver       0         14        0         auto
+      t   12701           2196      ver       0         14        0         auto
+      t   12717           2500      ver       0         14        0         auto
+      t   12722           2170      ver       0         14        0         auto
+  s       "Astra 1B"      9750      10600     normal    19.2      east      n         0         
+  s       "Thor 2/3"      9750      10600     normal    0.8       west      n         0         
+      t   11229           24500     hor       0         14        0         auto
+      t   11216           24500     ver       0         14        0         auto
+      t   11247           24500     ver       0         14        0         auto
+      t   11261           24500     hor       0         14        0         auto
+      t   11278           24500     ver       0         14        0         auto
+      t   11293           24500     hor       0         14        0         auto
+      t   11309           24500     ver       0         14        0         auto
+      t   11325           24500     hor       0         14        0         auto
+      t   11403           24500     ver       0         14        0         auto
+      t   11421           24500     hor       0         14        0         auto
+      t   12054           28000     hor       0         14        0         auto
+      t   12169           28000     hor       0         14        0         auto
+      t   12226           28000     ver       0         14        0         auto
+      t   12303           27800     ver       0         14        0         auto
+      t   12322           27800     hor       0         14        0         auto
+      t   12399           27800     hor       0         14        0         auto
+      t   12456           28000     ver       0         14        0         auto
+      t   12476           27800     hor       0         14        0         auto
+  s       "Intel 707"     9750      10600     normal    1.0       west      n         0         
+  s       "Amos 1"        9750      10600     normal    4.0       west      n         0         
+  s       "Newsat01"      9750      10600     normal    105.5     east      n         0         
+  s       "Newsat02"      9750      10600     normal    105.5     east      n         0         
+  s       "Newsat03"      9750      10600     normal    105.5     east      n         0         
+  s       "Newsat04"      9750      10600     normal    105.5     east      n         0         
+  s       "Newsat05"      9750      10600     normal    105.5     east      n         0         
+  s       "Newsat06"      9750      10600     normal    105.5     east      n         0         
+  s       "Newsat07"      9750      10600     normal    105.5     east      n         0         
+  s       "Newsat08"      9750      10600     normal    105.5     east      n         0         
+  s       "Newsat09"      9750      10600     normal    105.5     east      n         0         
+  s       "Newsat10"      9750      10600     normal    105.5     east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+  s       "evileyes"      0         0         normal    0.0       east      n         0         
+
+#####################################################################################################################################
+# [program information]                                                                                                             #
+# tag   prog_name         ant_index sat_index tp_index  serviceID video_pid audio_pid pcr_pid   txt_pid   scramble  favorite  lock  #
+# (v/r) "ccccccccccccc" xx         xx        xxx       xxxxx     xxxx      xxxx      xxxx      xxxx      0/1       0/1       0/1    #
+# v     "ZDF On-line"   1          1         2         2048      4096      4097      4096      4000      0         1         0      #
+#####################################################################################################################################
+  v       "## Al-Majd3"   1         1         1         2218      2310      2311      2310      0         0         0         0
+  v       "Saudi CH Qura" 1         1         2         5601      2308      2309      2308      0         0         0         0
+  v       "Saudi CH Sunn" 1         1         2         5602      2301      2311      2301      0         0         0         0
+  v       "Misr Qura Kar" 1         1         3         209       2025      2026      2025      0         0         0         0
+  v       "Al Nas"        1         1         1         2212      2112      2113      2112      0         0         0         0
+  v       "AL RAHMA"      1         1         4         8001      1601      2601      1601      0         0         0         0
+  v       "Azhari"        1         1         5         515       3006      1305      3006      0         0         0         0
+  v       "BIN OTHAIMEEN" 1         1         6         7305      7313      7314      7313      0         0         0         0
+  v       "AL NADA TV"    1         1         1         2213      2315      2316      2315      0         0         0         0
+  v       "AL Resala"     1         1         7         2109      2131      2132      2131      0         0         0         0
+  v       "Al Fat Son TV" 1         1         8         1607      1601      1602      1601      0         0         0         0
+  v       "Al Basira"     1         1         9         16        790       1046      790       0         0         0         0
+  v       "Alerth-Alnbaw" 1         1         6         7310      7327      4230      7327      0         0         0         0
+  v       "ALFATH TV"     1         1         8         1602      1003      1004      1003      0         0         0         0
+  v       "ALS3YDA MADEE" 1         1         10        236       1236      2236      1236      0         0         0         0
+  v       "## Madah"      1         1         10        235       1235      2235      1235      0         0         0         0
+  v       "MDEEH"         1         1         11        109       1009      1209      1009      0         0         0         0
+  v       "## MBC 3"      1         1         12        11        1101      1102      1101      0         0         0         0
+  v       "CN ARABIA"     1         1         13        12        4081      4082      4081      0         0         0         0
+  v       "SPACETOON ARA" 1         1         14        1808      1003      1004      1003      0         0         0         0
+  v       "Wanasat Baby"  1         1         15        1206      2061      2062      2061      0         0         0         0
+  v       "Karameesh TV"  1         1         15        1201      2011      2012      2011      0         0         0         0
+  v       "## Al Jaz Doc" 1         1         16        405       520       730       520       0         0         0         0
+  v       "## EDUC 1"     1         1         17        7410      7429      7430      7429      0         0         0         0
+  v       "Madrastna 1"   1         1         18        2304      2310      2311      2310      0         0         0         0
+  v       "Madrastna 2"   1         1         17        7409      7425      7426      7425      0         0         0         0
+  v       "Madrastna 3"   1         1         19        3216      1050      1051      1050      0         0         0         0
+  v       "Learn pas SD1" 1         1         17        7412      7435      7436      7435      0         0         0         0
+  v       "Learn pas SD2" 1         1         17        7413      7438      7439      7438      0         0         0         0
+  v       "## Mis Al Zer" 1         1         8         1603      1305      1306      1305      0         0         0         0
+  v       "AL oula"       1         1         5         501       1001      1201      1001      0         0         0         0
+  v       "Althanya"      1         1         1         2206      2118      2119      2118      0         0         0         0
+  v       "ALKAHERA"      1         1         17        7401      7401      7402      7401      0         0         0         0
+  v       "ALKANAL"       1         1         17        7402      7404      7405      7404      0         0         0         0
+  v       "ALASKANDRIA"   1         1         17        7403      7407      7408      7407      0         0         0         0
+  v       "ALDELTA"       1         1         17        7404      7410      7411      7410      0         0         0         0
+  v       "ALSA3EED"      1         1         17        7405      7413      7414      7413      0         0         0         0
+  v       "TEBA"          1         1         17        7406      7416      7417      7416      0         0         0         0
+  v       "Alsay3da"      1         1         9         50        848       1104      848       0         0         0         0
+  v       "Almasrawya TV" 1         1         4         8023      1623      2623      1623      0         0         0         0
+  v       "AL Masryia SD" 1         1         17        7407      7419      7420      7419      0         0         0         0
+  v       "Al Kah Wal Na" 1         1         5         490       3088      3089      3088      0         0         0         0
+  v       "Al Kah Wal Na" 1         1         20        1301      2250      2251      2250      0         0         0         0
+  v       "ELMEHWAR"      1         1         21        1111      1004      1013      1004      0         0         0         0
+  v       "ON E"          1         1         3         206       2016      2017      2016      0         0         0         0
+  v       "ON Drama"      1         1         3         208       2022      2023      2022      0         0         0         0
+  v       "dmc"           1         1         22        4902      4904      4905      4904      0         0         0         0
+  v       "dmc drama"     1         1         22        4905      4913      4914      4913      0         0         0         0
+  v       "CBC Drama"     1         1         3         205       2013      2014      2013      0         0         0         0
+  v       "Al-Nahar One"  1         1         14        1801      1801      1901      1801      0         0         0         0
+  v       "Al-Nahar Life" 1         1         11        110       1010      1011      1010      0         0         0         0
+  v       "Al-Nahar Dram" 1         1         14        1802      1802      1902      1802      0         0         0         0
+  v       "ALhayat"       1         1         19        3204      1007      1008      1007      0         0         0         0
+  v       "Alhayat Musls" 1         1         14        1807      1807      1907      1807      0         0         0         0
+  v       "AL Shams"      1         1         1         2201      2101      2111      2101      0         0         0         0
+  v       "Al Sham Drama" 1         1         20        1312      1307      2013      1307      0         0         0         0
+  v       "TeN TV"        1         1         23        601       1230      1232      1230      0         0         0         0
+  v       "HYA"           1         1         14        1810      2300      2301      2300      0         0         0         0
+  v       "EL MAHROUS TV" 1         1         4         8012      1612      2612      1612      0         0         0         0
+  v       "Misr ElBald"   1         1         24        18        792       1048      792       0         0         0         0
+  v       "AlHadath Alyo" 1         1         21        1112      1020      1023      1020      0         0         0         0
+  v       "## Nile Life"  1         1         23        605       3041      3043      3041      0         0         0         0
+  v       "Nile Culture"  1         1         5         506       1006      1206      1006      0         0         0         0
+  v       "Nile TV"       1         1         1         2205      2116      2117      2116      0         0         0         0
+  v       "## MBC MASR"   1         1         20        1306      2290      2291      2290      0         0         0         0
+  v       "MBC Masr 2"    1         1         21        1106      1015      1016      1015      0         0         0         0
+  v       "MBC Bollywood" 1         1         12        8         801       802       801       0         0         0         0
+  v       "## ZEE ALW Eg" 1         1         13        7         4171      4172      4171      0         0         0         0
+  v       "ZEE ALWAN."    1         1         13        6         2821      2822      2821      0         0         0         0
+  v       "Mix Bel Araby" 1         1         21        1107      1009      1003      1009      0         0         0         0
+  v       "Mix One"       1         1         23        630       3001      3002      3001      0         0         0         0
+  v       "## Panora Dra" 1         1         1         2207      2012      2013      2012      0         0         0         0
+  v       "Panoram Dra 2" 1         1         1         2208      2016      2017      2016      0         0         0         0
+  v       "Nile Drama"    1         1         23        606       3051      3053      3051      0         0         0         0
+  v       "Alatwla Drama" 1         1         9         12        786       1042      786       0         0         0         0
+  v       "Alhwanem Dram" 1         1         9         34        820       1076      820       0         0         0         0
+  v       "Beit ElDrama"  1         1         9         56        854       1110      854       0         0         0         0
+  v       "EL WAHA DRAMA" 1         1         9         46        838       1094      838       0         0         0         0
+  v       "Elkholasa mos" 1         1         4         8004      1604      2604      1604      0         0         0         0
+  v       "New Drama"     1         1         9         10        784       1040      784       0         0         0         0
+  v       "New Drama 2"   1         1         9         14        788       1044      788       0         0         0         0
+  v       "Top Drama"     1         1         9         5         773       1029      773       0         0         0         0
+  v       "AL SABAH"      1         1         21        1108      1010      1011      1010      0         0         0         0
+  v       "ALFA DRAMA"    1         1         10        239       1239      2239      1239      0         0         0         0
+  v       "ALFA HEKAYAT"  1         1         10        232       1232      2232      1232      0         0         0         0
+  v       "Al Ostoura"    1         1         10        224       1224      2224      1224      0         0         0         0
+  v       "Al3ylh TV"     1         1         10        206       1206      2206      1206      0         0         0         0
+  v       "Alatawla Heka" 1         1         9         15        789       1045      789       0         0         0         0
+  v       "Alhara"        1         1         10        211       1211      2211      1211      0         0         0         0
+  v       "Alking Dra TV" 1         1         25        6600      6602      6603      6602      0         0         0         0
+  v       "Altahoona"     1         1         10        218       1218      2218      1218      0         0         0         0
+  v       "Altamselia"    1         1         10        222       1222      2222      1222      0         0         0         0
+  v       "Beirut Drama"  1         1         25        6570      6572      6573      6572      0         0         0         0
+  v       "Cleopatra TV"  1         1         10        247       1247      2247      1247      0         0         0         0
+  v       "DAHAB MOSALSA" 1         1         10        249       1249      2249      1249      0         0         0         0
+  v       "Dahab dram tv" 1         1         10        229       1229      2229      1229      0         0         0         0
+  v       "Dolly Alyoom"  1         1         25        7080      7082      7083      7082      0         0         0         0
+  v       "Dolly Drama"   1         1         25        7050      7052      7053      7052      0         0         0         0
+  v       "Dolly Mosalsa" 1         1         25        7060      7062      7063      7062      0         0         0         0
+  v       "Dolly turkey"  1         1         25        8100      8102      8103      8102      0         0         0         0
+  v       "Drama Alyoom"  1         1         10        225       1225      2000      1225      0         0         0         0
+  v       "Drama Be Alar" 1         1         10        234       1234      2234      1234      0         0         0         0
+  v       "El Omd Al yom" 1         1         25        6560      6562      6563      6562      0         0         0         0
+  v       "El Omda Drama" 1         1         25        8150      8152      8153      8152      0         0         0         0
+  v       "El3rosa Drama" 1         1         25        6650      6652      6653      6652      0         0         0         0
+  v       "El3rosa Mosls" 1         1         25        8130      8132      8133      8132      0         0         0         0
+  v       "Elkhoulas Dra" 1         1         10        208       1208      2208      1208      0         0         0         0
+  v       "Elzaeem Drama" 1         1         25        8070      8072      8073      8072      0         0         0         0
+  v       "Fox Be Ela TV" 1         1         25        6490      6492      6493      6492      0         0         0         0
+  v       "Hikayh TV"     1         1         10        241       1241      2241      1241      0         0         0         0
+  v       "Hogan TV"      1         1         10        219       1219      2219      1219      0         0         0         0
+  v       "Home TV"       1         1         10        207       1207      2207      1207      0         0         0         0
+  v       "Light Drama"   1         1         25        7000      7002      7003      7002      0         0         0         0
+  v       "Melody Drama"  1         1         25        6660      6662      6663      6662      0         0         0         0
+  v       "One Drama"     1         1         25        8160      8162      8163      8162      0         0         0         0
+  v       "Beirut Alyoom" 1         1         25        6540      6542      6543      6542      0         0         0         0
+  v       "Layali Zaman"  1         1         10        209       1209      2209      1209      0         0         0         0
+  v       "Nawader TV"    1         1         4         8021      1621      2621      1621      0         0         0         0
+  v       "Wanas TV"      1         1         8         1618      1311      1312      1311      0         0         0         0
+  v       "El3rosa Elyou" 1         1         25        7090      7092      7093      7092      0         0         0         0
+  v       "Beity TV"      1         1         26        700       566       567       566       0         0         0         0
+  v       "Rotana Drama"  1         1         7         2105      2116      2117      2116      0         0         0         0
+  v       "Al Dawaar"     1         1         10        221       1221      2221      1221      0         0         0         0
+  v       "Maspero Zaman" 1         1         23        615       3003      3004      3003      0         0         0         0
+  v       "## Rot Cin EG" 1         1         7         2106      2119      2120      2119      0         0         0         0
+  v       "Rotana Classi" 1         1         7         2104      2113      2114      2113      0         0         0         0
+  v       "Rotan Cin KSA" 1         1         7         2107      2125      2126      2125      0         0         0         0
+  v       "## Cima"       1         1         26        701       512       650       128       0         0         0         0
+  v       "Melody Aflam"  1         1         25        7010      7012      7013      7012      0         0         0         0
+  v       "Panorama Film" 1         1         1         2209      2018      2019      2018      0         0         0         0
+  v       "Alatawla Cine" 1         1         9         2         770       1026      770       0         0         0         0
+  v       "El Kho Cinema" 1         1         9         9         777       1033      777       0         0         0         0
+  v       "ALFA CINEMA"   1         1         10        240       1240      2240      1240      0         0         0         0
+  v       "Alking Aflam"  1         1         25        8110      8112      8113      8112      0         0         0         0
+  v       "Beirut Aflam"  1         1         25        6530      6532      6533      6532      0         0         0         0
+  v       "Beirut Cinema" 1         1         25        6550      6552      6553      6552      0         0         0         0
+  v       "El Kho Classi" 1         1         10        230       1230      2230      1230      0         0         0         0
+  v       "El Omda Aflam" 1         1         25        8140      8142      8143      8142      0         0         0         0
+  v       "El3rosa Aflam" 1         1         25        6640      6642      6643      6642      0         0         0         0
+  v       "El3rosa Cinem" 1         1         25        6590      6592      6593      6592      0         0         0         0
+  v       "Elzaeem Cinem" 1         1         25        8090      8092      8093      8092      0         0         0         0
+  v       "Time Zaman TV" 1         1         10        231       1231      2231      1231      0         0         0         0
+  v       "TOP Zaman"     1         1         9         7         775       1031      775       0         0         0         0
+  v       "West Elb Zama" 1         1         25        6520      6522      6523      6522      0         0         0         0
+  v       "Dolly cinema"  1         1         25        8040      8042      8043      8042      0         0         0         0
+  v       "Nile Cinema"   1         1         23        614       1022      1222      1022      0         0         0         0
+  v       "## Mix"        1         1         14        1809      1809      1909      1809      0         0         0         0
+  v       "CBC Sofra"     1         1         14        1804      1804      1904      1804      0         0         0         0
+  v       "Panorama Food" 1         1         1         2210      2106      2107      2106      0         0         0         0
+  v       "CBC Sofra"     1         1         3         204       2010      2011      2010      0         0         0         0
+  v       "## ON SPORT"   1         1         20        1313      1302      1303      1302      0         0         0         0
+  v       "ON SPORT MAX"  1         1         20        1314      1309      1310      1309      0         0         0         0
+  v       "ON SPORT PLUS" 1         1         20        1315      1311      1312      1311      0         0         0         0
+  v       "Al Ahly SD"    1         1         11        113       1029      1030      1029      0         0         0         0
+  v       "Zamalek Sport" 1         1         22        4904      4910      4911      4910      0         0         0         0
+  v       "Nile Sport"    1         1         23        607       3061      3063      3061      0         0         0         0
+  v       "Hala mosr3a"   1         1         10        245       1245      2245      1245      0         0         0         0
+  v       "KSA SPORTS 1"  1         1         2         5603      2312      2313      2312      0         0         0         0
+  v       "KSA SPORTS 2"  1         1         2         5604      2314      2315      2314      0         0         0         0
+  v       "KSA SPORTS 3"  1         1         2         5605      2316      2317      2316      0         0         0         0
+  v       "## Al Qah New" 1         1         11        102       1002      1202      1002      0         0         0         0
+  v       "Extra News"    1         1         14        1806      1806      1906      1806      0         0         0         0
+  v       "Al Jazeer Now" 1         1         16        402       513       660       513       0         0         0         0
+  v       "Al Jazee Live" 1         1         16        403       514       670       514       0         0         0         0
+  v       "Al Jazeera"    1         1         16        401       512       650       512       0         0         0         0
+  v       "Al Hadath"     1         1         12        2         201       202       201       0         0         0         0
+  v       "Sky News Arab" 1         1         27        2005      205       305       205       0         0         0         0
+  v       "Al Ekhbaria"   1         1         2         2604      515       912       515       0         0         0         0
+  v       "Al Jaz Englis" 1         1         16        404       517       700       517       0         0         0         0
+  v       "Al Arabiya"    1         1         11        107       1007      1207      1007      0         0         0         0
+  v       "BBC Arabic"    1         1         19        3203      1002      1005      1002      0         0         0         0
+  v       "Al-Arabiy Alh" 1         1         11        108       1008      1208      1008      0         0         0         0
+  v       "El Sharq TV"   1         1         28        1430      1431      1432      1431      0         0         0         0
+  v       "Mekameleen TV" 1         1         28        1450      1451      1452      1451      0         0         0         0
+  v       "WATAN TV"      1         1         28        1540      1541      1542      1541      0         0         0         0
+  v       "AL ARABY TV"   1         1         29        5190      5192      5193      5192      0         0         0         0
+  v       "AlAraby2"      1         1         30        2823      2877      2878      2877      0         0         0         0
+  v       "BBC News TV"   1         1         5         522       1022      1222      1022      0         0         0         0
+  v       "Extra Live SD" 1         1         22        4906      4916      4917      4916      0         0         0         0
+  v       "France 24"     1         1         19        3206      1025      1026      1025      0         0         0         0
+  v       "AlQanat9"      1         1         28        1640      1641      1642      1641      0         0         0         0
+  v       "North Africa"  1         1         24        10        784       1040      784       0         0         0         0
+  v       "RT ARABIC SD"  1         1         26        828       44        43        44        0         0         0         0
+  v       "Nile News"     1         1         23        603       1002      1202      1002      0         0         0         0
+  v       "## TV7 ELMAAR" 1         1         31        7         701       702       701       0         0         0         0
+  v       "TV8 EDHAKIRA"  1         1         31        8         801       802       801       0         0         0         0
+  v       "## ELMOLED"    1         1         4         8033      1633      2633      1633      0         0         0         0
+  v       "Mazzika"       1         1         8         1605      1119      1120      1119      0         0         0         0
+  v       "Nogoum FM TV"  1         1         8         1616      1307      1308      1307      0         0         0         0
+  v       "A TV"          1         1         19        3212      1035      1036      1035      0         0         0         0
+  v       "Rotana Clip"   1         1         7         2102      2104      2105      2104      0         0         0         0
+  v       "Rotana Music"  1         1         7         2101      2101      2102      2101      0         0         0         0
+  v       "## ALASSEMA"   1         1         22        4914      4940      4941      4940      0         0         0         0
+  v       "Al_Karama_New" 1         1         32        32        543       960       543       0         0         0         0
+  v       "KBS WORLD"     1         1         13        14        4141      4142      4141      0         0         0         0
+  v       "MANU CHAT"     1         1         33        4013      1040      1024      1040      0         0         0         0
+  v       "a konoz Alhay" 1         1         26        805       565       465       565       0         0         0         0
+  v       "Alburh Rou TV" 1         1         26        17        544       5672      544       0         0         0         0
+  v       "Massaya TV"    1         1         29        5510      5512      5513      5512      0         0         0         0
+  v       "## Sharjah SD" 1         1         34        2         310       311       310       0         0         0         0
+  v       "## AL ESHR TV" 1         1         35        313       631       632       631       0         0         0         0
+  v       "AL SALAM TV"   1         1         4         8008      1608      2608      1608      0         0         0         0
+  v       "AL SIRAT TV"   1         1         36        223       631       632       631       0         0         0         0
+  v       "AL-Anbar"      1         1         1         2217      2000      2001      2000      0         0         0         0
+  v       "ALIRA DRA PLU" 1         1         33        4035      1197      1046      1197      0         0         0         0
+  v       "AnwarTV2"      1         1         24        17        791       1047      791       0         0         0         0
+  v       "BANGAWAZ TV"   1         1         37        1013      1302      1303      1302      0         0         0         0
+  v       "Hala Baghd TV" 1         1         38        2220      2222      2223      2222      0         0         0         0
+  v       "Iraq Future"   1         1         24        35        47        48        47        0         0         0         0
+  v       "Iraqia Kurd"   1         1         39        7206      7211      7212      7211      0         0         0         0
+  v       "Music El Iraq" 1         1         10        253       1253      2253      1253      0         0         0         0
+  v       "Iraqia Turkum" 1         1         39        7205      7209      7210      7209      0         0         0         0
+  v       "TRT KURDI"     1         1         4         8006      1606      2606      1606      0         0         0         0
+  v       "UTV Iraq"      1         1         40        4750      4752      4753      4752      0         0         0         0
+  v       "NTV IRAQ"      1         1         41        12        530       1298      530       0         0         0         0
+  v       "Iraq now"      1         1         26        738       548       5682      548       0         0         0         0
+  v       "1 IRAQ Drama"  1         1         9         19        793       1049      793       0         0         0         0
+  v       "## Lib Al Hed" 1         1         18        2303      2307      2308      2307      0         0         0         0
+  v       "Libya Alrasmi" 1         1         20        1304      1013      1014      1013      0         0         0         0
+  v       "Lib Rad Qur K" 1         1         18        2305      2313      2314      2313      0         0         0         0
+  v       "## LBC SAT"    1         1         7         2108      2128      2129      2128      0         0         0         0
+  v       "AL MAYADEE TV" 1         1         42        7003      1403      2403      1403      0         0         0         0
+  v       "AL SHIFAA TV"  1         1         33        4036      1198      1047      1198      0         0         0         0
+  v       "## AL-MUSTAKI" 1         1         15        1205      2051      2052      2051      0         0         0         0
+  v       "## Al Aou int" 1         1         19        3210      1030      1031      1030      0         0         0         0
+  v       "CHADA TV"      1         1         43        8         6018      6028      6018      0         0         0         0
+  v       "M24 MAROC"     1         1         15        1208      2081      2082      2081      0         0         0         0
+  v       "Truth TV"      1         1         35        406       4061      4062      4061      0         0         0         0
+  v       "2M Maroc"      1         1         20        1308      1007      1107      1007      0         0         0         0
+  v       "## Saudi TV"   1         1         2         2601      512       612       512       0         0         0         0
+  v       "Saudia Ala TV" 1         1         2         2605      516       914       516       0         0         0         0
+  v       "Thikrayatt"    1         1         2         2602      513       712       513       0         0         0         0
+  v       "SBC"           1         1         2         2603      514       812       514       0         0         0         0
+  v       "## TRT Arabi"  1         1         42        7025      1425      2425      1425      0         0         0         0
+  v       "## Jordan Ame" 1         1         44        666       516       517       516       0         0         0         0
+  v       "## Al Thania"  1         1         30        2826      2886      2892      2886      0         0         0         0
+  v       "Syria News SD" 1         1         18        2308      2323      2324      2323      0         0         0         0
+  v       "Syria TV 01"   1         1         30        2827      2888      2889      2888      0         0         0         0
+  v       "LTV"           1         1         13        9         4061      4062      4061      0         0         0         0
+  v       "Alsouriya tv"  1         1         26        831       7210      7215      7210      0         0         0         0
+  v       "## Al Qud Al"  1         1         9         6         774       1030      774       0         0         0         0
+  v       "Awdeh"         1         1         45        3370      3372      3373      3372      0         0         0         0
+  v       "Palestine"     1         1         45        3350      3352      3353      3352      0         0         0         0
+  v       "Palestine"     1         1         21        1103      3092      3093      3092      0         0         0         0
+  v       "Palestine Liv" 1         1         45        3330      3332      3333      3332      0         0         0         0
+  v       "Palestine New" 1         1         45        2990      2992      2993      2992      0         0         0         0
+  v       "MUSAWA"        1         1         45        2980      2982      2983      2982      0         0         0         0
+  v       "Falastini.tv"  1         1         29        5680      5682      5683      5682      0         0         0         0
+  v       "## Sudan TV"   1         1         11        103       1003      1203      1003      0         0         0         0
+  v       "TAYBA TV"      1         1         46        7003      7008      7009      7008      0         0         0         0
+  v       "## ALHAWYA TV" 1         1         24        6         774       1030      774       0         0         0         0
+  v       "ALLAHDAH TV"   1         1         24        21        801       1057      801       0         0         0         0
+  v       "ALMASIRAH TV"  1         1         24        32        818       1074      818       0         0         0         0
+  v       "Al Sahat"      1         1         24        4         772       1028      772       0         0         0         0
+  v       "Almasirah Mub" 1         1         24        16        790       1046      790       0         0         0         0
+  v       "AlSaeedah"     1         1         8         1608      1122      1123      1122      0         0         0         0
+  v       "HADRAMAUT TV"  1         1         20        1307      1300      1301      1300      0         0         0         0
+  v       "Yemen Educati" 1         1         28        1460      1461      1462      1461      0         0         0         0
+  v       "Yemen Today"   1         1         11        111       1111      1311      1111      0         0         0         0
+  v       "YEMEN SHABAB"  1         1         42        7000      1400      2400      1400      0         0         0         0
+  v       "Reef Alyemen"  1         1         9         3         771       1027      771       0         0         0         0
+  v       "SUHAIL TV"     1         1         36        609       2609      3609      2609      0         0         0         0
+  v       "Aden Almustak" 1         1         15        1210      2101      2102      2101      0         0         0         0
+  v       "## OMA TV Gen" 1         1         47        1205      1250      1251      1250      0         0         0         0
+  v       "## AL THAQ TV" 1         1         35        304       541       542       541       0         0         0         0
+  v       "Al-Ahvaz"      1         1         38        2350      2352      2353      2352      0         0         0         0
+  v       "Almaare TV HD" 1         1         35        403       4031      4032      4031      0         0         0         0
+  v       "Asil TV"       1         1         40        4730      4732      4733      4732      0         0         0         0
+  v       "IMAM HUS TV 2" 1         1         33        4010      1010      1021      1010      0         0         0         0
+  v       "Mah has app T" 1         1         24        5         773       1029      773       0         0         0         0
+  v       "## ERIPM"      1         1         36        604       2604      3604      2604      0         0         0         0
+  v       "## NHK World-" 1         1         28        1440      1441      1442      1441      0         0         0         0
+  v       "## AGHAPY TV"  1         1         9         4         260       516       260       0         0         0         0
+  v       "AL KERAZA TV"  1         1         45        3850      3852      3853      3852      0         0         0         0
+  v       "AL MAL SAT SA" 1         1         40        5920      5922      5923      5922      0         0         0         0
+  v       "Al Horreya"    1         1         24        15        789       1045      789       0         0         0         0
+  v       "Al Karma Fami" 1         1         9         27        807       1063      807       0         0         0         0
+  v       "Alkalema"      1         1         9         41        833       1089      833       0         0         0         0
+  v       "Alkarma ME 1"  1         1         24        2         770       1026      770       0         0         0         0
+  v       "Alkar New Gen" 1         1         10        250       1250      2250      1250      0         0         0         0
+  v       "Almagd TV"     1         1         9         22        54        53        54        0         0         0         0
+  v       "CSAT"          1         1         33        5911      5011      1520      5011      0         0         0         0
+  v       "CTV EGYPT"     1         1         28        1650      1651      1652      1651      0         0         0         0
+  v       "Sawt Alitra"   1         1         36        606       2606      3606      2606      0         0         0         0
+  v       "KTO"           1         1         36        612       2612      3612      2612      0         0         0         0
+  v       "Logos TV"      1         1         24        23        803       1059      803       0         0         0         0
+  v       "Loveworld Ara" 1         1         24        1         769       1025      769       0         0         0         0
+  v       "MESat"         1         1         36        613       2613      3613      2613      0         0         0         0
+  v       "Nour Koddass"  1         1         24        45        837       1093      837       0         0         0         0
+  v       "Noursat"       1         1         9         54        852       1108      852       0         0         0         0
+  v       "SALVAT TV MEN" 1         1         24        3         771       1027      771       0         0         0         0
+  v       "SMTV"          1         1         36        204       441       442       441       0         0         0         0
+  v       "TCTT"          1         1         9         36        310       566       310       0         0         0         0
+  v       "Tele Lumiere"  1         1         24        44        836       1092      836       0         0         0         0
+  v       "The Grace TV"  1         1         9         49        841       1097      841       0         0         0         0
+  v       "Al Hayat"      1         1         42        7006      1406      2406      1406      0         0         0         0
+  v       "Alkarma Disci" 1         1         42        7002      1402      2402      1402      0         0         0         0
+  v       "SBN Global"    1         1         42        7009      1409      2409      1409      0         0         0         0
+  v       "Koogi"         1         1         24        26        806       1062      806       0         0         0         0
+  v       "GTV"           1         1         10        254       1254      2254      1254      0         0         0         0
+  v       "## AlHayat 3"  1         1         22        4913      4937      4938      4937      0         0         0         0
+  v       "AlHayat Sport" 1         1         22        4912      4934      4935      4934      0         0         0         0
+  v       "AlHayat 2"     1         1         22        4911      4931      4932      4931      0         0         0         0
+  v       "Alhaya We Aln" 1         1         22        4910      4928      4929      4928      0         0         0         0
+  v       "Nile Family"   1         1         5         505       1005      1205      1005      0         0         0         0
+  v       "Shopping 3"    1         1         12        22        2201      2202      2201      0         0         0         0
+  v       "ALhayah ALaan" 1         1         22        4909      4925      4926      4925      0         0         0         0
+  v       "## RUDAW"      1         1         28        1660      1661      1662      1661      0         0         0         0
+  v       "## TV5"        1         1         8         1601      1000      1200      1000      0         0         0         0
+  v       "## MTA3"       1         1         42        7010      1410      2410      1410      0         0         0         0
+  v       "## Aliman TV"  1         1         42        7012      1412      2412      1412      0         0         0         0
+  v       "Ima Rez TV HD" 1         1         35        402       4021      4022      4021      0         0         0         0
+  v       "TAHA"          1         1         36        610       2610      3610      2610      0         0         0         0
+  v       "HodHod TV"     1         1         35        306       561       562       561       0         0         0         0
+  v       "## Nile Comed" 1         1         23        604       1003      3032      1003      0         0         0         0
+  v       "MBC 2"         1         1         48        106       106       206       106       0         0         0         0
+  v       "MBC IRAQ"      1         1         48        107       107       207       107       0         0         0         0
+  v       "dmc masraheya" 1         1         22        4908      4922      4923      4922      0         0         0         0
+  v       "## CBC Drama"  1         1         14        1805      1805      1905      1805      0         0         0         0
+  v       "MBC MASR 2"    1         1         48        108       108       208       108       0         0         0         0
+  v       "TEST"          1         1         48        109       109       209       109       0         1         0         0
+  v       "Test"          1         1         5         489       3003      3004      3003      0         0         0         0
+  v       "Test"          1         1         5         491       1003      2002      1003      0         0         0         0
+  v       "Test"          1         1         5         503       3008      3009      3008      0         0         0         0
+  v       "Test"          1         1         5         508       3083      3084      3083      0         0         0         0
+  v       "Test"          1         1         23        600       1240      1242      1240      0         0         0         0
+  v       "Test"          1         1         23        618       3005      3006      3005      0         0         0         0
+  v       "Test"          1         1         7         2111      2137      2138      2137      0         0         0         0
+  v       "Test"          1         1         18        2306      2316      2317      2316      0         0         0         0
+  v       "Test"          1         1         18        2307      2319      2320      2319      0         0         0         0
+  v       "Test"          1         1         49        7504      7504      7527      7504      0         0         0         0
+  v       "Test"          1         1         49        7505      7505      7529      7505      0         0         0         0
+  v       "Test HD 2"     1         1         49        7506      7506      7531      7506      0         0         0         0
+  v       "Test HD 3"     1         1         49        7507      7507      7533      7507      0         0         0         0
+  v       "Test"          1         1         49        7508      7508      7537      7508      0         0         0         0
+  v       "Test"          1         1         49        7509      7509      7539      7509      0         0         0         0
+  v       "TEST"          1         1         16        406       521       740       521       0         0         0         0
+  v       "Test"          1         1         6         7307      7318      7319      7318      0         0         0         0
+  v       "Test"          1         1         6         7321      7359      7360      7359      0         0         0         0
+  v       "Test"          1         1         6         7322      7362      7363      7362      0         0         0         0
+  v       "Test"          1         1         17        7411      7432      7433      7432      0         0         0         0
+  v       "Test"          1         1         17        7414      7441      7442      7441      0         0         0         0
+  v       "Test"          1         1         17        7415      7444      7445      7444      0         0         0         0
+  v       "TEST"          1         1         12        7         701       702       701       0         0         0         0
+  v       "Test"          1         1         12        23        2301      2302      2301      0         0         0         0
+  v       "Test"          1         1         11        101       1001      1201      1001      0         0         0         0
+  v       "Test"          1         1         11        112       1026      1028      1026      0         0         0         0
+  v       "Test"          1         1         11        120       1016      1017      1016      0         0         0         0
+  v       "Test"          1         1         14        1811      1811      1911      1811      0         0         0         0
+  v       "Test"          1         1         14        1812      1812      1912      1812      0         0         0         0
+  v       "Test"          1         1         14        1813      1813      1913      1813      0         0         0         0
+  v       "Test"          1         1         14        1815      1815      1915      1815      0         0         0         0
+  v       "Test"          1         1         14        1816      1816      1916      1816      0         0         0         0
+  v       "Test"          1         1         21        1102      1018      1019      1018      0         0         0         0
+  v       "Test"          1         1         21        1110      1122      1123      1122      0         0         0         0
+  v       "Test"          1         1         3         207       2019      2020      2019      0         0         0         0
+  v       "Test"          1         1         8         1609      1005      1007      1005      0         0         0         0
+  v       "Test"          1         1         30        2801      2801      2001      2801      0         0         0         0
+  v       "Test"          1         1         30        2804      4041      4042      4041      0         0         0         0
+  v       "Test"          1         1         30        2805      4043      4044      4043      0         0         0         0
+  v       "Test"          1         1         30        2806      4045      4046      4045      0         0         0         0
+  v       "Test"          1         1         30        2811      4151      4152      4151      0         0         0         0
+  v       "Test"          1         1         30        2812      2821      2822      2821      0         0         0         0
+  v       "Test"          1         1         30        2813      4131      48        4131      0         0         0         0
+  v       "Test"          1         1         30        2828      2890      2891      2890      0         0         0         0
+  v       "Test"          1         1         27        2004      204       304       204       0         0         0         0
+  v       "Test"          1         1         20        1311      1305      2010      1305      0         0         0         0
+  v       "Test"          1         1         1         2202      2102      2122      2102      0         0         0         0
+  v       "Test"          1         1         1         2211      2108      2109      2108      0         0         0         0
+  v       "Test"          1         1         1         2214      2318      2319      2318      0         0         0         0
+  v       "Test"          1         1         19        3205      257       256       257       0         0         0         0
+  v       "Test"          1         1         19        3207      1009      1010      1009      0         0         0         0
+  v       "Test"          1         1         19        3209      1022      1023      1022      0         0         0         0
+  v       "Test"          1         1         19        3211      1003      1004      1003      0         0         0         0
+  v       "Test"          1         1         19        3215      1047      1048      1047      0         0         0         0
+  v       "Test"          1         1         46        7004      7011      7012      7011      0         0         0         0
+  v       "Test"          1         1         46        7005      7014      7015      7014      0         0         0         0
+  v       "Test"          1         1         46        7006      7017      7018      7017      0         0         0         0
+  v       "Test"          1         1         46        7009      7026      7027      7026      0         0         0         0
+  v       "Test"          1         1         46        7010      7029      7030      7029      0         0         0         0
+  v       "Test"          1         1         46        7011      7032      7033      7032      0         0         0         0
+  v       "Unname"        1         1         46        7012      7035      7036      7035      0         0         0         0
+  v       "masrawysat.co" 1         1         46        7013      7038      7039      7038      0         0         0         0
+  v       "30/12/2026"    1         1         46        7014      7041      7042      7041      0         0         0         0
+  r       "Aghwar Shamal" 1         1         44        855       0         853       853       0         0         0         0
+  r       "AL BACH RADIO" 1         1         42        7020      0         2420      8191      0         0         0         0
+  r       "Bangali"       1         1         50        2629      0         1056      1056      0         0         0         0
+  r       "Classic Radio" 1         1         47        1219      0         1249      1249      0         0         0         0
+  r       "Ekhbaria"      1         1         50        2625      0         1052      1052      0         0         0         0
+  r       "English Radio" 1         1         47        1217      0         1247      1247      0         0         0         0
+  r       "ERI Radio 1"   1         1         6         7330      0         7390      7390      0         0         0         0
+  r       "Eurpean Radio" 1         1         50        2623      0         1071      1071      0         0         0         0
+  r       "French"        1         1         50        2627      0         1054      1054      0         0         0         0
+  r       "General Radio" 1         1         47        1215      0         1245      1245      0         0         0         0
+  r       "Hawa Dijlah"   1         1         41        54        0         5402      5402      0         0         0         0
+  r       "Holly Quran"   1         1         50        2620      0         1061      1061      0         0         0         0
+  r       "Holy Qur Radi" 1         1         47        1218      0         1248      1248      0         0         0         0
+  r       "Hona AlAzim"   1         1         50        2630      0         1057      1057      0         0         0         0
+  r       "Jedda Radio"   1         1         50        2622      0         1081      1081      0         0         0         0
+  r       "Jordan Radio"  1         1         26        790       0         762       762       0         0         0         0
+  r       "Jordan Radio"  1         1         44        859       0         871       871       0         0         0         0
+  r       "Khalijat"      1         1         51        5683      0         323       323       0         1         0         0
+  r       "khozama"       1         1         50        2631      0         1058      1058      0         0         0         0
+  r       "Monawat"       1         1         51        5684      0         324       324       0         1         0         0
+  r       "MOR Glo Radio" 1         1         52        4522      0         322       322       0         1         0         0
+  r       "Mowajhat"      1         1         50        2626      0         1053      1053      0         0         0         0
+  r       "Nedaa El Isla" 1         1         50        2624      0         1051      1051      0         0         0         0
+  r       "Noor FM 105.3" 1         1         32        47        0         1110      1110      0         0         0         0
+  r       "Pishto"        1         1         50        2628      0         1055      1055      0         0         0         0
+  r       "Quraa Kar ALk" 1         1         26        830       0         830       765       0         0         0         0
+  r       "Quran Kar Ajl" 1         1         44        844       0         415       415       0         0         0         0
+  r       "Quran Kar Al-" 1         1         44        846       0         662       662       0         0         0         0
+  r       "Quran Kar Aqa" 1         1         44        849       0         663       8191      0         0         0         0
+  r       "Quran Kar irb" 1         1         44        857       0         870       870       0         0         0         0
+  r       "Quran Kar Jar" 1         1         44        847       0         416       416       0         0         0         0
+  r       "Quran Kar Jor" 1         1         44        803       0         256       256       0         0         0         0
+  r       "Quran Kar Jor" 1         1         26        7         0         1234      1234      0         0         0         0
+  r       "Quran Kar maa" 1         1         44        850       0         664       664       0         0         0         0
+  r       "Quran Kar Maf" 1         1         44        858       0         691       691       0         0         0         0
+  r       "RADI0_CHAIN 3" 1         1         31        13        0         671       671       0         0         0         0
+  r       "Radio AL Wasa" 1         1         44        845       0         2425      2425      0         0         0         0
+  r       "Radio Fan Jor" 1         1         44        842       0         260       260       0         0         0         0
+  r       "RADIO SAMA"    1         1         37        1031      0         3103      3103      0         0         0         0
+  r       "Radio WAL"     1         1         53        6110      0         6112      6112      0         0         0         0
+  r       "Radio Yaq Jor" 1         1         44        843       0         261       8191      0         0         0         0
+  r       "Riyad Radio"   1         1         50        2621      0         1091      1091      0         0         0         0
+  r       "Rotan Rad Jor" 1         1         44        841       0         259       259       0         0         0         0
+  r       "Rotan Tar Jor" 1         1         44        840       0         258       258       0         0         0         0
+  r       "Rowaduna FM"   1         1         38        2550      0         2552      2552      0         0         0         0
+  r       "Sawt Al-alam"  1         1         44        812       0         302       302       0         0         0         0
+  r       "Sawtoma 1 Rad" 1         1         47        1220      0         1253      1253      0         0         0         0
+  r       "Sawtoma 2 Rad" 1         1         47        1221      0         1252      1252      0         0         0         0
+  r       "Shabab Radio"  1         1         47        1216      0         1246      1246      0         0         0         0
+  r       "Tafilah Radio" 1         1         44        856       0         860       860       0         0         0         0
+  r       "Tarabiyat"     1         1         51        5682      0         322       322       0         1         0         0
+  r       "TWR Ara"       1         1         37        1029      0         2903      2903      0         0         0         0
+  r       "Watan Pal Rad" 1         1         29        5670      0         5672      5672      0         0         0         0
+  r       "Abu Dhabi FM"  1         1         54        11        0         1101      1101      0         0         0         0
+  r       "ADM R1"        1         1         54        19        0         1901      1901      0         0         0         0
+  r       "ADM R2"        1         1         54        20        0         2001      2001      0         0         0         0
+  r       "ADM R3"        1         1         54        21        0         2101      2101      0         0         0         0
+  r       "ADM R4"        1         1         54        22        0         2201      2201      0         0         0         0
+  r       "AL AHAD VOICE" 1         1         41        52        0         5202      5202      0         0         0         0
+  r       "AL AMAL"       1         1         35        330       0         802       802       0         0         0         0
+  r       "Al Arabiya FM" 1         1         12        16        0         1601      706       0         0         0         0
+  r       "Al Basra"      1         1         6         7336      0         7397      7397      0         0         0         0
+  r       "Al Khar Radio" 1         1         55        580       0         582       583       0         0         0         0
+  r       "Al QURAN-SYR"  1         1         30        2838      0         2897      2897      0         0         0         0
+  r       "AL RASH RADIO" 1         1         43        20        0         202       202       0         0         0         0
+  r       "AL-Aghani"     1         1         5         564       0         1507      8191      0         0         0         0
+  r       "AL-bernam AL-" 1         1         5         551       0         412       8191      0         0         0         0
+  r       "AL-Bernam AL-" 1         1         5         563       0         1407      8191      0         0         0         0
+  r       "AL-bernam AL-" 1         1         5         556       0         1503      8191      0         0         0         0
+  r       "Al-Husany Rad" 1         1         40        5980      0         5982      5982      0         0         0         0
+  r       "AL-Kahera Al-" 1         1         5         562       0         1506      8191      0         0         0         0
+  r       "AL-Menia"      1         1         5         565       0         1408      8191      0         0         0         0
+  r       "AL-Quran AL_K" 1         1         5         552       0         1501      8191      0         0         0         0
+  r       "AL-shab W Al-" 1         1         5         559       0         1405      8191      0         0         0         0
+  r       "AL-Sharg AL-a" 1         1         5         555       0         1403      8191      0         0         0         0
+  r       "ALHOUDA"       1         1         36        232       0         633       8191      0         0         0         0
+  r       "ALJAWADAIN"    1         1         25        8000      0         8002      8002      0         0         0         0
+  r       "Alkawther"     1         1         55        620       0         622       622       0         0         0         0
+  r       "Alraba SD Rad" 1         1         56        405       0         652       8191      0         0         0         0
+  r       "AlSudan 2 Rad" 1         1         55        530       0         532       532       0         0         0         0
+  r       "ALWadi ALGade" 1         1         23        656       0         1233      1233      0         0         0         0
+  r       "Arta FM"       1         1         57        119       0         1192      1192      0         0         0         0
+  r       "ARTA Radio"    1         1         57        102       0         1022      1022      0         0         0         0
+  r       "Aswan"         1         1         23        653       0         3101      8191      0         0         0         0
+  r       "Athan Tulkare" 1         1         45        5006      0         5006      5106      0         0         0         0
+  r       "Bakous Alexan" 1         1         23        652       0         3091      8191      0         0         0         0
+  r       "Basma Radio"   1         1         56        460       0         1202      1202      0         0         0         0
+  r       "BBC (A)"       1         1         23        621       0         2016      2016      0         0         0         0
+  r       "BBC (E)"       1         1         23        622       0         2017      2017      0         0         0         0
+  r       "BBC Horn Afri" 1         1         23        654       0         3111      3111      0         0         0         0
+  r       "Beladi FM"     1         1         55        510       0         512       512       0         0         0         0
+  r       "Bengali"       1         1         2         2628      0         418       418       0         0         0         0
+  r       "Calssic"       1         1         54        18        0         1801      1801      0         0         0         0
+  r       "Canal Radio"   1         1         23        675       0         2020      8191      0         0         0         0
+  r       "CHAINE 1"      1         1         31        11        0         685       685       0         0         0         0
+  r       "CHAINE 2"      1         1         31        12        0         661       661       0         0         0         0
+  r       "Damascus-Radi" 1         1         30        2839      0         2898      2898      0         0         0         0
+  r       "Dongola Radio" 1         1         55        780       0         783       783       0         0         0         0
+  r       "DRN Radio"     1         1         23        620       0         2014      2014      0         0         0         0
+  r       "Dubai Radio"   1         1         58        13        0         603       603       0         0         0         0
+  r       "DW-A2"         1         1         59        2713      0         7132      7132      0         0         0         0
+  r       "DW05"          1         1         59        2714      0         7142      7142      0         0         0         0
+  r       "Eductional CH" 1         1         5         561       0         1406      8191      0         0         0         0
+  r       "Ekhbaria"      1         1         2         2626      0         416       416       0         0         0         0
+  r       "ELRADIO 9090"  1         1         5         579       0         1009      8191      0         0         0         0
+  r       "Emarat FM"     1         1         54        12        0         1201      1201      0         0         0         0
+  r       "Energy FM"     1         1         22        4921      0         4961      4961      0         0         0         0
+  r       "ERI Radio 2"   1         1         6         7331      0         7392      7392      0         0         0         0
+  r       "ERI Radio 3"   1         1         6         7332      0         7393      7393      0         0         0         0
+  r       "ERI Radio 4"   1         1         6         7333      0         7394      7394      0         0         0         0
+  r       "European Radi" 1         1         2         2623      0         913       913       0         0         0         0
+  r       "French"        1         1         2         2629      0         419       419       0         0         0         0
+  r       "Fujairah FM"   1         1         60        6621      0         1521      1521      0         0         0         0
+  r       "Furgan Radio"  1         1         32        49        0         1130      1130      0         0         0         0
+  r       "Hola Qatar"    1         1         61        27        0         6602      6601      0         0         0         0
+  r       "Holy Qur Radi" 1         1         2         2620      0         613       613       0         0         0         0
+  r       "Houna alazm"   1         1         2         2632      0         422       422       0         0         0         0
+  r       "Ifrikya FM"    1         1         31        18        0         681       681       0         0         0         0
+  r       "Iraqi int rad" 1         1         39        7227      0         7227      7227      0         0         0         0
+  r       "Kadak"         1         1         54        17        0         1701      1701      0         0         0         0
+  r       "Kan_Bet"       1         1         32        53        0         1170      1170      0         0         0         0
+  r       "Kan_Gimel"     1         1         32        54        0         1180      1180      0         0         0         0
+  r       "Kan_Hamusica"  1         1         32        57        0         1210      1210      0         0         0         0
+  r       "Kan_Makan"     1         1         32        55        0         1190      1190      0         0         0         0
+  r       "Kan_Moreshet"  1         1         32        58        0         1220      1220      0         0         0         0
+  r       "Kan_Reka"      1         1         32        56        0         1200      1200      0         0         0         0
+  r       "Kan_Tarbut"    1         1         32        52        0         1160      1160      0         0         0         0
+  r       "Kan88"         1         1         32        59        0         1230      1230      0         0         0         0
+  r       "Khozama"       1         1         2         2633      0         423       423       0         0         0         0
+  r       "Kuwai Al- Al-" 1         1         62        20        0         44        44        0         0         0         0
+  r       "Kuwait Dana"   1         1         62        19        0         47        47        0         0         0         0
+  r       "Kuwai Dar Al-" 1         1         62        18        0         59        59        0         0         0         0
+  r       "Kuwait Easy"   1         1         62        14        0         69        69        0         0         0         0
+  r       "Kuwait FM"     1         1         62        15        0         67        67        0         0         0         0
+  r       "Kuwai Hol Qur" 1         1         62        13        0         65        65        0         0         0         0
+  r       "Kuwai Mai Pro" 1         1         62        11        0         63        63        0         0         0         0
+  r       "Kuwai Old Ara" 1         1         62        17        0         71        71        0         0         0         0
+  r       "Kuwai Sec Pro" 1         1         62        12        0         61        61        0         0         0         0
+  r       "Kuwai Sup Sta" 1         1         62        16        0         57        57        0         0         0         0
+  r       "LIBYA IFT RAD" 1         1         6         7335      0         7396      8191      0         0         0         0
+  r       "Loud FM"       1         1         12        18        0         1801      706       0         0         0         0
+  r       "Masp FM & Tha" 1         1         5         573       0         1002      8191      0         0         0         0
+  r       "Matrouh"       1         1         5         568       0         1303      8191      0         0         0         0
+  r       "MBC FM"        1         1         12        14        0         1401      706       0         0         0         0
+  r       "MCD Radio"     1         1         57        120       0         1202      1202      0         0         0         0
+  r       "MEDI1RADI AFR" 1         1         63        351       0         8072      8072      0         0         0         0
+  r       "Mega FM"       1         1         1         2232      0         2006      2006      0         0         0         0
+  r       "Mowagahat-1"   1         1         23        657       0         3141      8191      0         0         0         0
+  r       "Mowagahat-2"   1         1         23        658       0         3151      8191      0         0         0         0
+  r       "Mowagahat-8"   1         1         23        655       0         3121      8191      0         0         0         0
+  r       "Mowajahat"     1         1         2         2627      0         417       417       0         0         0         0
+  r       "Nablus Radio"  1         1         45        5005      0         5005      5105      0         0         0         0
+  r       "Nagham FM"     1         1         1         2233      0         2030      2030      0         0         0         0
+  r       "Nedaa El Isla" 1         1         2         2625      0         413       413       0         0         0         0
+  r       "Nile FM"       1         1         8         1640      0         3017      3017      0         0         0         0
+  r       "Nogoum FM"     1         1         8         1641      0         1013      1013      0         0         0         0
+  r       "Noor Dub Radi" 1         1         58        21        0         621       621       0         0         0         0
+  r       "North Sinai"   1         1         5         570       0         1304      8191      0         0         0         0
+  r       "Pal Quraan 2"  1         1         45        5004      0         5004      5104      0         0         0         0
+  r       "Palestine Qur" 1         1         45        5003      0         5003      5103      0         0         0         0
+  r       "Palestine Rad" 1         1         21        1130      0         5001      5001      0         0         0         0
+  r       "Panorama FM"   1         1         12        15        0         1501      706       0         0         0         0
+  r       "Pishto"        1         1         2         2630      0         420       420       0         0         0         0
+  r       "praisefm Glob" 1         1         37        1035      0         3503      3503      0         0         0         0
+  r       "Pulse95 SHJ"   1         1         34        11        0         126       126       0         0         0         0
+  r       "Qatar Ory Rad" 1         1         61        23        0         6202      6201      0         0         0         0
+  r       "Qatar QBS Rad" 1         1         61        24        0         6302      6301      0         0         0         0
+  r       "Qatar R Quran" 1         1         61        22        0         6102      6101      0         0         0         0
+  r       "Qatar R Qur 2" 1         1         61        26        0         6502      6501      0         0         0         0
+  r       "Qatar Radio"   1         1         61        21        0         6002      6001      0         0         0         0
+  r       "Qatar Urdu"    1         1         61        25        0         6402      6401      0         0         0         0
+  r       "Quran Kareem"  1         1         54        13        0         1301      1301      0         0         0         0
+  r       "Rad 03 Wor Se" 1         1         8         1643      0         1015      1015      0         0         0         0
+  r       "Radio 1"       1         1         54        15        0         1501      1501      0         0         0         0
+  r       "Radio 2"       1         1         54        16        0         1601      1601      0         0         0         0
+  r       "Radio 21 Sept" 1         1         28        1630      0         1631      1631      0         0         0         0
+  r       "Radio 21 Sept" 1         1         37        1030      0         3003      3003      0         0         0         0
+  r       "Radio AI-Forq" 1         1         39        7211      0         7220      7220      0         0         0         0
+  r       "Radio AL-Iraq" 1         1         39        7210      0         7219      7219      0         0         0         0
+  r       "Radio alomma"  1         1         6         7337      0         7398      7398      0         0         0         0
+  r       "Radio Baghdad" 1         1         39        7212      0         7221      7221      0         0         0         0
+  r       "RADIO CORAN"   1         1         31        20        0         2001      2001      0         0         0         0
+  r       "RADIO CULTURE" 1         1         31        16        0         1601      1601      0         0         0         0
+  r       "RADIO DECROCH" 1         1         31        14        0         651       651       0         0         0         0
+  r       "Radio Hits"    1         1         1         2230      0         2110      2110      0         0         0         0
+  r       "RADIO INTERNA" 1         1         31        17        0         683       683       0         0         0         0
+  r       "RADIO JEUNESS" 1         1         31        19        0         1901      1901      0         0         0         0
+  r       "RADIO MAR ARA" 1         1         15        1203      0         2032      2031      0         0         0         0
+  r       "Radio Masr"    1         1         23        650       0         3092      8191      0         0         0         0
+  r       "Radio Miraya"  1         1         33        4038      0         1200      1200      0         0         0         0
+  r       "Radio Salam"   1         1         37        1028      0         2803      2803      0         0         0         0
+  r       "Radio Sam Sud" 1         1         37        1027      0         2703      2703      0         0         0         0
+  r       "Rad Saw El Sh" 1         1         24        49        0         1097      514       0         0         0         0
+  r       "Radio Talavat" 1         1         8         1642      0         1014      1014      0         0         0         0
+  r       "REVOLUTION-SY" 1         1         30        2837      0         2896      2896      0         0         0         0
+  r       "Riyadh FM Spl" 1         1         12        17        0         1701      706       0         0         0         0
+  r       "ROJAVA FM"     1         1         28        1680      0         1682      1682      0         0         0         0
+  r       "Rotana FM KSA" 1         1         7         2120      0         2160      2160      0         0         0         0
+  r       "Sahiroon Radi" 1         1         32        50        0         1140      1140      0         0         0         0
+  r       "Saudi Radio 1" 1         1         2         2621      0         713       713       0         0         0         0
+  r       "Saudi Radio 2" 1         1         2         2622      0         813       813       0         0         0         0
+  r       "Sha3by FM"     1         1         1         2234      0         2040      2040      0         0         0         0
+  r       "Sharjah Quran" 1         1         34        10        0         125       125       0         0         0         0
+  r       "Sharjah Radio" 1         1         34        9         0         120       120       0         0         0         0
+  r       "Sout Al Rayya" 1         1         16        411       0         770       213       0         0         0         0
+  r       "Sout AL-arab"  1         1         5         553       0         3070      8191      0         0         0         0
+  r       "Sout Al- Doha" 1         1         16        412       0         780       525       0         0         0         0
+  r       "Sout Alkhal 2" 1         1         61        10        0         7102      7101      0         0         0         0
+  r       "Sout Alkhal 3" 1         1         61        11        0         7202      7201      0         0         0         0
+  r       "Sout Alkhal 4" 1         1         61        12        0         7302      7301      0         0         0         0
+  r       "Sout Alk Euro" 1         1         61        13        0         7402      7401      0         0         0         0
+  r       "South Sinai"   1         1         5         571       0         1308      8191      0         0         0         0
+  r       "Star FM"       1         1         54        14        0         1401      1401      0         0         0         0
+  r       "SUMER FM"      1         1         43        19        0         192       192       0         0         0         0
+  r       "TANASUH RADIO" 1         1         6         7334      0         7395      7395      0         0         0         0
+  r       "TCHAD Radio"   1         1         36        221       0         612       611       0         0         0         0
+  r       "TURKMENEL Rad" 1         1         63        350       0         8042      8191      0         0         0         0
+  r       "Umdorman Radi" 1         1         11        131       0         2022      2022      0         0         0         0
+  r       "Vatican Radio" 1         1         41        53        0         5302      8191      0         0         0         0
+  r       "Voice Palesti" 1         1         45        5001      0         5001      5101      0         0         0         0
+  r       "Wad Al- & Pal" 1         1         5         566       0         1508      8191      0         0         0         0
+  r       "WATAR SHJ"     1         1         34        12        0         150       150       0         0         0         0
+  r       "Whi Nil Sta R" 1         1         55        610       0         612       612       0         0         0         0
+  r       "Yemen Radio"   1         1         24        50        0         1104      513       0         0         0         0
+  r       "ZAMEN FM"      1         1         31        24        0         688       688       0         0         0         0
+  r       "Zayed Quran"   1         1         60        6620      0         1511      1511      0         0         0         0
+  r       "Test"          1         1         5         554       0         3080      3080      0         0         0         0
+  r       "Test"          1         1         5         557       0         1404      1404      0         0         0         0
+  r       "Test"          1         1         5         558       0         1504      1504      0         0         0         0
+  r       "Test"          1         1         5         560       0         1505      1505      0         0         0         0
+  r       "Test"          1         1         5         567       0         1301      1301      0         0         0         0
+  r       "Test"          1         1         5         569       0         1302      1302      0         0         0         0
+  r       "Test"          1         1         23        616       0         2004      2004      0         0         0         0
+  r       "Test"          1         1         23        623       0         2005      2005      0         0         0         0
+  r       "Test"          1         1         23        624       0         2006      2006      0         0         0         0
+  r       "Test"          1         1         23        625       0         2012      2012      0         0         0         0
+  r       "Test"          1         1         23        626       0         2008      2008      0         0         0         0
+  r       "Test"          1         1         23        627       0         2007      2007      0         0         0         0
+  r       "Test"          1         1         23        651       0         2016      2016      0         0         0         0
+  r       "Test"          1         1         23        676       0         1223      1223      0         0         0         0
+  r       "Test"          1         1         17        7470      0         7446      7446      0         0         0         0
+  r       "Test"          1         1         17        7471      0         7447      7447      0         0         0         0
+  r       "Test"          1         1         17        7472      0         7449      7449      0         0         0         0
+  r       "Test"          1         1         17        7473      0         7450      7450      0         0         0         0
+  r       "Test"          1         1         11        130       0         2023      2023      0         0         0         0
+  r       "Test"          1         1         11        132       0         2020      2020      0         0         0         0
+  r       "Test"          1         1         11        133       0         2025      2025      0         0         0         0
+  r       "Test"          1         1         14        1817      0         1917      1917      0         0         0         0
+  r       "Test"          1         1         14        1818      0         1918      1918      0         0         0         0
+  r       "Test"          1         1         21        1119      0         1125      1125      0         0         0         0
+  r       "Test"          1         1         21        1120      0         1126      1126      0         0         0         0
+  r       "Test"          1         1         21        1121      0         3095      3095      0         0         0         0
+  r       "Test"          1         1         21        1122      0         1024      1024      0         0         0         0
+  r       "Test"          1         1         21        1123      0         1025      1025      0         0         0         0
+  r       "Test"          1         1         21        1124      0         1026      1026      0         0         0         0
+  r       "Test"          1         1         21        1125      0         1027      1027      0         0         0         0
+  r       "Test"          1         1         21        1126      0         1028      1028      0         0         0         0
+  r       "Test"          1         1         21        1127      0         1029      1029      0         0         0         0
+  r       "Test"          1         1         21        1128      0         1030      1030      0         0         0         0
+  r       "Test"          1         1         21        1129      0         1031      1031      0         0         0         0
+  r       "Test"          1         1         8         1644      0         1016      1016      0         0         0         0
+  r       "Test"          1         1         30        2840      0         2899      2899      0         0         0         0
+  r       "Test"          1         1         19        3231      0         1041      1041      0         0         0         0
+  r       "Test"          1         1         19        3232      0         1042      1042      0         0         0         0
+  r       "Test"          1         1         19        3233      0         1046      1046      0         0         0         0
+  r       "Test"          1         1         46        7015      0         7045      7045      0         0         0         0
+  r       "Test"          1         1         46        7016      0         7046      7046      0         0         0         0
+  r       "Test"          1         1         46        7017      0         7048      7048      0         0         0         0
+  r       "Test"          1         1         46        7018      0         7050      7050      0         0         0         0
+  r       "Test"          1         1         46        7019      0         7051      7051      0         0         0         0
+  r       "Test"          1         1         46        7020      0         7052      7052      0         0         0         0
